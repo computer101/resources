@@ -194,6 +194,7 @@ footer p{margin:0 0 8px;font-size:15px;max-width:65ch}
 <script>
 {
 const N = id => `https://nptel.ac.in/courses/${id}`;
+const EE = p => `https://questions.examside.com/past-years/gate/gate-ee/${p}`;
 const GO = t => `https://gateoverflow.in/tag/${encodeURIComponent(t)}`;
 const JE = p => `https://jeffe.cs.illinois.edu/teaching/algorithms/book/${p}.pdf`;
 const JEM = p => `https://jeffe.cs.illinois.edu/teaching/algorithms/models/${p}.pdf`;
@@ -800,7 +801,175 @@ const T = [
   r:[["Book","Mathematics for Computer Science, Ch. 14: Cardinality Rules",MCS,"14.1–14.6 and 14.9 Inclusion-Exclusion"],
      ["Book","Erickson, Algorithms, Ch. 3: Dynamic Programming",JE("03-dynprog"),"First half"],
      ["Book","Erickson, Algorithms, Ch. 4: Greedy Algorithms",JE("04-greedy"),"Skim"]],
-  p:[["GO: combinatorics",GO("combinatory")],["Algorithm design",GO("algorithm-design")]] }
+  p:[["GO: combinatorics",GO("combinatory")],["Algorithm design",GO("algorithm-design")]] },
+
+/* ===== GATE EE (from 2024–2026 papers) ===== */
+{ id:"ee-la", t:"Linear algebra: eigenvalues, rank, special matrices", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 11 questions (2024: 2, 2025: 4, 2026: 5)", subj:"Engineering Mathematics",
+  f:["Solvability of Ax = b; unique, none or infinitely many solutions","Eigenvalues of A² and of matrices that share eigenvectors","Symmetric, skew-symmetric and orthogonal matrix properties (MSQ)","Invertibility; quadratic forms"],
+  r:[["Video","MIT 18.06SC: Solving Ax = b, row reduced form R",LA1("solving-ax-b-row-reduced-form-r"),"Whole session"],
+     ["Video","MIT 18.06SC: Eigenvalues and Eigenvectors",LA2("eigenvalues-and-eigenvectors"),"Whole session"],
+     ["Video","MIT 18.06SC: Diagonalization and Powers of A",LA2("diagonalization-and-powers-of-a"),"Whole session"]],
+  p:[["ExamSIDE EE: linear algebra",EE("engineering-mathematics/linear-algebra")]] },
+
+{ id:"ee-net", t:"Network theorems, elements, two-ports", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 10 questions (2024: 3, 2025: 2, 2026: 5)", subj:"Electric Circuits",
+  f:["Thevenin and Norton equivalents, including from terminal V-I data","Maximum power transfer","Which elements are linear; realizable circuits; nullators","Two-port (ABCD) parameters"],
+  r:[["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 6: Thevenin's and Norton's theorems, maximum power transfer, two-port parameters"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Weeks 4–5: nodal analysis, mesh analysis, superposition"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 7: z, h and g parameters and the relationships between them"]],
+  p:[["Network theorems",EE("electric-circuits/network-theorems")],["Network elements",EE("electric-circuits/network-elements")],["Two-port networks",EE("electric-circuits/two-port-networks")]] },
+
+{ id:"ee-an", t:"Analog electronics: op-amps, diodes, transistor amplifiers", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 10 questions (2024: 3, 2025: 5, 2026: 2)", subj:"Analog Electronics",
+  f:["Gain of op-amp circuits, including finite open-loop gain; CMRR of a difference amplifier","What an op-amp circuit realizes; output for a square-wave input","Diode and Zener circuits; linear regulator efficiency","BJT and MOSFET bias points, small-signal gain and output impedance"],
+  r:[["Book","Fiore, Op Amps: Chapter 4, Basic Op Amp Circuits",OPAMP("04%3A_Basic_Op_Amp_Circuits"),"Whole chapter"],
+     ["Book","Fiore, Op Amps: Chapter 10, Integrators and Differentiators",OPAMP("10%3A_Integrators_and_Differentiators"),"Whole chapter"],
+     ["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 05–06: diode circuits; Lectures 14–21: BJT and MOSFET bias"],
+     ["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 24–34: Common Emitter and Common Source amplifiers"]],
+  p:[["Op-amps",EE("analog-electronics/operational-amplifier")],["Diode circuits",EE("analog-electronics/diode-circuits-and-applications")],["Biasing",EE("analog-electronics/bjt-and-mosfet-biasing")]] },
+
+{ id:"ee-ac", t:"AC power, coupled circuits, three-phase circuits", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 8 questions (2024: 2, 2025: 4, 2026: 2)", subj:"Electric Circuits",
+  f:["Power factor with harmonics in voltage or current","Two-wattmeter and three-voltmeter methods","Line and phase currents through transformer connections","Energy in coupled inductors; Thevenin impedance with mutual inductance"],
+  r:[["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 12: steady-state response and phasors"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 12: maximum power transfer and conjugate matching"]],
+  p:[["Three-phase circuits",EE("electric-circuits/three-phase-circuits")],["Sinusoidal steady state",EE("electric-circuits/sinusoidal-steady-state-analysis")]] },
+
+{ id:"ee-xform", t:"Fourier series, Laplace, Z-transform, sampling", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 8 questions (2024: 3, 2025: 2, 2026: 3)", subj:"Signals and Systems",
+  f:["Region of convergence of Laplace and Z-transforms, including two-sided signals","Fourier series coefficients and average power","Derivative of a Fourier transform at zero; Z-transform of x[2n]","Sampling a periodic signal"],
+  r:[["Video","MIT RES.6-007 Lecture 8: Continuous-Time Fourier Transform",SS("lecture-8-continuous-time-fourier-transform"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 9: Fourier Transform Properties",SS("lecture-9-fourier-transform-properties"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 16: Sampling",SS("lecture-16-sampling"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 20: The Laplace Transform",SS("lecture-20-the-laplace-transform"),"Whole lecture: ROC"]],
+  p:[["Signals and systems",EE("signals-and-systems")]] },
+
+{ id:"ee-freq", t:"Control: Bode, Nyquist, root locus, compensators", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 8 questions (2024: 3, 2025: 4, 2026: 1)", subj:"Control Systems",
+  f:["Gain for a target phase margin; transfer function from an asymptotic Bode plot","Nyquist encirclements and closed-loop stability","Real-axis root locus; angle of departure","Routh-Hurwitz stability"],
+  r:[["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 6 Lectures 2–4: polar plot and Nyquist, special cases, Bode plot analysis"],
+     ["Book","Zywno 11.2: Definition of Phase Margin",ZY("11-2definition-of-phase-margin"),"Whole section; then 11.1 Gain Margin"],
+     ["Book","Zywno 2.3: The Routh-Hurwitz Criterion",ZY("2-3stability-in-s-domain-the-routh-hurwitz-criterion-of-stability"),"Whole section"],
+     ["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 4 Lecture 2: Routh-Hurwitz criterion"]],
+  p:[["Bode and Nyquist",EE("control-systems/polar-nyquist-and-bode-plot")],["Root locus",EE("control-systems/root-locus-techniques")],["Compensators",EE("control-systems/controller-and-compensator")]] },
+
+{ id:"ee-emf", t:"Electromagnetic fields: electrostatics, forces, induction", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 8 questions (2024: 2, 2025: 2, 2026: 4)", subj:"Electromagnetic Fields",
+  f:["Field and force from charge distributions (rings, spheres, clouds)","Work done moving a charge; capacitance with a dielectric","Force on a charge in crossed E and B fields","Induced EMF in a loop from time-varying fields"],
+  r:[["Book","Ellingson, Electromagnetics (open textbook)","https://www.faculty.ece.vt.edu/swe/oem/","Volume 1: the electrostatics, magnetostatics and time-varying-fields chapters"]],
+  p:[["Electrostatics",EE("electromagnetic-fields/electrostatics")],["Time-varying fields",EE("electromagnetic-fields/time-varying-fields")]] },
+
+{ id:"ee-calc", t:"Calculus and vector calculus", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 8 questions (2024: 3, 2025: 3, 2026: 2)", subj:"Engineering Mathematics",
+  f:["Directional derivatives and gradients","Divergence; flux through a sphere","Convex functions and minimizers (MSQ)","Improper definite integrals"],
+  r:[["Notes","Paul's Notes: Directional Derivatives",PAUL("CalcIII/DirectionalDeriv"),"Whole page"],
+     ["Notes","Paul's Notes: Curl and Divergence",PAUL("CalcIII/CurlDivergence"),"Whole page"],
+     ["Notes","Paul's Notes: Minimum and Maximum Values",PAUL("CalcI/MinMaxValues"),"Whole page"]],
+  p:[["Calculus",EE("engineering-mathematics/calculus")],["Vector calculus",EE("engineering-mathematics/vector-calculus")]] },
+
+{ id:"ee-conv", t:"Rectifiers and AC voltage controllers", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 6 questions (2024: 2, 2025: 2, 2026: 2)", subj:"Power Electronics",
+  f:["Average output and diode current of rectifiers with R-L or battery loads","Firing angle for a given power; minimum triac angle","Input power factor and fundamental-to-rms current ratio"],
+  r:[["Video","NPTEL: Power Electronics (Bhuvaneshwari)",N("108102145"),"Single-phase Uncontrolled Rectifiers and Single-phase Controlled Rectifiers lectures"],
+     ["Video","NPTEL: Power Electronics (Bhuvaneshwari)",N("108102145"),"The three-phase rectifier and AC voltage controller lectures that follow"]],
+  p:[["Rectifiers",EE("power-electronics/single-and-three-phase-rectifier")],["AC voltage controllers",EE("power-electronics/ac-voltage-controllers")]] },
+
+{ id:"ee-im", t:"Induction machines", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 6 questions (2024: 2, 2025: 2, 2026: 2)", subj:"Electrical Machines",
+  f:["Rotor resistance for maximum starting torque; slip and efficiency","V/f drives; torque-speed operating regions","Double-cage rotors; speed-drop tests"],
+  r:[["Video","NPTEL: Electrical Machines II (Bhattacharya)",N("108105131"),"The 3-phase induction motor weeks: slip, equivalent circuit, torque-slip characteristic, effect of rotor resistance, voltage and frequency"]],
+  p:[["Induction machines",EE("electrical-machines/induction-machines")]] },
+
+{ id:"ee-syn", t:"Synchronous and DC machines", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 6 questions (2024: 1, 2025: 3, 2026: 2)", subj:"Electrical Machines",
+  f:["Synchronizing an alternator; effect of excitation on current, power factor and load angle","Armature current from torque angle","DC series and shunt motor speed control; best-efficiency current"],
+  r:[["Video","NPTEL: Electrical Machines II (Bhattacharya)",N("108105131"),"The synchronous machine weeks: synchronizing to the bus, phasor diagrams, excitation"],
+     ["Video","NPTEL: Electrical Machines I (Bhattacharya)",N("108105155"),"The DC machine lectures: EMF and torque equations, shunt, series and compound characteristics"]],
+  p:[["Synchronous machines",EE("electrical-machines/synchronous-machines")],["Electrical machines",EE("electrical-machines")]] },
+
+{ id:"ee-dig", t:"Digital electronics: Boolean algebra, circuits, logic families", paper:"EE", tier:"Must-do", ev:"In 3 of 3 papers · 6 questions (2024: 3, 2025: 1, 2026: 2)", subj:"Digital Electronics",
+  f:["Simplify Boolean functions","Output of combinational circuits; flip-flop states after a clock edge","MOSFET switch logic"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 08–13: Boolean Algebra and K-maps"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 23–27: Decoders, Multiplexers; Lectures 28–34: Sequential Circuits"]],
+  p:[["Boolean algebra",EE("digital-electronics/boolean-algebra")],["Combinational circuits",EE("digital-electronics/combinational-circuits")]] },
+
+{ id:"ee-lti", t:"LTI systems and convolution", paper:"EE", tier:"High-yield", ev:"In 2 of 3 papers · 8 questions (2024: 4, 2025: 4, 2026: 0)", subj:"Signals and Systems",
+  f:["System properties: linear, causal, stable, time-invariant","Convolution, including a signal with its time reversal","Discrete-time output from an impulse response"],
+  r:[["Video","MIT RES.6-007 Lecture 4: Convolution",SS("lecture-4-convolution"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 5: Properties of LTI Systems",SS("lecture-5-properties-of-linear-time-invariant-systems"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 3: Signals and Systems, Part II",SS("lecture-3-signals-and-systems-part-ii"),"System properties"]],
+  note:"No LTI questions in 2026, after four a year in 2024 and 2025.",
+  p:[["Signals and systems",EE("signals-and-systems")]] },
+
+{ id:"ee-time", t:"Control: time response, block diagrams", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 3, 2025: 1, 2026: 1)", subj:"Control Systems",
+  f:["Rise time, settling time and time constant from step data","Comparing second-order pole positions; dominant-pole approximation","Block diagram reduction"],
+  r:[["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 2 Lecture 3 and Week 3 Lecture 1: transfer functions, block diagram and SFG reduction"],
+     ["Book","Zywno 5.2: Steady-State Error Analysis",ZY("5-2steady-state-error-analysis-in-an-equivalent-unit-feedback-loop"),"Whole section"]],
+  p:[["Time response",EE("control-systems/time-response-analysis")],["Block diagrams",EE("control-systems/block-diagram-and-signal-flow-graph")]] },
+
+{ id:"ee-dcdc", t:"DC-DC converters and choppers", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 2, 2025: 2, 2026: 1)", subj:"Power Electronics",
+  f:["Buck and boost: inductor value from ripple, input voltage from inductor current","Peak inductor current","Turn-off time available in a commutated chopper"],
+  r:[["Video","NPTEL: Power Electronics (Bhuvaneshwari)",N("108102145"),"The DC-DC converter lectures: buck, boost, buck-boost"]],
+  p:[["Choppers",EE("power-electronics/choppers-and-commutation-techniques")]] },
+
+{ id:"ee-lf", t:"Load flow and Y-bus", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 2, 2025: 1, 2026: 2)", subj:"Power Systems",
+  f:["Bus types (a UPS as a PV or PQ bus); Newton-Raphson Jacobian size","Y-bus with off-nominal transformers","Lossless three-bus power flow"],
+  r:[["Video","NPTEL: Power System Analysis (IIT Kharagpur)",N("117105140"),"Weeks 5–6: Load Flow Analysis"]],
+  p:[["Load flow",EE("power-system-analysis/load-flow-studies")]] },
+
+{ id:"ee-fault", t:"Faults, symmetrical components, protection", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 1, 2025: 1, 2026: 3)", subj:"Power Systems",
+  f:["Bus voltage during a symmetrical fault","Sequence components and their change after a phase shift","Relay characteristics; CT restraint current"],
+  r:[["Video","NPTEL: Power System Analysis (IIT Kharagpur)",N("117105140"),"Week 9: Symmetrical Fault; Week 10: Symmetrical Components; Week 11: Unbalanced Fault Analysis"]],
+  p:[["Faults",EE("power-system-analysis/symmetrical-components-and-faults")]] },
+
+{ id:"ee-stab", t:"Stability and economic dispatch", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 2, 2025: 2, 2026: 1)", subj:"Power Systems",
+  f:["Equal-area criterion: accelerating and decelerating areas","Plant output at a given incremental cost; losses at dispatch"],
+  r:[["Video","NPTEL: Power System Analysis (IIT Kharagpur)",N("117105140"),"Week 12: Power System Stability"],
+     ["Video","NPTEL: Power System Analysis (IIT Kharagpur)",N("117105140"),"Weeks 7–8: Optimal System Operation"]],
+  p:[["Stability",EE("power-system-analysis/power-system-stability")],["Generation cost",EE("power-system-analysis/power-generation-cost")]] },
+
+{ id:"ee-psmisc", t:"Lines, power factor correction, AGC and AVR", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 5 questions (2024: 2, 2025: 2, 2026: 1)", subj:"Power Systems",
+  f:["Line losses; load power factor for maximum voltage drop","Capacitor sizing for power factor correction","What AGC and AVR control"],
+  r:[["Video","NPTEL: Power System Analysis (IIT Kharagpur)",N("117105140"),"Weeks 2–4: line parameters, components and per-unit system, line performance"]],
+  p:[["Transmission lines",EE("power-system-analysis/transmission-line-parameters")]] },
+
+{ id:"ee-tr", t:"Transformers", paper:"EE", tier:"High-yield", ev:"In 2 of 3 papers · 4 questions (2024: 1, 2025: 0, 2026: 3)", subj:"Electrical Machines",
+  f:["Autotransformer rating from a two-winding transformer","Vector groups of three-phase banks","Operation at a different voltage and frequency; polarity"],
+  r:[["Video","NPTEL: Electrical Machines I (Bhattacharya)",N("108105155"),"The transformer lectures: equivalent circuit, regulation and efficiency, three-phase connections and vector group, autotransformer"]],
+  p:[["Electrical machines",EE("electrical-machines")]] },
+
+{ id:"ee-meas", t:"Measurements: bridges, errors, instrument transformers", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 4 questions (2024: 1, 2025: 2, 2026: 1)", subj:"Measurements",
+  f:["Balanced Wheatstone and AC bridges; bridge sensitivity","Limiting error of combined resistors","CT and PT features"],
+  r:[["Practice","ExamSIDE EE: Electrical and Electronics Measurement",EE("electrical-and-electronics-measurement"),"No free lecture set maps cleanly here; work the past questions"]],
+  p:[["Measurements",EE("electrical-and-electronics-measurement")]] },
+
+{ id:"ee-prob", t:"Probability", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 4 questions (2024: 1, 2025: 2, 2026: 1)", subj:"Engineering Mathematics",
+  f:["Conditional expectation","Density of a transformed variable (Y = X²); which transforms stay uniform","Coefficient minimizing mean squared error"],
+  r:[["Video","MIT 6.041SC Lecture 8: Continuous Random Variables",P41("unit-ii/lecture-8"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 11: Derived Distributions",P41("unit-ii/lecture-11"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 12: Iterated Expectations",P41("unit-ii/lecture-12"),"Whole lecture"]],
+  p:[["Probability",EE("engineering-mathematics/probability-and-statistics")]] },
+
+{ id:"ee-cx", t:"Complex analysis", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 4 questions (2024: 2, 2025: 1, 2026: 1)", subj:"Engineering Mathematics",
+  f:["Contour integrals by Cauchy's theorem and residues","Which functions are analytic; Taylor coefficients"],
+  r:[["Notes","MIT 18.04 lecture notes (Orloff)","https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/","Only the notes on Cauchy's theorem, Cauchy's integral formula and residues"]],
+  p:[["Complex variable",EE("engineering-mathematics/complex-variable")]] },
+
+{ id:"ee-ode", t:"Differential equations", paper:"EE", tier:"High-yield", ev:"In 3 of 3 papers · 4 questions (2024: 1, 2025: 1, 2026: 2)", subj:"Engineering Mathematics",
+  f:["Second-order ODEs with initial conditions","Which equations are nonlinear; variable-coefficient solutions","State equations with a step input"],
+  r:[["Notes","Paul's Notes: Differential Equations","https://tutorial.math.lamar.edu/Classes/DE/DE.aspx","First-order linear and second-order constant-coefficient chapters"]],
+  p:[["Differential equations",EE("engineering-mathematics/differential-equations")]] },
+
+{ id:"ee-dev", t:"Power devices and drives", paper:"EE", tier:"High-yield", ev:"In 2 of 3 papers · 4 questions (2024: 2, 2025: 0, 2026: 2)", subj:"Power Electronics",
+  f:["Fastest switching device; MOSFET turn-off waveform","Diode conduction loss from a linear model","Firing angle for regenerative braking"],
+  r:[["Video","NPTEL: Power Electronics (Bhuvaneshwari)",N("108102145"),"Power Devices lectures: Diodes and SCR; SCR, Triac, GTO and BJT; BJT, MOSFET and IGBT"]],
+  p:[["Power devices",EE("power-electronics/power-semiconductor-devices")]] },
+
+{ id:"ee-tran", t:"Transients in RL and RC circuits", paper:"EE", tier:"Skim", ev:"In 3 of 3 papers · 3 questions (2024: 1, 2025: 1, 2026: 1)", subj:"Electric Circuits",
+  f:["Capacitor voltage at 0⁺, at t and at ∞","Time constant after a switch operates"],
+  r:[["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 9: first-order RC and RL circuits"]],
+  p:[["Transient response",EE("electric-circuits/transient-response")]] },
+
+{ id:"ee-inv", t:"Inverters and PWM", paper:"EE", tier:"Skim", ev:"In 3 of 3 papers · 3 questions (2024: 1, 2025: 1, 2026: 1)", subj:"Power Electronics",
+  f:["Fundamental rms voltage under sinusoidal PWM","Switch rms current; square-wave VSI load current"],
+  r:[["Video","NPTEL: Power Electronics (Bhuvaneshwari)",N("108102145"),"DC-AC inverter lectures: single- and three-phase, modulation techniques"]],
+  p:[["Inverters",EE("power-electronics/inverters")]] },
+
+{ id:"ee-ss", t:"State-space analysis", paper:"EE", tier:"Skim", ev:"In 2 of 3 papers · 3 questions (2024: 0, 2025: 1, 2026: 2)", subj:"Control Systems",
+  f:["Gains that place poles","State-space form after a change of coordinates"],
+  r:[["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 11 Lectures 1, 4 and 5: state-space basics, canonical forms, solution"]],
+  note:"Rising: 0, 1 and 2 questions in 2024, 2025 and 2026.",
+  p:[["State space",EE("control-systems/state-space-analysis")]] }
 ];
 
 const TIERS = [
@@ -814,7 +983,8 @@ try { done = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { 
 const BR = [
   ["EC","Electronics & Communication",[2027,2,13],"Sat 13 Feb"],
   ["DA","Data Science & AI",[2027,2,14],"Sun 14 Feb"],
-  ["CS","Computer Science",[2027,2,6],"Sat 6 Feb"]
+  ["CS","Computer Science",[2027,2,6],"Sat 6 Feb"],
+  ["EE","Electrical Engineering",[2027,2,7],"Sun 7 Feb"]
 ];
 const BKEY = "gate27-branch";
 let b0 = (location.hash || "").slice(1).toUpperCase();
