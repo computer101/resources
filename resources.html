@@ -602,6 +602,77 @@ $("dDA").textContent = days(2027, 2, 14);
 render();
 }
 </script>
+<style>
+.fb-btn{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border:2px solid #04140d;border-radius:999px;background:var(--em);color:#04140d;font:inherit;font-weight:800;font-size:16px;cursor:pointer;box-shadow:4px 4px 0 #04140d}
+.fb-btn:hover{background:#ffd6e0}
+.fb-btn svg{width:20px;height:20px}
+.fb-panel{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 64px);z-index:50;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);border:2px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.fb-panel[hidden]{display:none}
+.fb-head{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--pink);padding:10px 14px;border-bottom:2px solid var(--ink)}
+.fb-head h2{margin:0;font-size:18px;font-weight:800}
+.fb-x{min-width:40px;min-height:40px;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:inherit;font-size:18px;font-weight:800;cursor:pointer}
+.fb-panel form{display:grid;gap:10px;padding:14px}
+.fb-panel label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.fb-panel input,.fb-panel textarea{font:inherit;font-size:16px;padding:8px 10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:0;width:100%}
+.fb-panel textarea{min-height:110px;resize:vertical}
+.fb-panel .fb-note{margin:0;font-size:13px;color:var(--mute)}
+.fb-send{min-height:44px;border:2px solid #04140d;background:var(--em);color:#04140d;font:inherit;font-weight:800;font-size:16px;cursor:pointer}
+.fb-send:disabled{opacity:.6;cursor:wait}
+.fb-status{margin:0;font-size:14px;font-weight:700}
+.fb-hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+@media print{.fb-btn,.fb-panel{display:none}}
+</style>
+<button type="button" class="fb-btn" id="fbBtn" aria-expanded="false" aria-controls="fbPanel">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5.1A8 8 0 1 1 21 12z"/></svg>
+  Message me
+</button>
+<div class="fb-panel" id="fbPanel" role="dialog" aria-labelledby="fbH" hidden>
+  <div class="fb-head">
+    <h2 id="fbH">Send a message</h2>
+    <button type="button" class="fb-x" id="fbX" aria-label="Close">&times;</button>
+  </div>
+  <form id="fbForm" novalidate>
+    <p class="fb-note">Found a broken link, a wrong topic, or want a personalised plan? This goes straight to my inbox.</p>
+    <label>Message<textarea name="message" id="fbMsg" required maxlength="4000"></textarea></label>
+    <label>Your email (optional, if you want a reply)<input type="email" name="email" id="fbMail" autocomplete="email"></label>
+    <input class="fb-hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit" class="fb-send" id="fbSend">Send</button>
+    <p class="fb-status" id="fbStatus" role="status" aria-live="polite"></p>
+  </form>
+</div>
+<script>
+{
+const TO = "saraswatarpan1@gmail.com";
+const btn = document.getElementById("fbBtn"), panel = document.getElementById("fbPanel"),
+      form = document.getElementById("fbForm"), msg = document.getElementById("fbMsg"),
+      mail = document.getElementById("fbMail"), send = document.getElementById("fbSend"),
+      status = document.getElementById("fbStatus");
+const gc = p => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({path: p, title: p, event: true}); } catch (_) {} };
+const open = v => { panel.hidden = !v; btn.setAttribute("aria-expanded", v); if (v) { msg.focus(); gc("feedback-open"); } else btn.focus(); };
+btn.addEventListener("click", () => open(panel.hidden));
+document.getElementById("fbX").addEventListener("click", () => open(false));
+document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !panel.hidden) open(false); });
+form.addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const text = msg.value.trim();
+  if (!text) { status.textContent = "Please write a message first."; msg.focus(); return; }
+  if (mail.value && !mail.checkValidity()) { status.textContent = "That email address doesn't look right."; mail.focus(); return; }
+  if (form._honey.value) return;
+  send.disabled = true; status.textContent = "Sending…";
+  const body = { message: text, _subject: "GATE resources site: new message", _template: "table", page: location.href };
+  if (mail.value) { body.email = mail.value; body._replyto = mail.value; }
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/" + TO, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(body) });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok && String(j.success) === "true") {
+      status.textContent = "Sent. Thank you!"; form.reset(); gc("feedback-sent");
+    } else throw new Error(j.message || r.status);
+  } catch (_) {
+    status.innerHTML = "Couldn't send right now. Please email <a href=\"mailto:" + TO + "\">" + TO + "</a>.";
+  } finally { send.disabled = false; }
+});
+}
+</script>
 <script data-goatcounter="https://resources.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
