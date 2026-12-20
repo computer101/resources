@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GATE 2027 high-yield resources</title>
+<meta name="claude:search" content="A study page for GATE 2027 Electronics and Communication (EC) and Data Science and AI (DA). Each high-yield topic lists only the exact free lectures, book sections and videos to study, with practice links and a done tick. Filter by paper, tier or search; it looks like a medicine box of green and pink blocks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0b0b,#eef5f1);--mute:light-dark(#4a524e,#a9bdb3);--em:#00a86b;--emd:light-dark(#007a4e,#3fd69b);--pink:light-dark(#ffd6e0,#4a2430);--line:light-dark(#d9dedb,#1d3a2c);--card:light-dark(#ffffff,#08201a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--emd);text-underline-offset:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--em);outline-offset:2px}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--em);color:#04140d}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:end}
+header h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;margin:0 0 12px}
+header p{margin:0;max-width:62ch;font-size:17px}
+.clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#ffffff;color:#04140d}
+.clock div{padding:14px 16px;border-left:2px solid #04140d}
+.clock div:first-child{border-left:0}
+.clock b{display:block;font-size:clamp(28px,4vw,44px);line-height:1;font-weight:800}
+.clock span{font-size:14px}
+.clock .pk{background:#ffd6e0}
+@media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>GATE 2027 high-yield resources</h1>
+      <p>Every topic from the past-paper analysis, with only the part of each free course, book or video you need. Tick a topic when you finish it; your ticks stay in this browser.</p>
+    </div>
+    <div class="clock" aria-label="Countdown and progress">
+      <div><b id="dEC">–</b><span>days to EC<br>Sat 13 Feb</span></div>
+      <div><b id="dDA">–</b><span>days to DA<br>Sun 14 Feb</span></div>
+      <div class="pk"><b id="prog">0/0</b><span>topics<br>done</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--ink);padding-block:12px}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.bar input[type=search]{flex:1 1 220px;font:inherit;font-size:16px;padding:10px 12px;border:2px solid var(--ink);background:var(--card);color:var(--ink);min-height:44px;border-radius:0}
+.seg{display:flex;flex-wrap:wrap;border:2px solid var(--ink)}
+.seg button{font:inherit;font-size:15px;font-weight:500;min-height:40px;padding:6px 12px;border:0;border-left:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--em)}
+.count{font-size:14px;color:var(--mute);margin-left:auto}
+@media(max-width:900px){.bar{position:static}}
+</style>
+<nav class="bar band" aria-label="Filters">
+  <div class="wrap">
+    <input type="search" id="q" placeholder="Search topics, courses or keywords" aria-label="Search">
+    <div class="seg" id="paper" role="group" aria-label="Paper">
+      <button type="button" data-v="all" aria-pressed="true">All papers</button>
+      <button type="button" data-v="EC" aria-pressed="false">EC</button>
+      <button type="button" data-v="DA" aria-pressed="false">DA</button>
+      <button type="button" data-v="Both" aria-pressed="false">Shared</button>
+    </div>
+    <div class="seg" id="tier" role="group" aria-label="Tier">
+      <button type="button" data-v="all" aria-pressed="true">All tiers</button>
+      <button type="button" data-v="Must-do" aria-pressed="false">Must-do</button>
+      <button type="button" data-v="High-yield" aria-pressed="false">High-yield</button>
+      <button type="button" data-v="Skim" aria-pressed="false">Skim</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="hide"> Hide done</label>
+    <span class="count" id="count"></span>
+  </div>
+</nav>
+
+<style>
+main .wrap{display:grid;gap:40px}
+.tierhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;border-top:6px solid var(--ink);padding-top:12px;margin:0 0 16px}
+.tierhead h2{font-size:clamp(26px,3.4vw,36px);line-height:1.05;margin:0;font-weight:800}
+.tierhead p{margin:0;color:var(--mute);max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:16px}
+.card{background:var(--card);border:2px solid var(--ink);display:grid;grid-template-rows:auto 1fr auto}
+.card.done{opacity:.55}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 16px;border-bottom:2px solid var(--ink)}
+.Must-do .top{background:var(--em);color:#04140d}
+.High-yield .top{background:var(--pink);color:var(--ink)}
+.Skim .top{background:transparent}
+.top h3{margin:0;font-size:20px;line-height:1.2;font-weight:800}
+.meta{margin:4px 0 0;font-size:14px}
+.tag{display:inline-block;font-size:13px;font-weight:700;border:1.5px solid currentColor;padding:0 6px;margin-right:6px}
+.tick{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;cursor:pointer;min-height:44px}
+.tick input{width:22px;height:22px;accent-color:#04140d}
+.body{padding:12px 16px 4px}
+.body h4{margin:8px 0 4px;font-size:14px;font-weight:700}
+.focus{margin:0 0 8px;padding-left:20px}
+.focus li{margin:2px 0}
+.res{list-style:none;margin:0;padding:0}
+.res li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 10px;padding:8px 0;border-top:1px solid var(--line)}
+.res li:first-child{border-top:0}
+.kind{font-size:13px;font-weight:700;color:var(--emd);padding-top:2px}
+.res a{font-weight:700}
+.part{display:block;font-size:15px}
+.dur{font-size:13px;color:var(--mute)}
+.prac{padding:10px 16px 14px;border-top:2px solid var(--ink);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.prac b{font-size:13px}
+.empty{padding:24px;border:2px dashed var(--line);text-align:center;color:var(--mute)}
+</style>
+<main class="band">
+  <div class="wrap" id="list">
+    <p class="empty">Loading topics…</p>
+  </div>
+</main>
+
+<style>
+footer{background:var(--pink);color:var(--ink)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px}
+footer h2{font-size:20px;margin:0 0 6px;font-weight:800}
+footer p{margin:0 0 8px;font-size:15px;max-width:65ch}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h2>How the portions were picked</h2>
+      <p>Each topic's "What to focus on" comes from the question patterns in the 2023–2026 EC papers and 2024–2026 DA papers. The lectures and sections listed are the ones whose titles match those patterns, checked against each course's own lecture list on 20 Dec 2026.</p>
+    </div>
+    <div>
+      <h2>About timestamps</h2>
+      <p>These are lecture-level and section-level pointers, not minute marks: watch the named lecture whole. Durations appear only where the course page publishes them. NPTEL lesson numbers follow the order on the course page.</p>
+    </div>
+    <div>
+      <h2>Practice</h2>
+      <p>Practice links go to ExamSIDE chapter lists and GATE Overflow. Keep the 2025 and 2026 papers unseen until you sit them as timed mocks; for DA, add GATE CS questions on shared topics.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const N = id => `https://nptel.ac.in/courses/${id}`;
+const YT = id => `https://youtu.be/${id}`;
+const EC = p => `https://questions.examside.com/past-years/gate/gate-ece/${p}`;
+const DA = p => `https://questions.examside.com/past-years/gate/gate-da/${p}`;
+const P41 = p => `https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/${p}/`;
+const LA1 = p => `https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/${p}/`;
+const LA2 = p => `https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/${p}/`;
+const LA3 = p => `https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/${p}/`;
+const SS = p => `https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/resources/${p}/`;
+const PAUL = p => `https://tutorial.math.lamar.edu/Classes/${p}.aspx`;
+const ZY = p => `https://pressbooks.library.torontomu.ca/controlsystems/chapter/${p}/`;
+const CS188 = p => `https://inst.eecs.berkeley.edu/~cs188/textbook/${p}.html`;
+const PDS = p => `https://runestone.academy/ns/books/published/pythonds3/${p}.html`;
+const OPAMP = p => `https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Operational_Amplifiers_and_Linear_Integrated_Circuits_-_Theory_and_Application_(Fiore)/${p}`;
+const DB = n => `https://codex.cs.yale.edu/avi/db-book/slides-dir/PDF-dir/ch${n}.pdf`;
+const ISLR = "https://hastie.su.domains/ISLR2/ISLRv2_corrected_June_2023.pdf.download.html";
+const SIXO2 = "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/resources/";
+
+/* kind: Video | Notes | Book | Slides. r = [kind, title, url, portion, duration?] */
+const T = [
+{ id:"ga", t:"General Aptitude", paper:"Both", tier:"Must-do", ev:"15 marks in every paper", subj:"General Aptitude",
+  f:["Verbal: grammar, word meaning, short reading passages","Quantitative: percentages, ratios, averages, simple probability, data interpretation","Analytical: logic puzzles, seating and ordering","Spatial: paper folding, cube faces, mirror images"],
+  r:[["Practice","GATE Overflow: Quantitative Aptitude","https://gateoverflow.in/questions/general-aptitude/quantitative-aptitude","Do 10 a day; it is the largest GA category"],
+     ["Practice","GATE Overflow: Verbal Aptitude","https://gateoverflow.in/questions/general-aptitude/verbal-aptitude","5 a day"],
+     ["Practice","GATE Overflow: Analytical Aptitude","https://gateoverflow.in/questions/general-aptitude/analytical-aptitude","5 a day"],
+     ["Practice","GATE Overflow: Spatial Aptitude","https://gateoverflow.in/questions/general-aptitude/spatial-aptitude","All of them once; there are about 200"]],
+  p:[["ExamSIDE EC: numerical ability",EC("general-aptitude/numerical-ability")],["Verbal ability",EC("general-aptitude/verbal-ability")],["Logical reasoning",EC("general-aptitude/logical-reasoning")]] },
+
+{ id:"prob", t:"Probability: random variables, exponential, Bayes, CDFs, covariance, CLT", paper:"Both", tier:"Must-do", ev:"EC maths 9 marks over 3 papers; DA's largest subject (15 → 19 → 21 marks)", subj:"Probability",
+  f:["Bayes posterior from a two-stage experiment","PMF, PDF and CDF, including reading probabilities off a mixed or piecewise CDF","Exponential distribution and the memoryless property","Expectation, variance, covariance and correlation of derived variables; iterated expectation","CLT approximations"],
+  r:[["Video","MIT 6.041SC Lecture 2: Conditioning and Bayes' Rule",P41("unit-i/lecture-2"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 5: Discrete RVs, PMFs, Expectations",P41("unit-i/lecture-5"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 8: Continuous Random Variables",P41("unit-ii/lecture-8"),"Whole lecture: PDFs, CDFs, exponential"],
+     ["Video","MIT 6.041SC Lecture 11: Derived Distributions; Convolution; Covariance and Correlation",P41("unit-ii/lecture-11"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 12: Iterated Expectations",P41("unit-ii/lecture-12"),"Whole lecture: conditional expectation"],
+     ["Video","MIT 6.041SC Lecture 20: Central Limit Theorem",P41("unit-iv/lecture-20"),"Whole lecture"],
+     ["Video","StatQuest: Bayes' Theorem",YT("9wCnvr7Xw4E"),"Quick refresher before the PYQs"],
+     ["Video","StatQuest: Covariance",YT("qtaqvPAeEJY"),"Then Correlation (next item)"],
+     ["Video","StatQuest: Pearson's Correlation",YT("xZ_z8KWkhXE"),"Whole video"]],
+  p:[["Bayes",DA("probability-and-statistics/conditional-joint-marginal-probability-bayes-theorem")],["Random variables",DA("probability-and-statistics/random-variables-probability-distributions")],["Expectation and CLT",DA("probability-and-statistics/expectation-variance-central-limit-theorem")],["Covariance",DA("probability-and-statistics/mean-median-mode-sd-correlation-covariance")],["EC probability",EC("engineering-mathematics/probability-and-statistics")]] },
+
+{ id:"la", t:"Linear algebra: rank, eigenvalues, projections, SVD", paper:"Both", tier:"Must-do", ev:"EC 8 marks; DA 10 · 12 · 8 marks, projections every year", subj:"Linear algebra",
+  f:["Rank and the number of solutions of Ax = b; dimension of the null space","Projection matrix P = A(AᵀA)⁻¹Aᵀ: P² = P, symmetric, eigenvalues 0 and 1","Eigenvalues from trace and determinant; triangular and structured matrices","Matrix powers by diagonalization","Singular values as square roots of the eigenvalues of AᵀA"],
+  r:[["Video","MIT 18.06SC: Solving Ax = 0, pivot variables",LA1("solving-ax-0-pivot-variables-special-solutions"),"Whole session"],
+     ["Video","MIT 18.06SC: Solving Ax = b, row reduced form R",LA1("solving-ax-b-row-reduced-form-r"),"Whole session: the rank cases"],
+     ["Video","MIT 18.06SC: The Four Fundamental Subspaces",LA1("the-four-fundamental-subspaces"),"Whole session"],
+     ["Video","MIT 18.06SC: Projections onto Subspaces",LA2("projections-onto-subspaces"),"Whole session"],
+     ["Video","MIT 18.06SC: Projection Matrices and Least Squares",LA2("projection-matrices-and-least-squares"),"Whole session"],
+     ["Video","MIT 18.06SC: Eigenvalues and Eigenvectors",LA2("eigenvalues-and-eigenvectors"),"Whole session"],
+     ["Video","MIT 18.06SC: Diagonalization and Powers of A",LA2("diagonalization-and-powers-of-a"),"Whole session"],
+     ["Video","MIT 18.06SC: Singular Value Decomposition",LA3("singular-value-decomposition"),"Whole session"],
+     ["Video","3Blue1Brown, chapter 14: Eigenvectors and eigenvalues",YT("PFDu9oVAE-g"),"Watch first, for intuition"]],
+  p:[["DA eigenvalues",DA("linear-algebra/eigenvalues-eigenvectors-lu-qr-decomposition")],["DA subspaces",DA("linear-algebra/vectors-vector-spaces-subspaces-linear-dependence-independence")],["DA rank",DA("linear-algebra/determinant-rank-nullity-quadratic-forms")],["EC linear algebra",EC("engineering-mathematics/linear-algebra")]] },
+
+{ id:"calc", t:"Calculus: extrema, limits, series", paper:"Both", tier:"Must-do", ev:"EC 9 marks, every paper; DA extrema every year", subj:"Calculus",
+  f:["Local and global extrema on an interval; first and second derivative tests","Limits, continuity and differentiability at a point","Series convergence tests (EC)","Double integrals over simple regions (EC)"],
+  r:[["Notes","Paul's Notes: Minimum and Maximum Values",PAUL("CalcI/MinMaxValues"),"Whole page"],
+     ["Notes","Paul's Notes: Finding Absolute Extrema",PAUL("CalcI/AbsExtrema"),"Whole page"],
+     ["Notes","Paul's Notes: The Shape of a Graph, Part II",PAUL("CalcI/ShapeofGraphPtII"),"Second derivative test only"],
+     ["Notes","Paul's Notes: One-Sided Limits",PAUL("CalcI/OneSidedLimits"),"Whole page"],
+     ["Notes","Paul's Notes: Continuity",PAUL("CalcI/Continuity"),"Whole page"],
+     ["Notes","Paul's Notes: Convergence of Series",PAUL("CalcII/ConvergenceOfSeries"),"EC only"],
+     ["Notes","Paul's Notes: Ratio Test",PAUL("CalcII/RatioTest"),"EC only"],
+     ["Notes","Paul's Notes: Double Integrals",PAUL("CalcIII/DoubleIntegrals"),"EC only"]],
+  p:[["DA extrema",DA("calculus-and-optimization/maxima-and-minima-optimization-involving-a-single-variable")],["DA limits",DA("calculus-and-optimization/functions-of-a-single-variable-limit-continuity-differentiability-taylor-series")],["EC calculus",EC("engineering-mathematics/calculus")]] },
+
+{ id:"rp", t:"Random processes, PSD, noise through LTI systems", paper:"EC", tier:"Must-do", ev:"13 marks, every paper", subj:"Communications",
+  f:["WSS processes, autocorrelation and its Fourier pair, the PSD","Output PSD = |H(f)|² × input PSD","White Gaussian noise through an RC low-pass filter: output noise power","Gaussian process properties"],
+  r:[["Video",`NPTEL: Principles of Communication Systems I (Jagannatham)`,N("108104091"),"Weeks 11–12 only: Random Processes and WSS (20:18); PSD for WSS Random Process (19:44); Transmission of WSS Random Process Through LTI System (36:06); Gaussian Process and White Noise, AWGN (36:43); WGN Through RC Low Pass Filter (40:20)","5 lessons · 2 h 33 min"],
+     ["Video","NPTEL: Analog Communication (Goutam Das)",N("117105143"),"Lecture 13 Power Spectral Density, Lecture 14 PSD of Random Signal"]],
+  p:[["ExamSIDE: random signals and noise",EC("communications/random-signals-and-noise")]] },
+
+{ id:"lti", t:"LTI systems, convolution, DTFT, difference equations", paper:"EC", tier:"Must-do", ev:"13 marks, every paper", subj:"Signals & Systems",
+  f:["CT and DT convolution","Impulse response of cascaded and parallel systems","Causality and stability from h(t) or h[n]","DTFT of standard sequences","Second-order difference equations"],
+  r:[["Video","MIT RES.6-007 Lecture 4: Convolution",SS("lecture-4-convolution"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 5: Properties of LTI Systems",SS("lecture-5-properties-of-linear-time-invariant-systems"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 6: Systems Represented by Differential Equations",SS("lecture-6-systems-represented-by-differential-equations"),"Whole lecture, including difference equations"],
+     ["Video","MIT RES.6-007 Lecture 11: Discrete-Time Fourier Transform",SS("lecture-11-discrete-time-fourier-transform"),"Whole lecture"]],
+  p:[["DT LTI systems",EC("signals-and-systems/discrete-time-linear-time-invariant-systems")],["CT LTI systems",EC("signals-and-systems/continuous-time-linear-invariant-system")],["DTFT",EC("signals-and-systems/discrete-time-signal-fourier-series-fourier-transform")]] },
+
+{ id:"circ", t:"Circuit analysis: node, mesh, theorems, RLC", paper:"EC", tier:"Must-do", ev:"12 marks, every paper", subj:"Networks",
+  f:["Nodal analysis with a supernode","Mesh analysis with a supermesh","Superposition, Thevenin and Norton (including dependent sources)","Series and parallel RLC resonance"],
+  r:[["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 4: all nodal-analysis lessons, ending with Nodal analysis summary"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 5: Mesh analysis, Supermesh, Nodal versus mesh, Superposition theorem"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 6: Thevenin's theorem and Norton's theorem, with their worked examples"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 11: Series and parallel RLC circuits"]],
+  p:[["Network theorems",EC("network-theory/network-theorems")]] },
+
+{ id:"carrier", t:"Carrier transport", paper:"EC", tier:"Must-do", ev:"12 marks, every paper", subj:"Electronic Devices",
+  f:["Drift current, mobility and conductivity","Diffusion current and the Einstein relation","Continuity equation; excess carriers and diffusion length","Quasi-Fermi levels under injection"],
+  r:[["Video","NPTEL: Fundamentals of Semiconductor Devices (Nath)",N("108108122"),"Lessons 10–14 (Week 3): scattering and mobility, diffusion, drift-diffusion, continuity equation","5 lessons"]],
+  p:[["Semiconductor physics",EC("electronic-devices-and-vlsi/semiconductor-physics")]],
+  note:"No lecture title names quasi-Fermi levels; study them from your PYQ solutions." },
+
+{ id:"seq", t:"Sequential circuits", paper:"EC", tier:"Must-do", ev:"11 marks, every paper", subj:"Digital Circuits",
+  f:["SR, JK, D and T flip-flop tables and conversions","Ripple and synchronous counters: mod-N, flip-flop count","Shift registers","Timing diagrams; simple finite state machines"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 28–34: Sequential Circuits (latches, flip-flops; Week 8 adds counters and shift registers)","7 lectures"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 35–36: Finite State Machine"]],
+  p:[["Sequential circuits",EC("digital-circuits/sequential-circuits")]] },
+
+{ id:"tl", t:"Transmission lines and Smith chart", paper:"EC", tier:"Must-do", ev:"11 marks, every paper", subj:"Electromagnetics",
+  f:["Z₀, propagation constant, reflection coefficient","Input impedance of a terminated line; quarter-wave and half-wave cases","VSWR","Reading a Smith chart; quarter-wave and stub matching"],
+  r:[["Video","NPTEL: Transmission Lines and EM Waves (Shevgaonkar)",N("117101056"),"Lectures 2–5: line equations, Z₀ and reflection coefficient, impedance transformation, lossless lines and VSWR","4 lectures"],
+     ["Video","NPTEL: Transmission Lines and EM Waves (Shevgaonkar)",N("117101056"),"Lecture 7 Smith Chart, Lecture 12 Impedance Matching"]],
+  p:[["Transmission lines",EC("electromagnetics/transmission-lines")]] },
+
+{ id:"ft", t:"Continuous-time Fourier transform", paper:"EC", tier:"Must-do", ev:"10 marks, every paper", subj:"Signals & Systems",
+  f:["Standard pairs: rect ↔ sinc, exponentials","Shift, scaling, duality and modulation properties","Signal energy by Parseval","Transform of periodic signals"],
+  r:[["Video","MIT RES.6-007 Lecture 8: Continuous-Time Fourier Transform",SS("lecture-8-continuous-time-fourier-transform"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 9: Fourier Transform Properties",SS("lecture-9-fourier-transform-properties"),"Whole lecture"]],
+  p:[["Fourier transform",EC("signals-and-systems/fourier-transform")]] },
+
+{ id:"diode", t:"Diode circuits", paper:"EC", tier:"Must-do", ev:"10 marks, every paper", subj:"Analog Circuits",
+  f:["Clipper and clamper output waveforms","Half- and full-wave rectifiers: peak and ripple","Zener regulator and its load range","Piecewise-linear diode models"],
+  r:[["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 05–06: Analysis of Simple Non-Linear Circuit (the diode circuits)"],
+     ["Book","Fiore, Semiconductor Devices: Chapter 3, Diode Applications","https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Semiconductor_Devices_-_Theory_and_Application_(Fiore)/03%3A_Diode_Applications","Whole chapter"]],
+  p:[["Diodes",EC("analog-circuits/diodes")]] },
+
+{ id:"opamp", t:"Op-amp circuits", paper:"EC", tier:"Must-do", ev:"9 marks, every paper", subj:"Analog Circuits",
+  f:["Virtual short; inverting, non-inverting, summing and difference gains","Integrator and differentiator outputs","Comparators and Schmitt-trigger thresholds","First-order active filter cut-offs"],
+  r:[["Book","Fiore, Op Amps: Chapter 4, Basic Op Amp Circuits",OPAMP("04%3A_Basic_Op_Amp_Circuits"),"Whole chapter"],
+     ["Book","Fiore, Op Amps: Chapter 7, Nonlinear Circuits",OPAMP("07%3A_Nonlinear_Circuits"),"Comparator sections"],
+     ["Book","Fiore, Op Amps: Chapter 10, Integrators and Differentiators",OPAMP("10%3A_Integrators_and_Differentiators"),"Whole chapter"],
+     ["Book","Fiore, Op Amps: Chapter 11, Active Filters",OPAMP("11%3A_Active_Filters"),"First-order filters only"]],
+  p:[["Operational amplifier",EC("analog-circuits/operational-amplifier")]] },
+
+{ id:"info", t:"Information theory and coding", paper:"EC", tier:"Must-do", ev:"8 marks, every paper", subj:"Communications",
+  f:["Entropy of a source; mutual information","Channel capacity; Shannon C = B log₂(1 + SNR)","Huffman average length","Hamming codes: minimum distance, correction ability, syndrome"],
+  r:[["Video","NPTEL: An Introduction to Information Theory (Banerjee)",N("117104129"),"Lessons 1.2 Measure of Information, 2.3 Huffman Coding, 5.2 Channel Capacity, 7.1 Gaussian Channel"],
+     ["Notes","MIT 6.02 notes, Chapter 5: Error Correction Codes",SIXO2+"mit6_02f12_chap05/","Whole chapter"],
+     ["Notes","MIT 6.02 notes, Chapter 6: Linear Block Codes and Syndrome Decoding",SIXO2+"mit6_02f12_chap06/","Whole chapter"],
+     ["Video","NPTEL: Principles of Communication Systems II (Jagannatham)",N("108104098"),"Week 7: Introduction to channel coding, Hamming Distance","31:19"]],
+  p:[["Information theory",EC("communications/fundamentals-of-information-theory")]] },
+
+{ id:"twoport", t:"Two-port parameters, maximum power transfer", paper:"EC", tier:"Must-do", ev:"6 marks, every paper", subj:"Networks",
+  f:["y, z, h and g parameters of small networks","Converting between parameter sets; reciprocity","Maximum power transfer and conjugate matching"],
+  r:[["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 6: Maximum power transfer theorem, Two port parameters, y parameters and examples"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 7: z, h and g parameters with examples, relationships between parameters, reciprocity"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 12: Maximum power transfer and conjugate matching"]],
+  p:[["Two-port networks",EC("network-theory/two-port-networks")]] },
+
+{ id:"control", t:"Control: frequency response, transfer functions, state space", paper:"EC", tier:"Must-do", ev:"6 marks each, every paper", subj:"Control Systems",
+  f:["Closed-loop transfer function and block-diagram reduction","Bode asymptotes; gain and phase margins; Nyquist","Transfer function from state equations: C(sI − A)⁻¹B + D","Matrix exponential; eigenvalues of A as poles"],
+  r:[["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 2 Lecture 3 Transfer function and block diagram; Week 3 Lecture 1 Block diagram and SFG reduction"],
+     ["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 6 Lectures 2–4: Polar plot and Nyquist, special cases, Bode plot analysis"],
+     ["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 11 Lectures 1, 4 and 5: state-space basics, canonical forms, solution and matrix exponential"],
+     ["Book","Zywno, Introduction to Control Systems: 11.1 Gain Margin from Bode Plot",ZY("11-1-gain-margin-from-bode-plot"),"Then 11.2 (next item)"],
+     ["Book","Zywno: 11.2 Definition of Phase Margin",ZY("11-2definition-of-phase-margin"),"Whole section"]],
+  p:[["Frequency response",EC("control-systems/frequency-response-analysis")],["State space",EC("control-systems/state-space-analysis")],["Block diagrams",EC("control-systems/signal-flow-graph-and-block-diagram")]] },
+
+{ id:"py", t:"Python output tracing", paper:"DA", tier:"Must-do", ev:"14 marks, every paper", subj:"Programming",
+  f:["List mutation, aliasing and slicing","Dictionaries and tuples","Global and nested scope","Recursion traces","List comprehensions and string methods"],
+  r:[["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 2 Lectures 2–5: strings, lists, control flow, functions"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 3 Lecture 2 Manipulating lists; Lecture 8 Recursion"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 4 Lecture 5 Tuples and dictionaries; Lecture 7 List comprehension"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 6 Lecture 2: Global scope, nested functions"],
+     ["Notes","Python Tutorial, Chapter 5: Data Structures","https://docs.python.org/3/tutorial/datastructures.html","Whole chapter"],
+     ["Notes","Python Tutorial, 9.2: Python Scopes and Namespaces","https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces","Section 9.2 only"]],
+  p:[["Python programming",DA("python-programming/python-programming")]] },
+
+{ id:"sort", t:"Sorting, binary search, BFS/DFS", paper:"DA", tier:"Must-do", ev:"16 marks, every paper", subj:"Algorithms",
+  f:["Passes, swaps and comparisons in bubble, selection and insertion sort","Merge and quick sort steps and complexity","Binary search comparisons and off-by-one bugs","BFS and DFS visit order; topological sort"],
+  r:[["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 3 Lectures 4, 6, 7: binary search, selection sort, insertion sort"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 4 Lectures 1–4: mergesort and quicksort with analysis"],
+     ["Video","NPTEL: Design and Analysis of Algorithms (Mukund)",N("106106131"),"Week 3: BFS, DFS, Applications of BFS and DFS, topological sort"],
+     ["Book","Miller & Ranum, 5.7 The Bubble Sort",PDS("SortSearch/TheBubbleSort"),"Bubble sort is not in the NPTEL course"],
+     ["Book","Miller & Ranum, 5.4 The Binary Search",PDS("SortSearch/TheBinarySearch"),"Whole section"]],
+  p:[["Searching and sorting",DA("algorithms/searching-and-sorting")],["Graphs",DA("data-structures/graphs")]] },
+
+{ id:"sql", t:"SQL output, relational algebra, FDs and normal forms", paper:"DA", tier:"Must-do", ev:"18 marks, every paper", subj:"DBMS",
+  f:["Rows returned by nested, GROUP BY and HAVING queries; NULL handling; joins","Result size and meaning of relational algebra expressions","Attribute closure, candidate keys, highest normal form"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 2 Lectures 6–10: Introduction to SQL and Intermediate SQL","5 lectures"],
+     ["Video","NPTEL: Data Base Management System",N("106105175"),"Week 3 Lecture 11 Advanced SQL, Lecture 12 Formal Relational Query Languages"],
+     ["Video","NPTEL: Data Base Management System",N("106105175"),"Week 4 Lectures 16–20: Relational Database Design","5 lectures"],
+     ["Slides","Silberschatz slides, Chapter 2: Relational Model",DB(2),"Relational algebra part"],
+     ["Slides","Silberschatz slides, Chapter 7: Relational Database Design",DB(7),"FDs, closure, BCNF and 3NF"]],
+  p:[["SQL",DA("database-management-system-and-warehousing/structured-query-language")],["Relational algebra",DA("database-management-system-and-warehousing/relational-algebra")],["FDs and normalization",DA("database-management-system-and-warehousing/functional-dependencies-and-normalization")]] },
+
+{ id:"ml4", t:"Neural-net parameter counts, hierarchical clustering, Naive Bayes, PCA", paper:"DA", tier:"Must-do", ev:"About 18 marks, every paper", subj:"Machine Learning",
+  f:["Count weights and biases layer by layer; ReLU outputs","Merge order under single, complete and average linkage","Naive Bayes class prediction from a small count table","PCA: covariance eigenvectors and variance explained"],
+  r:[["Video","StatQuest: Neural Networks Part 1",YT("CqOfi41LfDw"),"Whole video"],
+     ["Video","StatQuest: ReLU in Action",YT("68BZ5f7P94E"),"Whole video"],
+     ["Video","StatQuest: Hierarchical Clustering",YT("7xHsRkOdVwo"),"Whole video"],
+     ["Video","StatQuest: Naive Bayes",YT("O2L2Uv9pdDA"),"Then Gaussian Naive Bayes (next item)"],
+     ["Video","StatQuest: Gaussian Naive Bayes",YT("H3EjCKtlVog"),"Whole video"],
+     ["Video","StatQuest: PCA Step-by-Step",YT("FgakZw6K1QQ"),"Whole video"],
+     ["Book","ISL (2nd ed.) free PDF",ISLR,"Sections 4.4.4 Naive Bayes, 12.2 PCA, 12.4.2 Hierarchical Clustering"],
+     ["Video","NPTEL: Introduction to Machine Learning (Ravindran)",N("106106139"),"Lesson 52 Naive Bayes, Lesson 61 Hierarchical Clustering"]],
+  p:[["Neural networks",DA("machine-learning/neural-networks")],["Clustering",DA("machine-learning/clustering-algorithms")],["Classification",DA("machine-learning/classification-algorithms")],["Dimensionality reduction",DA("machine-learning/dimensionality-reduction")]] },
+
+{ id:"ai3", t:"Propositional logic, minimax, A*", paper:"DA", tier:"Must-do", ev:"13 marks, every paper", subj:"Artificial Intelligence",
+  f:["Validity, satisfiability, entailment; CNF and resolution","Minimax root value; branches cut by alpha-beta","A*: f = g + h; admissible heuristics; expansion order"],
+  r:[["Video","NPTEL: AI Foundations and Algorithms (Mausam)",N("106102220"),"Week 3: Greedy Best First Search and A* (Part 2), Analysis of A* (Part 3), Admissible Heuristics (Part 6)"],
+     ["Video","NPTEL: AI Foundations and Algorithms (Mausam)",N("106102220"),"Week 5 Lessons 1–4: Minimax, example, Alpha-Beta Pruning, its analysis"],
+     ["Video","NPTEL: AI Foundations and Algorithms (Mausam)",N("106102220"),"Week 7: Syntax (Part 2), Semantics (Part 3), Resolution (Part 5)"],
+     ["Notes","CS188 textbook 1.4: Informed Search",CS188("search/informed"),"A* and heuristics"],
+     ["Notes","CS188 textbook 3.2: Minimax",CS188("games/minimax"),"Includes alpha-beta"],
+     ["Notes","CS188 textbook 10.3: Propositional Logic",CS188("logic/propositional"),"Then 10.4 Propositional Logical Inference"]],
+  p:[["Search",DA("artificial-intelligence/search-algorithms-informed-uninformed-adversarial")],["Logic",DA("artificial-intelligence/logic-propositional-predicate")]] },
+
+{ id:"amp", t:"BJT and MOSFET amplifiers", paper:"EC", tier:"High-yield", ev:"8 marks in 2 of 3 papers", subj:"Analog Circuits",
+  f:["DC operating point","Small-signal gm, rπ and ro","CE/CS gain −gm(R_C ∥ r_o); CC/CD gain near 1","CB/CG input resistance"],
+  r:[["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 14–21: BJT/MOSFET bias circuits and their linearization"],
+     ["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 24–34: Common Emitter and Common Source amplifiers"],
+     ["Video","NPTEL: Analog Electronic Circuits (Mandal)",N("108105158"),"Lectures 44–48: Common Collector and Common Drain"]],
+  p:[["BJT",EC("analog-circuits/bipolar-junction-transistor")],["FET and MOSFET",EC("analog-circuits/fet-and-mosfet")]] },
+
+{ id:"devphys", t:"Device physics: p-n junction, BJT, MOSFET", paper:"EC", tier:"High-yield", ev:"7 marks; 5 of them in 2026", subj:"Electronic Devices",
+  f:["Built-in potential, depletion width, junction capacitance, breakdown","BJT operation; Early voltage","MOS capacitor and threshold voltage","MOSFET I–V, body effect, short-channel effects and scaling"],
+  r:[["Video","NPTEL: Fundamentals of Semiconductor Devices (Nath)",N("108108122"),"Lessons 15–19 and 21: p-n junction in equilibrium and bias, breakdown"],
+     ["Video","NPTEL: Fundamentals of Semiconductor Devices (Nath)",N("108108122"),"Lessons 25–28: BJT"],
+     ["Video","NPTEL: Fundamentals of Semiconductor Devices (Nath)",N("108108122"),"Lessons 30–37: MOS capacitor, threshold voltage, MOSFET, short-channel effects"]],
+  p:[["P-N junction",EC("electronic-devices-and-vlsi/pn-junction")],["BJT and FET",EC("electronic-devices-and-vlsi/bjt-and-fet")],["MOSFET",EC("electronic-devices-and-vlsi/ic-basics-and-mosfet")]] },
+
+{ id:"pw", t:"Plane waves: polarization, reflection", paper:"EC", tier:"High-yield", ev:"7 marks in 2 of 3 papers", subj:"Electromagnetics",
+  f:["Propagation constant, intrinsic impedance, loss tangent, skin depth","Polarization type and handedness","Reflection and transmission at normal incidence","Brewster angle; total internal reflection"],
+  r:[["Video","NPTEL: Transmission Lines and EM Waves (Shevgaonkar)",N("117101056"),"Lectures 21–23: uniform plane wave, propagation, wave polarization"],
+     ["Video","NPTEL: Transmission Lines and EM Waves (Shevgaonkar)",N("117101056"),"Lectures 30–34: dielectric interface, reflection and refraction, total internal reflection, polarization at interface, conducting boundary"]],
+  p:[["Uniform plane waves",EC("electromagnetics/uniform-plane-waves")]] },
+
+{ id:"routh", t:"Routh stability, steady-state error, signal-flow graphs", paper:"EC", tier:"High-yield", ev:"8 marks in 2 of 3 papers", subj:"Control Systems",
+  f:["Routh array and the range of K for stability","Error constants Kp, Kv, Ka by system type","Mason's gain formula"],
+  r:[["Book","Zywno 2.3: The Routh-Hurwitz Criterion",ZY("2-3stability-in-s-domain-the-routh-hurwitz-criterion-of-stability"),"Whole section"],
+     ["Book","Zywno 2.4: Stable Range for a Proportional Controller",ZY("2-4determining-stable-range-for-proportional-controller-operations"),"The range-of-K method"],
+     ["Book","Zywno 5.2: Steady-State Error Analysis",ZY("5-2steady-state-error-analysis-in-an-equivalent-unit-feedback-loop"),"Whole section"],
+     ["Book","Zywno 3.2: Signal Flow Graphs",ZY("signal-flow-graphs"),"Then 3.3 Examples"],
+     ["Video","NPTEL: Control Engineering (Pasumarthy)",N("108106098"),"Week 4 Lecture 2: Routh Hurwitz criterion"]],
+  p:[["Stability",EC("control-systems/stability")],["Time response",EC("control-systems/time-response-analysis")]] },
+
+{ id:"mux", t:"MUX, ADC/DAC, number systems, memory", paper:"EC", tier:"High-yield", ev:"11 marks as a group, every paper", subj:"Digital Circuits",
+  f:["Realizing functions with a MUX; decoder outputs","2's and 10's complement; signed ranges; floating point basics","ADC resolution; R-2R DAC output","Memory size and address decoding"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 03–07: Number System"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 23–27: Decoders, Multiplexers, PLA"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 37–40: Data Converters; Lectures 41–43: Memory"]],
+  p:[["Combinational circuits",EC("digital-circuits/combinational-circuits")],["Number systems",EC("digital-circuits/number-system-and-code-convertions")],["ADC/DAC",EC("digital-circuits/analog-to-digital-and-digital-to-analog-converters")],["Memories",EC("digital-circuits/semiconductor-memories")]] },
+
+{ id:"bool", t:"Boolean algebra and K-maps", paper:"EC", tier:"High-yield", ev:"5 marks, 4 of them in 2026", subj:"Digital Circuits",
+  f:["K-map minimization in SOP and POS, with don't-cares","Prime implicants","Equivalent expressions (often MSQ)"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 08–13: Boolean Algebra (Week 3 covers K-maps)"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 14–15: Logic Gates"]],
+  p:[["Boolean algebra",EC("digital-circuits/boolean-algebra")],["Logic gates",EC("digital-circuits/logic-gates")]] },
+
+{ id:"mod", t:"AM, FM and digital modulation", paper:"EC", tier:"High-yield", ev:"9 marks; QAM and QPSK new in 2026", subj:"Communications",
+  f:["AM power, efficiency and modulation index; DSB-SC and SSB bandwidth","FM: β and Carson's rule","BPSK, QPSK and QAM bandwidth and error rate","Matched filter; superheterodyne image frequency"],
+  r:[["Video","NPTEL: Principles of Communication Systems I (Jagannatham)",N("108104091"),"Lec 10, 11, 13, 14, 19: AM intro, spectrum, power, DSB-SC, SSB"],
+     ["Video","NPTEL: Principles of Communication Systems I (Jagannatham)",N("108104091"),"Lec 28, 29, 33: angle modulation, FM with sinusoid, FM bandwidth and Carson's rule"],
+     ["Video","NPTEL: Principles of Communication Systems II (Jagannatham)",N("108104098"),"Matched Filter (27:04); BPSK and BER (32:47); QPSK intro (22:07); QPSK BER and SER (36:20); M-ary QAM Parts I–II (22:37, 40:43)","6 lessons · 3 h 1 min"],
+     ["Video","NPTEL: Communication Engineering (Surendra Prasad)",N("117102059"),"Lectures 12–13: Superhet Receiver"]],
+  p:[["Analog communication",EC("communications/analog-communication-systems")],["Digital communication",EC("communications/digital-communication-systems")],["Noise in digital comm",EC("communications/noise-in-digital-communication")]] },
+
+{ id:"sig", t:"Signal basics, sampling, phasors", paper:"EC", tier:"High-yield", ev:"12 marks; 7 of them in 2026", subj:"Signals & Systems",
+  f:["Energy and power; system properties (linear, time-invariant, causal, stable)","Nyquist rate and aliasing","Laplace transform and ROC","Phasor solution of RLC circuits"],
+  r:[["Video","MIT RES.6-007 Lecture 3: Signals and Systems, Part II",SS("lecture-3-signals-and-systems-part-ii"),"System properties"],
+     ["Video","MIT RES.6-007 Lecture 16: Sampling",SS("lecture-16-sampling"),"Whole lecture"],
+     ["Video","MIT RES.6-007 Lecture 20: The Laplace Transform",SS("lecture-20-the-laplace-transform"),"Whole lecture"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 12: Steady state response and Phasors, Phasors cont'd"]],
+  p:[["Sampling",EC("signals-and-systems/sampling")],["Laplace",EC("signals-and-systems/continuous-time-signal-laplace-transform")],["Sinusoidal steady state",EC("network-theory/sinusoidal-steady-state-response")]] },
+
+{ id:"vec", t:"Vector calculus and complex analysis", paper:"EC", tier:"High-yield", ev:"8 marks as a pair, every paper", subj:"Engineering Maths",
+  f:["Gradient, directional derivative, surface normal","Divergence and curl; Green, Stokes and divergence theorems","Analytic functions and Cauchy–Riemann","Cauchy integral formula; residues"],
+  r:[["Notes","Paul's Notes: Directional Derivatives",PAUL("CalcIII/DirectionalDeriv"),"Whole page"],
+     ["Notes","Paul's Notes: Gradient Vector, Tangent Planes and Normal Lines",PAUL("CalcIII/GradientVectorTangentPlane"),"Whole page"],
+     ["Notes","Paul's Notes: Curl and Divergence",PAUL("CalcIII/CurlDivergence"),"Whole page"],
+     ["Notes","Paul's Notes: Stokes' Theorem",PAUL("CalcIII/StokesTheorem"),"Plus Green's and Divergence Theorem pages"],
+     ["Notes","MIT 18.04 lecture notes (Orloff)","https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/","Only the notes on Cauchy's theorem, Cauchy's integral formula and residues"]],
+  p:[["Vector calculus",EC("engineering-mathematics/vector-calculus")],["Complex variable",EC("engineering-mathematics/complex-variable")]] },
+
+{ id:"olap", t:"OLAP cubes and B+ trees", paper:"DA", tier:"High-yield", ev:"10 marks; rising in 2026", subj:"DBMS",
+  f:["Roll-up, drill-down, slice, dice, pivot","Number of cuboids; star and snowflake schemas","B+ tree order, key limits per node, height","Dense and sparse indexes"],
+  r:[["Slides","Han, Kamber & Pei slides, Chapter 4: Data Warehousing and OLAP","https://hanj.cs.illinois.edu/bk3/bk3_slides/04OLAP.ppt","Whole deck (PowerPoint download); the course has no warehousing lectures"],
+     ["Slides","Silberschatz slides, Chapter 14: Indexing",DB(14),"Ordered indexes and B+ trees"],
+     ["Video","NPTEL: Data Base Management System",N("106105175"),"Week 6 Lectures 26–28: Indexing"]],
+  p:[["Data warehousing",DA("database-management-system-and-warehousing/data-warehousing")],["Indexing",DA("database-management-system-and-warehousing/file-structures-and-indexing")]] },
+
+{ id:"reg", t:"Linear and ridge regression, model evaluation", paper:"DA", tier:"High-yield", ev:"Regression 0 → 1 → 4 marks; evaluation new in 2026", subj:"Machine Learning",
+  f:["Least-squares fit in closed form","Ridge penalty λ: shrinkage; contrast with lasso","Confusion matrix, precision, recall, ROC","LOO and k-fold cross-validation; bias–variance"],
+  r:[["Video","StatQuest: Linear Regression",YT("7ArmBVF2dCs"),"Whole video"],
+     ["Video","StatQuest: Ridge Regression",YT("Q81RR3yKn30"),"Whole video"],
+     ["Video","StatQuest: Confusion Matrix",YT("Kdsp6soqA7o"),"Then Sensitivity and Specificity (next item)"],
+     ["Video","StatQuest: Sensitivity and Specificity",YT("vP06aMoz4v8"),"Whole video"],
+     ["Video","StatQuest: ROC and AUC",YT("4jRBRDbJemM"),"Whole video"],
+     ["Video","StatQuest: Cross Validation",YT("fSytzGwwBVw"),"Whole video"],
+     ["Video","StatQuest: Bias and Variance",YT("EuBBz3bI-aA"),"Whole video"],
+     ["Book","ISL (2nd ed.) free PDF",ISLR,"Section 6.2.1 Ridge Regression"]],
+  p:[["Regression",DA("machine-learning/regression-methods")],["Model evaluation",DA("machine-learning/model-evaluation")]] },
+
+{ id:"fol", t:"First-order logic and Bayesian networks", paper:"DA", tier:"High-yield", ev:"9 marks", subj:"Artificial Intelligence",
+  f:["English to predicate logic: ∀, ∃ and their scope","Bayes-net factorization; conditional independence and d-separation","Variable elimination","Rejection sampling and likelihood weighting"],
+  r:[["Notes","CS188 textbook 10.7: First Order Logic",CS188("logic/first-order-logic"),"Then 10.8 First Order Logical Inference"],
+     ["Notes","CS188 textbook 6.3: Bayesian Network Representation",CS188("bayes-nets/representation"),"Whole section"],
+     ["Notes","CS188 textbook 6.5: D-Separation",CS188("bayes-nets/d-separation"),"Whole section"],
+     ["Notes","CS188 textbook 6.6: Exact Inference",CS188("bayes-nets/elimination"),"Variable elimination"],
+     ["Notes","CS188 textbook 6.7: Approximate Inference: Sampling",CS188("bayes-nets/approximate"),"Rejection sampling and likelihood weighting"],
+     ["Video","NPTEL: AI Foundations and Algorithms (Mausam)",N("106102220"),"Week 8 Lessons 4–7 (syntax to variable elimination); Week 9 Lessons 1–2 (sampling). The course has no first-order logic lecture"]],
+  p:[["Logic",DA("artificial-intelligence/logic-propositional-predicate")],["Reasoning under uncertainty",DA("artificial-intelligence/reasoning-under-uncertainty")]] },
+
+{ id:"ds", t:"Stacks, queues, trees, hashing", paper:"DA", tier:"High-yield", ev:"8 marks", subj:"Data Structures",
+  f:["Stack and queue simulations","Inorder, preorder and postorder traversals","BST insertion and deletion","Collisions with linear probing and chaining"],
+  r:[["Book","Miller & Ranum 3.3: Stacks",PDS("BasicDS/WhatisaStack"),"Then 3.10 Queues and 3.15 Deques"],
+     ["Book","Miller & Ranum 6.8: Tree Traversals",PDS("Trees/TreeTraversals"),"Whole section"],
+     ["Book","Miller & Ranum 6.12: Binary Search Trees",PDS("Trees/BinarySearchTrees"),"Whole section"],
+     ["Book","Miller & Ranum 5.5: Hashing",PDS("SortSearch/Hashing"),"Whole section"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 6 Lecture 4 Sets, stacks, queues; Lecture 5 Heaps; Week 7 Lecture 4 Search trees"]],
+  p:[["Stacks and queues",DA("data-structures/stacks-and-queues")],["Trees",DA("data-structures/trees")],["Hashing",DA("data-structures/hashing")]] },
+
+{ id:"svm", t:"SVM margins", paper:"DA", tier:"High-yield", ev:"3 marks in 2 of 3 papers", subj:"Machine Learning",
+  f:["Margin width 2/‖w‖ and support vectors","Soft margin and the C parameter","What a kernel does"],
+  r:[["Video","StatQuest: Support Vector Machines",YT("efR1C6CvhmE"),"Whole video"],
+     ["Video","NPTEL: Introduction to Machine Learning (Ravindran)",N("106106139"),"Lessons 22–24: SVM formulation, interpretation, non-separable data"]],
+  p:[["Classification",DA("machine-learning/classification-algorithms")]] },
+
+{ id:"maxwell", t:"Electrostatics and Maxwell's equations", paper:"EC", tier:"Skim", ev:"6 marks, all in 2025", subj:"Electromagnetics",
+  f:["Field of simple charge distributions","Maxwell's equations in point form; boundary conditions"],
+  r:[["Book","Ellingson, Electromagnetics (open textbook)","https://www.faculty.ece.vt.edu/swe/oem/","Volume 1: the electrostatics and Maxwell's-equations chapters only"]],
+  p:[["Maxwell equations",EC("electromagnetics/maxwell-equations")]] },
+
+{ id:"misc", t:"Waveguides, antennas, transients, differential equations", paper:"EC", tier:"Skim", ev:"2 marks or less each", subj:"Mixed",
+  f:["Rectangular waveguide cut-off frequency","Dipole basics and the Friis equation","First-order RC and RL responses","First-order linear differential equations"],
+  r:[["Video","NPTEL: Transmission Lines and EM Waves (Shevgaonkar)",N("117101056"),"Lectures 38–39: rectangular waveguide, modal propagation; Lecture 50: monopole and dipole"],
+     ["Video","NPTEL: Basic Electrical Circuits",N("117106108"),"Week 9: first-order RC and RL circuits"],
+     ["Notes","Paul's Notes: Differential Equations","https://tutorial.math.lamar.edu/Classes/DE/DE.aspx","First-order linear equations only"]],
+  p:[["Waveguides",EC("electromagnetics/waveguides")],["Antennas",EC("electromagnetics/antennas")],["Transients",EC("network-theory/transient-response")],["Differential equations",EC("engineering-mathematics/differential-equations")]] },
+
+{ id:"pcm", t:"PCM and quantization noise", paper:"EC", tier:"Skim", ev:"3 marks", subj:"Communications",
+  f:["Nyquist sampling rate","Quantization step and SNR ≈ 6.02n + 1.76 dB","PCM bit rate"],
+  r:[["Video","NPTEL: Principles of Communication Systems I (Jagannatham)",N("108104091"),"Lec 36 Sampling, Aliasing, Nyquist (35:23); Lec 40–41 Quantization (32:39, 34:53)","3 lectures · 1 h 43 min"]],
+  p:[["Digital communication",EC("communications/digital-communication-systems")]] },
+
+{ id:"kmeans", t:"k-means, k-NN, decision trees", paper:"DA", tier:"Skim", ev:"3 marks, all in 2024", subj:"Machine Learning",
+  f:["One k-means update by hand","k-NN majority vote","Entropy and information gain for one split"],
+  r:[["Video","StatQuest: K-means Clustering",YT("4b5d3muPQmA"),"Whole video"],
+     ["Video","StatQuest: K-nearest Neighbors",YT("HVXime0nQeI"),"Whole video"],
+     ["Video","StatQuest: Decision and Classification Trees",YT("_L39rN6gz7Y"),"Whole video"]],
+  p:[["Clustering",DA("machine-learning/clustering-algorithms")],["Classification",DA("machine-learning/classification-algorithms")]] }
+];
+
+const TIERS = [
+  ["Must-do","Scored in every recent paper. Finish these first."],
+  ["High-yield","Scored in two of the last three papers, or rising fast. Do these next."],
+  ["Skim","Small and occasional. A formula sheet and a few PYQs in the last week."]
+];
+const KEY = "gate27-done-v1";
+let done = {};
+try { done = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { done = {}; }
+const st = { paper:"all", tier:"all", q:"", hide:false };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $ = id => document.getElementById(id);
+
+function days(y, m, d) {
+  const now = new Date(); const t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  return Math.max(0, Math.round((new Date(y, m - 1, d) - t0) / 86400000));
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+function hay(x) { return [x.t, x.subj, x.paper, x.ev, ...x.f, ...x.r.map(r => r[1] + " " + r[3])].join(" ").toLowerCase(); }
+
+function card(x) {
+  const res = x.r.map(r => `<li><span class="kind">${esc(r[0])}</span><div><a href="${esc(r[2])}" target="_blank" rel="noopener">${esc(r[1])}</a><span class="part">${esc(r[3])}</span>${r[4] ? `<span class="dur">${esc(r[4])}</span>` : ""}</div></li>`).join("");
+  const pr = x.p.map(p => `<a href="${esc(p[1])}" target="_blank" rel="noopener">${esc(p[0])}</a>`).join("");
+  return `<article class="card ${x.tier}${done[x.id] ? " done" : ""}" id="${x.id}">
+    <div class="top"><div><h3>${esc(x.t)}</h3><p class="meta"><span class="tag">${x.paper === "Both" ? "EC + DA" : x.paper}</span>${esc(x.ev)}</p></div>
+    <label class="tick"><input type="checkbox" data-id="${x.id}" ${done[x.id] ? "checked" : ""}> Done</label></div>
+    <div class="body"><h4>What to focus on</h4><ul class="focus">${x.f.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
+    <h4>Study only this</h4><ul class="res">${res}</ul>${x.note ? `<p class="dur">${esc(x.note)}</p>` : ""}</div>
+    <div class="prac"><b>Practice</b>${pr}</div></article>`;
+}
+
+function render() {
+  const q = st.q.trim().toLowerCase();
+  const vis = T.filter(x => (st.paper === "all" || x.paper === st.paper) && (st.tier === "all" || x.tier === st.tier) && (!q || hay(x).includes(q)) && !(st.hide && done[x.id]));
+  const html = TIERS.map(([tn, td]) => {
+    const xs = vis.filter(x => x.tier === tn);
+    if (!xs.length) return "";
+    return `<section><div class="tierhead"><h2>${tn}</h2><p>${td} ${xs.length} topic${xs.length > 1 ? "s" : ""} shown.</p></div><div class="grid">${xs.map(card).join("")}</div></section>`;
+  }).join("");
+  $("list").innerHTML = html || `<p class="empty">No topics match. Clear the search or pick another filter.</p>`;
+  $("count").textContent = `${vis.length} of ${T.length} topics`;
+  $("prog").textContent = `${T.filter(x => done[x.id]).length}/${T.length}`;
+}
+
+function seg(id, key) {
+  $(id).addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    st[key] = b.dataset.v;
+    for (const o of $(id).querySelectorAll("button")) o.setAttribute("aria-pressed", String(o === b));
+    render();
+  });
+}
+seg("paper", "paper"); seg("tier", "tier");
+$("q").addEventListener("input", e => { st.q = e.target.value; render(); });
+$("hide").addEventListener("change", e => { st.hide = e.target.checked; render(); });
+$("list").addEventListener("change", e => {
+  const c = e.target.closest("input[data-id]"); if (!c) return;
+  if (c.checked) done[c.dataset.id] = true; else delete done[c.dataset.id];
+  save(); render();
+});
+addEventListener("claude:export", e => e.detail.setRows("#list", T.map(x => ({
+  Topic: x.t, Paper: x.paper, Tier: x.tier, Evidence: x.ev, Focus: x.f.join("; "),
+  Resources: x.r.map(r => `${r[1]} (${r[3]}) ${r[2]}`).join(" | "),
+  Practice: x.p.map(p => `${p[0]} ${p[1]}`).join(" | "), Done: done[x.id] ? "yes" : "no" }))));
+
+$("dEC").textContent = days(2027, 2, 13);
+$("dDA").textContent = days(2027, 2, 14);
+render();
+}
+</script>
+</body>
+</html>
