@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GATE 2027 high-yield resources</title>
-<meta name="claude:search" content="A study page for GATE 2027 Electronics and Communication (EC) and Data Science and AI (DA). Each high-yield topic lists only the exact free lectures, book sections and videos to study, with practice links and a done tick. Filter by paper, tier or search; it looks like a medicine box of green and pink blocks.">
+<meta name="claude:search" content="A study page for GATE 2027 with a tab per paper (EC, DA, CS and more). Each high-yield topic from recent papers lists only the exact free lectures, book sections and videos to study, with practice links and a done tick. Filter by tier or search; it looks like a medicine box of green and pink blocks.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -28,7 +28,7 @@ header{background:var(--em);color:#04140d}
 header .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:end}
 header h1{font-size:clamp(32px,5vw,52px);line-height:1.05;font-weight:800;margin:0 0 12px}
 header p{margin:0;max-width:62ch;font-size:17px}
-.clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;background:#ffffff;color:#04140d}
+.clock{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:#ffffff;color:#04140d}
 .clock div{padding:14px 16px;border-left:2px solid #04140d}
 .clock div:first-child{border-left:0}
 .clock b{display:block;font-size:clamp(28px,4vw,44px);line-height:1;font-weight:800}
@@ -43,12 +43,11 @@ header .thx:hover{background:#ffffff}
   <div class="wrap">
     <div>
       <h1>GATE 2027 high-yield resources</h1>
-      <p>Every topic from the past-paper analysis, with only the part of each free course, book or video you need. Tick a topic when you finish it; your ticks stay in this browser.</p>
+      <p>Pick your paper. Every topic from the past-paper analysis, with only the part of each free course, book or video you need. Tick a topic when you finish it; your ticks stay in this browser.</p>
       <a class="thx" href="#support">Found it useful? Thank the author &darr;</a>
     </div>
     <div class="clock" aria-label="Countdown and progress">
-      <div><b id="dEC">–</b><span>days to EC<br>Sat 13 Feb</span></div>
-      <div><b id="dDA">–</b><span>days to DA<br>Sun 14 Feb</span></div>
+      <div><b id="dX">–</b><span id="dXl">days to EC<br>Sat 13 Feb</span></div>
       <div class="pk"><b id="prog">0/0</b><span>topics<br>done</span></div>
     </div>
   </div>
@@ -62,6 +61,8 @@ header .thx:hover{background:#ffffff}
 .seg button{font:inherit;font-size:15px;font-weight:500;min-height:40px;padding:6px 12px;border:0;border-left:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
 .seg button:first-child{border-left:0}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg.br button{font-weight:800;min-width:48px}
+.seg.br button[aria-pressed=true]{background:var(--em);color:#04140d}
 .chk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
 .chk input{width:20px;height:20px;accent-color:var(--em)}
 .count{font-size:14px;color:var(--mute);margin-left:auto}
@@ -70,12 +71,7 @@ header .thx:hover{background:#ffffff}
 <nav class="bar band" aria-label="Filters">
   <div class="wrap">
     <input type="search" id="q" placeholder="Search topics, courses or keywords" aria-label="Search">
-    <div class="seg" id="paper" role="group" aria-label="Paper">
-      <button type="button" data-v="all" aria-pressed="true">All papers</button>
-      <button type="button" data-v="EC" aria-pressed="false">EC</button>
-      <button type="button" data-v="DA" aria-pressed="false">DA</button>
-      <button type="button" data-v="Both" aria-pressed="false">Shared</button>
-    </div>
+    <div class="seg br" id="branch" role="group" aria-label="Paper"></div>
     <div class="seg" id="tier" role="group" aria-label="Tier">
       <button type="button" data-v="all" aria-pressed="true">All tiers</button>
       <button type="button" data-v="Must-do" aria-pressed="false">Must-do</button>
@@ -182,7 +178,7 @@ footer p{margin:0 0 8px;font-size:15px;max-width:65ch}
   <div class="wrap">
     <div>
       <h2>How the portions were picked</h2>
-      <p>Each topic's "What to focus on" comes from the question patterns in the 2023–2026 EC papers and 2024–2026 DA papers. The lectures and sections listed are the ones whose titles match those patterns, checked against each course's own lecture list on 20 Dec 2026.</p>
+      <p>Each topic's "What to focus on" comes from the question patterns in recent papers: EC 2023–2026, DA 2024–2026, and CS 2024–2026 (both sets each year). The evidence line on each card says how often the topic came up. The lectures and sections listed are the ones whose titles match those patterns, checked against each course's own lecture list on 20 Dec 2026.</p>
     </div>
     <div>
       <h2>About timestamps</h2>
@@ -190,7 +186,7 @@ footer p{margin:0 0 8px;font-size:15px;max-width:65ch}
     </div>
     <div>
       <h2>Practice</h2>
-      <p>Practice links go to ExamSIDE chapter lists and GATE Overflow. Keep the 2025 and 2026 papers unseen until you sit them as timed mocks; for DA, add GATE CS questions on shared topics.</p>
+      <p>Practice links go to ExamSIDE chapter lists and GATE Overflow tag pages. Keep the 2025 and 2026 papers unseen until you sit them as timed mocks; for DA, add GATE CS questions on shared topics.</p>
     </div>
   </div>
 </footer>
@@ -198,6 +194,14 @@ footer p{margin:0 0 8px;font-size:15px;max-width:65ch}
 <script>
 {
 const N = id => `https://nptel.ac.in/courses/${id}`;
+const GO = t => `https://gateoverflow.in/tag/${encodeURIComponent(t)}`;
+const JE = p => `https://jeffe.cs.illinois.edu/teaching/algorithms/book/${p}.pdf`;
+const JEM = p => `https://jeffe.cs.illinois.edu/teaching/algorithms/models/${p}.pdf`;
+const JEN = p => `https://jeffe.cs.illinois.edu/teaching/algorithms/notes/${p}.pdf`;
+const OS3 = p => `https://pages.cs.wisc.edu/~remzi/OSTEP/${p}.pdf`;
+const SIP = p => `https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/${p}/`;
+const PLD = p => `https://intronetworks.cs.luc.edu/current/html/${p}.html`;
+const MCS = "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/mit6_042js15_textbook2.pdf";
 const YT = id => `https://youtu.be/${id}`;
 const EC = p => `https://questions.examside.com/past-years/gate/gate-ece/${p}`;
 const DA = p => `https://questions.examside.com/past-years/gate/gate-da/${p}`;
@@ -217,7 +221,7 @@ const SIXO2 = "https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-
 
 /* kind: Video | Notes | Book | Slides. r = [kind, title, url, portion, duration?] */
 const T = [
-{ id:"ga", t:"General Aptitude", paper:"Both", tier:"Must-do", ev:"15 marks in every paper", subj:"General Aptitude",
+{ id:"ga", t:"General Aptitude", paper:"All", tier:"Must-do", ev:"15 marks in every GATE paper", subj:"General Aptitude",
   f:["Verbal: grammar, word meaning, short reading passages","Quantitative: percentages, ratios, averages, simple probability, data interpretation","Analytical: logic puzzles, seating and ordering","Spatial: paper folding, cube faces, mirror images"],
   r:[["Practice","GATE Overflow: Quantitative Aptitude","https://gateoverflow.in/questions/general-aptitude/quantitative-aptitude","Do 10 a day; it is the largest GA category"],
      ["Practice","GATE Overflow: Verbal Aptitude","https://gateoverflow.in/questions/general-aptitude/verbal-aptitude","5 a day"],
@@ -530,7 +534,273 @@ const T = [
   r:[["Video","StatQuest: K-means Clustering",YT("4b5d3muPQmA"),"Whole video"],
      ["Video","StatQuest: K-nearest Neighbors",YT("HVXime0nQeI"),"Whole video"],
      ["Video","StatQuest: Decision and Classification Trees",YT("_L39rN6gz7Y"),"Whole video"]],
-  p:[["Clustering",DA("machine-learning/clustering-algorithms")],["Classification",DA("machine-learning/classification-algorithms")]] }
+  p:[["Clustering",DA("machine-learning/clustering-algorithms")],["Classification",DA("machine-learning/classification-algorithms")]] },
+
+/* ===== GATE CS (from 2024–2026 papers, Sets 1 and 2) ===== */
+{ id:"cs-c", t:"C programming: pointers, recursion, output tracing", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 20 questions (2024: 6, 2025: 7, 2026: 7) · 19 marks in 2024–25", subj:"Programming in C",
+  f:["Trace the output of programs with pointers, pointer arithmetic and pointers to pointers","Recursive functions: return values, number of calls, smallest n that gives a result","Strings and char arrays; string literals versus arrays","Scope and shadowing (a block-local i hiding an outer variable); static variables","Where things live: stack, heap or static storage"],
+  r:[["Video","NPTEL: Introduction to Programming in C (IIT Kanpur)",N("106104128"),"Lectures 32–39: pointers, pointer arithmetic, pointer arguments, sizeof, returning pointers"],
+     ["Video","NPTEL: Introduction to Programming in C (IIT Kanpur)",N("106104128"),"Lectures 40–42: linear and two-way recursion"],
+     ["Video","NPTEL: Introduction to Programming in C (IIT Kanpur)",N("106104128"),"Lectures 43–46: multidimensional arrays and pointers"],
+     ["Video","NPTEL: Introduction to Programming in C (IIT Kanpur)",N("106104128"),"Lectures 22–24 and 55: precedence, expression evaluation, pre and post increment"]],
+  p:[["GO: C programming",GO("programming-in-c")],["Pointers",GO("pointers")],["Recursion",GO("recursion")]] },
+
+{ id:"cs-reg", t:"Regular languages: DFA, NFA, regex, minimum states", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 15 questions (2024: 6, 2025: 6, 2026: 3) · 21 marks in 2024–25", subj:"Theory of Computation",
+  f:["Which language a DFA accepts; build a DFA for a described language","Minimum number of states; NFA-to-DFA state bounds","Regular expression to language and back","Closure: is L1 ∩ L2, L1·L2 or the complement regular?","Regular or not: aᵐbⁿ-type languages and the pumping lemma"],
+  r:[["Video","MIT 18.404J Lecture 1: Finite Automata, Regular Expressions",SIP("introduction-finite-automata-regular-expressions"),"Whole lecture"],
+     ["Video","MIT 18.404J Lecture 2: Nondeterminism, Closure Properties, Regex → FA",SIP("nondeterminism-closure-properties-regular-expressions-2192-finite-automata"),"Whole lecture"],
+     ["Video","MIT 18.404J Lecture 3: Regular Pumping Lemma, FA → Regex, CFGs",SIP("regular-pumping-lemma-finite-automata-2192-regular-expressions-cfgs"),"First half: pumping lemma and FA to regex"],
+     ["Notes","Erickson, Models of Computation: Finite-state automata",JEM("03-automata"),"Whole note; then 04 Nondeterministic automata"]],
+  p:[["GO: finite automata",GO("finite-automata")],["Regular languages",GO("regular-language")],["Regular expressions",GO("regular-expression")],["Number of states",GO("number-of-states")]] },
+
+{ id:"cs-graph", t:"Graph algorithms: BFS, DFS, shortest paths, MST", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 13 questions (2024: 3, 2025: 6, 2026: 4) · 16 marks in 2024–25", subj:"Algorithms",
+  f:["MST with distinct weights: which edges must be, or can never be, in every MST; largest weight that keeps an edge in every MST","Kruskal and Prim edge order","Dijkstra, Bellman-Ford and shortest paths in a DAG","BFS layers and diameter; DFS edge types in a DAG","Running time with adjacency lists versus matrices"],
+  r:[["Book","Erickson, Algorithms, Ch. 5: Basic Graph Algorithms",JE("05-graphs"),"Whole chapter: representations, BFS"],
+     ["Book","Erickson, Algorithms, Ch. 6: Depth-First Search",JE("06-dfs"),"Whole chapter: DFS, edge types, topological sort"],
+     ["Book","Erickson, Algorithms, Ch. 7: Minimum Spanning Trees",JE("07-mst"),"Whole chapter: Borůvka, Jarník (Prim), Kruskal"],
+     ["Book","Erickson, Algorithms, Ch. 8: Shortest Paths",JE("08-sssp"),"Dijkstra, Bellman-Ford and DAG shortest paths"],
+     ["Video","NPTEL: Design and Analysis of Algorithms (Mukund)",N("106106131"),"Week 3: BFS, DFS, applications, topological sort"]],
+  p:[["GO: MST",GO("minimum-spanning-tree")],["Shortest path",GO("shortest-path")],["BFS",GO("breadth-first-search")],["Graph search",GO("graph-search")]] },
+
+{ id:"cs-prob", t:"Probability: conditional probability, random variables, expectation", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 13 questions (2024: 5, 2025: 4, 2026: 4) · 14 marks in 2024–25", subj:"Engineering Mathematics",
+  f:["Bayes: which coin or urn, given what was observed","Expectation and variance of a discrete random variable; linearity of expectation","Uniform and given densities: P(a < X < b)","Independence; conditional probability over coin tosses"],
+  r:[["Video","MIT 6.041SC Lecture 2: Conditioning and Bayes' Rule",P41("unit-i/lecture-2"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 5: Discrete RVs, PMFs, Expectations",P41("unit-i/lecture-5"),"Whole lecture"],
+     ["Video","MIT 6.041SC Lecture 8: Continuous Random Variables",P41("unit-ii/lecture-8"),"Whole lecture: PDFs, CDFs, uniform"],
+     ["Book","Mathematics for Computer Science, Ch. 17: Conditional Probability",MCS,"17.2–17.5 and 17.7 Independence"],
+     ["Book","Mathematics for Computer Science, Ch. 18: Random Variables",MCS,"18.4 Great Expectations, 18.5 Linearity of Expectation"]],
+  p:[["GO: probability",GO("probability")],["Conditional probability",GO("conditional-probability")],["Random variables",GO("random-variable")]] },
+
+{ id:"cs-la", t:"Linear algebra: systems, rank, eigenvalues, determinants", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 12 questions (2024: 3, 2025: 5, 2026: 4) · 12 marks in 2024–25", subj:"Engineering Mathematics",
+  f:["Number of solutions of Ax = b in terms of a parameter k","Null space and rank facts: a non-zero null vector means det = 0","Eigenvalues of Aⁿ; eigenvalue multiplicity","det(cA) = cⁿ det(A); LU decomposition"],
+  r:[["Video","MIT 18.06SC: Solving Ax = b, row reduced form R",LA1("solving-ax-b-row-reduced-form-r"),"Whole session: the rank cases"],
+     ["Video","MIT 18.06SC: Solving Ax = 0, pivot variables",LA1("solving-ax-0-pivot-variables-special-solutions"),"Whole session: null space"],
+     ["Video","MIT 18.06SC: Eigenvalues and Eigenvectors",LA2("eigenvalues-and-eigenvectors"),"Whole session"],
+     ["Video","MIT 18.06SC: Diagonalization and Powers of A",LA2("diagonalization-and-powers-of-a"),"Whole session"]],
+  p:[["GO: linear algebra",GO("linear-algebra")],["Systems of equations",GO("system-of-equations")],["Eigenvalues",GO("eigen-value")],["Determinants",GO("determinant")]] },
+
+{ id:"cs-bool", t:"Boolean algebra and K-maps", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 11 questions (2024: 3, 2025: 4, 2026: 4) · 12 marks in 2024–25", subj:"Digital Logic",
+  f:["Minimal SOP from minterms and don't-cares; how many minimal forms exist","Equivalent expressions with XOR and XNOR (MSQ)","Majority and self-dual functions; which law is not a Boolean algebra property","Canonical SOP and POS forms"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 08–13: Boolean Algebra (Week 3 covers K-maps)"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 14–15: Logic Gates"]],
+  p:[["GO: Boolean algebra",GO("boolean-algebra")],["Minimal SOP",GO("min-sum-of-products-form")],["K-map",GO("k-map")],["Canonical forms",GO("canonical-normal-form")]] },
+
+{ id:"cs-ip", t:"IPv4: subnetting, CIDR, longest-prefix match, fragmentation", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 11 questions (2024: 5, 2025: 4, 2026: 2) · 13 marks in 2024–25", subj:"Computer Networks",
+  f:["Longest-prefix match: which interface a packet goes out on","Valid CIDR blocks; addresses in a block; hosts per subnet mask","Fragmentation across links with different MTUs: number of fragments, offsets, MF flag","Header fields a router changes"],
+  r:[["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lectures 27–28: IPv4 addressing, classful and CIDR"],
+     ["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lecture 36: IP Routing Table"],
+     ["Book","Dordal, An Introduction to Computer Networks, Ch. 9: IP version 4",PLD("ipv4"),"The header, addressing and fragmentation sections"]],
+  p:[["GO: IP addressing",GO("ip-addressing")],["Subnetting",GO("subnetting")],["Fragmentation",GO("fragmentation")],["IP packet",GO("ip-packet")]] },
+
+{ id:"cs-lin", t:"Stacks, queues, linked lists, heaps, hashing", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 11 questions (2024: 2, 2025: 4, 2026: 5) · 11 marks in 2024–25", subj:"Data Structures",
+  f:["Stack and queue simulations; which permutation an operation sequence produces","Linked-list code: what a fragment does to the list","Heaps: height for n keys, which indices are leaves","Hashing: linear probing, double hashing and chaining; slot of a key, empty slots, longest chain"],
+  r:[["Book","Miller & Ranum 3.3: Stacks",PDS("BasicDS/WhatisaStack"),"Then 3.10 Queues"],
+     ["Book","Miller & Ranum 5.5: Hashing",PDS("SortSearch/Hashing"),"Whole section"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 6 Lecture 4 Sets, stacks, queues; Lecture 5 Heaps"],
+     ["Video","NPTEL: Introduction to Programming in C (IIT Kanpur)",N("106104128"),"Lectures 51–52: singly and doubly linked lists"]],
+  p:[["GO: stack",GO("stack")],["Linked list",GO("linked-list")],["Binary heap",GO("binary-heap")],["Hashing",GO("hashing")]] },
+
+{ id:"cs-mem", t:"Paging, virtual memory, TLB, page replacement", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 10 questions (2024: 3, 2025: 4, 2026: 3) · 12 marks in 2024–25", subj:"Operating Systems",
+  f:["Page-table size and entries; bit splits in multi-level paging","TLB reach and size; effective access time","Page faults under FIFO, LRU and optimal","Best-fit and first-fit holes; internal and external fragmentation"],
+  r:[["Book","OSTEP Ch. 18: Introduction to Paging",OS3("vm-paging"),"Whole chapter"],
+     ["Book","OSTEP Ch. 19: Translation Lookaside Buffers",OS3("vm-tlbs"),"Whole chapter"],
+     ["Book","OSTEP Ch. 20: Advanced Page Tables",OS3("vm-smalltables"),"Multi-level page tables"],
+     ["Book","OSTEP Ch. 22: Swapping: Policies",OS3("vm-beyondphys-policy"),"Optimal, FIFO, LRU"]],
+  p:[["GO: paging",GO("paging")],["Page replacement",GO("page-replacement")],["Virtual memory",GO("virtual-memory")],["Multi-level paging",GO("multilevel-paging")]] },
+
+{ id:"cs-num", t:"Number representation: 2's complement, overflow, IEEE 754, Booth", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 10 questions (2024: 3, 2025: 3, 2026: 4) · 8 marks in 2024–25", subj:"Digital Logic",
+  f:["2's complement and sign-magnitude ranges; which operations overflow","IEEE 754 single precision: hex to decimal; adding two floats","Booth recoding of a multiplier","All valid representations of a negative number (MSQ)"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 03–07: Number System"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lecture 6: Number Representation"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 38–39: Floating-Point Numbers, Floating-Point Arithmetic"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 35–36: Design of Multipliers"]],
+  p:[["GO: number representation",GO("number-representation")],["IEEE 754",GO("ieee-representation")],["Booth's algorithm",GO("booths-algorithm")]] },
+
+{ id:"cs-cx", t:"Asymptotics and recurrences", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 9 questions (2024: 3, 2025: 2, 2026: 4) · 7 marks in 2024–25", subj:"Algorithms",
+  f:["Order functions by growth: n^(1/3), log n!, 2^(log n)","Solve recurrences: master theorem, recursion trees, T(n) = 2T(n−1) + …","Which recurrences give Θ(n)","Time complexity of a code fragment"],
+  r:[["Book","Erickson, Algorithms, Appendix II: Solving Recurrences",JEN("99-recurrences"),"Whole appendix"],
+     ["Book","Mathematics for Computer Science, Ch. 21: Recurrences",MCS,"21.3 Linear Recurrences, 21.4 Divide-and-Conquer Recurrences"]],
+  p:[["GO: recurrences",GO("recurrence-relation")],["Time complexity",GO("time-complexity")],["Asymptotic notation",GO("asymptotic-notations")]] },
+
+{ id:"cs-norm", t:"Functional dependencies, keys, normal forms", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 9 questions (2024: 3, 2025: 2, 2026: 4) · 9 marks in 2024–25", subj:"DBMS",
+  f:["Attribute closure; candidate keys; number of superkeys","Armstrong's axioms: which FDs always hold","Highest normal form; lossless and dependency-preserving decomposition"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 4 Lectures 16–20: Relational Database Design","5 lectures"],
+     ["Slides","Silberschatz slides, Chapter 7: Relational Database Design",DB(7),"FDs, closure, BCNF and 3NF"]],
+  p:[["GO: normalization",GO("database-normalization")],["Functional dependency",GO("functional-dependency")]] },
+
+{ id:"cs-calc", t:"Calculus: continuity, differentiability, extrema", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 8 questions (2024: 2, 2025: 2, 2026: 4) · 4 marks in 2024–25", subj:"Engineering Mathematics",
+  f:["Constants that make a piecewise function continuous or differentiable","Local maxima and minima of functions with |x|","Definite integrals; counting discontinuities"],
+  r:[["Notes","Paul's Notes: One-Sided Limits",PAUL("CalcI/OneSidedLimits"),"Whole page"],
+     ["Notes","Paul's Notes: Continuity",PAUL("CalcI/Continuity"),"Whole page"],
+     ["Notes","Paul's Notes: Minimum and Maximum Values",PAUL("CalcI/MinMaxValues"),"Whole page"],
+     ["Notes","Paul's Notes: Finding Absolute Extrema",PAUL("CalcI/AbsExtrema"),"Whole page"]],
+  p:[["GO: calculus",GO("calculus")],["Definite integrals",GO("definite-integral")],["Differentiation",GO("differentiation")]] },
+
+{ id:"cs-sched", t:"CPU scheduling", paper:"CS", tier:"Must-do", ev:"In 6 of 6 papers · 7 questions (2024: 2, 2025: 3, 2026: 2) · 7 marks in 2024–25", subj:"Operating Systems",
+  f:["Average waiting and turnaround time under FCFS, SJF, SRTF, round robin, priority","Gantt charts with I/O bursts; how often a process re-enters the ready queue","Which algorithms cannot be preemptive; two-processor scheduling"],
+  r:[["Book","OSTEP Ch. 7: CPU Scheduling",OS3("cpu-sched"),"Whole chapter: FIFO, SJF, STCF (SRTF), round robin"],
+     ["Book","OSTEP Ch. 8: Multi-level Feedback",OS3("cpu-sched-mlfq"),"Skim"]],
+  p:[["GO: process scheduling",GO("process-scheduling")],["SRTF",GO("srtf")]] },
+
+{ id:"cs-parse", t:"Parsing: FIRST/FOLLOW, LL(1), LR", paper:"CS", tier:"Must-do", ev:"In 5 of 6 papers · 11 questions (2024: 7, 2025: 3, 2026: 1) · 18 marks in 2024–25", subj:"Compiler Design",
+  f:["FIRST and FOLLOW sets; LL(1) table entries and conflicts","LR(0), SLR, LALR, LR(1): item sets and shift-reduce conflicts","Ambiguity, operator precedence, removing left recursion"],
+  r:[["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Lectures 14–16: left recursion, FIRST and FOLLOW, LL(1) grammars"],
+     ["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Weeks 6–7: bottom-up and SLR parsing, LR(0) automaton, LR(1) and LALR"],
+     ["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Lectures 11 and 13: CFGs, parse trees, ambiguity"]],
+  p:[["GO: FIRST and FOLLOW",GO("first-and-follow")],["LL parser",GO("ll-parser")],["LR parser",GO("lr-parser")],["Parsing",GO("parsing")]] },
+
+{ id:"cs-cache", t:"Cache memory: mapping, tag bits, AMAT", paper:"CS", tier:"Must-do", ev:"In 5 of 6 papers · 9 questions (2024: 2, 2025: 4, 2026: 3) · 12 marks in 2024–25", subj:"Computer Organization",
+  f:["Tag, index and offset bits for direct-mapped and k-way set-associative caches","How tag length changes with associativity; hit and miss sequences","Average memory access time with two cache levels"],
+  r:[["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 28–32: memory hierarchy, cache memory parts 1–2, improving cache performance","5 lectures"]],
+  p:[["GO: cache memory",GO("cache-memory")],["Direct mapping",GO("direct-mapping")],["Multilevel cache",GO("multilevel-cache")]] },
+
+{ id:"cs-tree", t:"Binary trees and BSTs", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 9 questions (2024: 1, 2025: 3, 2026: 5) · 5 marks in 2024–25", subj:"Data Structures",
+  f:["Insertion orders that give a complete BST","Position of a key in preorder, inorder or postorder","Height bounds, e.g. a full binary tree with n nodes","Statements true of every BST (MSQ)"],
+  r:[["Book","Miller & Ranum 6.8: Tree Traversals",PDS("Trees/TreeTraversals"),"Whole section"],
+     ["Book","Miller & Ranum 6.12: Binary Search Trees",PDS("Trees/BinarySearchTrees"),"Whole section"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 7 Lecture 4: Search trees"]],
+  p:[["GO: BST",GO("binary-search-tree")],["Binary tree",GO("binary-tree")]] },
+
+{ id:"cs-isa", t:"Instruction formats, addressing modes, opcodes", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 9 questions (2024: 2, 2025: 4, 2026: 3) · 10 marks in 2024–25", subj:"Computer Organization",
+  f:["Maximum opcodes or immediate bits for a given instruction size and register count","Match addressing modes to arrays, records and pointers","Load-store sequences for a statement; clock cycles for a program"],
+  r:[["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lecture 7: Instruction Format and Addressing Modes"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 5 and 8: Instruction Set Architecture; CISC and RISC"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 17–20: Design of Control Unit (for data-path questions)"]],
+  p:[["GO: instruction format",GO("instruction-format")],["Machine instructions",GO("machine-instruction")],["Data path",GO("data-path")]] },
+
+{ id:"cs-pipe", t:"Pipelining: hazards, stalls, speed-up", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 8 questions (2024: 4, 2025: 1, 2026: 3) · 8 marks in 2024–25", subj:"Computer Organization",
+  f:["Speed-up with stall penalties and a clock change","Data hazards from register dependencies","Stall cycles from structural hazards"],
+  r:[["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 40–41: Basic Pipelining Concepts, Pipeline Scheduling"],
+     ["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 53–58: MIPS pipeline and Pipeline Hazards parts 1–4"]],
+  p:[["GO: pipelining",GO("pipelining")],["Speed-up",GO("speedup")]] },
+
+{ id:"cs-dll", t:"Flow control, sliding window, CRC, Ethernet", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 8 questions (2024: 2, 2025: 2, 2026: 4) · 7 marks in 2024–25", subj:"Computer Networks",
+  f:["Stop-and-wait utilization; minimum window size or sequence-number bits for full utilization","CRC remainder for a generator polynomial","Transmission and propagation delay over several links; Ethernet frame limits","Probability that a frame arrives error-free"],
+  r:[["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lectures 15–16: Sliding Window Protocols, Transport Layer Performance"],
+     ["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lecture 50: Data Link Layer, Flow and Error Control; Lectures 48–49: Ethernet"],
+     ["Book","Dordal, An Introduction to Computer Networks, Ch. 6: Abstract Sliding Windows","https://intronetworks.cs.luc.edu/1/html/slidingwindows.html","Stop-and-wait and sliding windows sections"]],
+  p:[["GO: stop-and-wait",GO("stop-and-wait")],["Ethernet",GO("ethernet")],["Channel utilization",GO("channel-utilization")]] },
+
+{ id:"cs-tcp", t:"TCP: handshake, flags, congestion control", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 6 questions (2024: 2, 2025: 1, 2026: 3) · 4 marks in 2024–25", subj:"Computer Networks",
+  f:["Three-way handshake: flags and sequence numbers","Slow start, threshold and congestion avoidance: window per round","Time until a given segment is sent under slow start"],
+  r:[["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lectures 19–22: TCP basics, connections, flow control, congestion control"],
+     ["Book","Dordal, An Introduction to Computer Networks, Ch. 19: TCP Reno and Congestion Management",PLD("reno"),"Slow start and congestion avoidance sections"]],
+  p:[["GO: TCP",GO("tcp")],["Congestion control",GO("congestion-control")]] },
+
+{ id:"cs-set", t:"Sets, relations, functions, groups, partial orders", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 8 questions (2024: 4, 2025: 3, 2026: 1) · 11 marks in 2024–25", subj:"Discrete Mathematics",
+  f:["Properties of a given relation: reflexive, symmetric, transitive","One-one and onto under composition","Group axioms for a given operation","Partial orders and Hasse diagrams"],
+  r:[["Book","Mathematics for Computer Science, Ch. 4: Mathematical Data Types",MCS,"4.3 Functions, 4.4 Binary Relations"],
+     ["Book","Mathematics for Computer Science, Ch. 9: Directed Graphs and Partial Orders",MCS,"9.6 Partial Orders, 9.10 Equivalence Relations, 9.11 Summary of Relational Properties"]],
+  note:"Group theory isn't in this book; work through the GATE Overflow group-theory questions instead.",
+  p:[["GO: set theory and algebra",GO("set-theory&algebra")],["Functions",GO("functions")],["Group theory",GO("group-theory")],["Partial order",GO("partial-order")]] },
+
+{ id:"cs-gt", t:"Graph theory: connectivity, colouring, matching, vertex cover", paper:"CS", tier:"High-yield", ev:"In 4 of 6 papers · 9 questions (2024: 5, 2025: 0, 2026: 4) · 8 marks in 2024–25", subj:"Discrete Mathematics",
+  f:["Chromatic number; 2-colourable means bipartite","Number of matchings; minimum vertex cover","Connectivity and spanning trees"],
+  r:[["Book","Mathematics for Computer Science, Ch. 11: Simple Graphs",MCS,"11.5 Bipartite Graphs & Matchings, 11.7 Coloring, 11.9 Connectivity, 11.10 Forests & Trees"]],
+  p:[["GO: graph theory",GO("graph-theory")],["Graph colouring",GO("graph-coloring")],["Connectivity",GO("graph-connectivity")]] },
+
+{ id:"cs-cfl", t:"Context-free languages: grammars, ambiguity, PDAs", paper:"CS", tier:"High-yield", ev:"In 4 of 6 papers · 7 questions (2024: 0, 2025: 3, 2026: 4) · 4 marks in 2024–25", subj:"Theory of Computation",
+  f:["Language generated by a grammar; relations between counts of a and b","Which grammars are ambiguous","Is aⁱbʲcᵏdˡ context-free under given constraints? DPDA versus PDA"],
+  r:[["Video","MIT 18.404J Lecture 3: Regular Pumping Lemma, FA → Regex, CFGs",SIP("regular-pumping-lemma-finite-automata-2192-regular-expressions-cfgs"),"Second half: context-free grammars"],
+     ["Video","MIT 18.404J Lecture 4: Pushdown Automata, CFG ↔ PDA","https://ocw.mit.edu/courses/mathematics/18-404j-theory-of-computation-fall-2020/video-lectures/pushdown-automata-cfg-2194-pda","Whole lecture"],
+     ["Video","MIT 18.404J Lecture 5: CF Pumping Lemma, Turing Machines",SIP("cf-pumping-lemma-turing-machines"),"First half: CFL pumping lemma"],
+     ["Notes","Erickson, Models of Computation: Context-free languages",JEM("05-context-free"),"Whole note"]],
+  p:[["GO: context-free languages",GO("context-free-language")],["Context-free grammars",GO("context-free-grammar")]] },
+
+{ id:"cs-txn", t:"Transactions: serializability, recoverability, locking", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 7 questions (2024: 3, 2025: 3, 2026: 1) · 8 marks in 2024–25", subj:"DBMS",
+  f:["Conflict serializability from a precedence graph","Recoverable and cascadeless schedules; which transactions roll back","Two-phase locking; when two operations conflict"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 7 Lectures 31–33: Transactions, Serializability, Recoverability"],
+     ["Video","NPTEL: Data Base Management System",N("106105175"),"Lectures 34–35: Concurrency Control"]],
+  p:[["GO: transactions",GO("transaction-and-concurrency")],["Conflict serializable",GO("conflict-serializable")],["2PL",GO("two-phase-locking-protocol")]] },
+
+{ id:"cs-query", t:"SQL, relational algebra, tuple calculus", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 6 questions (2024: 2, 2025: 3, 2026: 1) · 9 marks in 2024–25", subj:"DBMS",
+  f:["Value or rows returned by a SQL query with joins, GROUP BY, HAVING, nested queries","Relational algebra equivalent of a tuple-calculus query","Result size of an algebra expression"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 2 Lectures 6–10: Introduction to SQL and Intermediate SQL","5 lectures"],
+     ["Video","NPTEL: Data Base Management System",N("106105175"),"Week 3 Lecture 11 Advanced SQL, Lecture 12 Formal Relational Query Languages"],
+     ["Slides","Silberschatz slides, Chapter 2: Relational Model",DB(2),"Relational algebra part"]],
+  p:[["GO: SQL",GO("sql")],["Relational algebra",GO("relational-algebra")],["Tuple calculus",GO("tuple-relational-calculus")]] },
+
+{ id:"cs-index", t:"B and B+ trees, indexing", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 5 questions (2024: 2, 2025: 2, 2026: 1) · 5 marks in 2024–25", subj:"DBMS",
+  f:["B+ tree after an insertion: splits, new root","Order, keys per node and height","Dense versus sparse, primary versus secondary indexes"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 6 Lectures 26–28: Indexing"],
+     ["Slides","Silberschatz slides, Chapter 14: Indexing",DB(14),"Ordered indexes and B+ trees"]],
+  p:[["GO: B-tree",GO("b-tree")],["Indexing",GO("indexing")]] },
+
+{ id:"cs-sdt", t:"Syntax-directed translation and intermediate code", paper:"CS", tier:"High-yield", ev:"In 4 of 6 papers · 7 questions (2024: 4, 2025: 2, 2026: 1) · 9 marks in 2024–25", subj:"Compiler Design",
+  f:["Value computed by an SDT for an input; S- and L-attributed definitions","Three-address code; backpatching","Languages defined by two SDDs compared"],
+  r:[["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Weeks 7–9: syntax-directed translation, parts 1–5"],
+     ["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Weeks 9–11: intermediate code generation"]],
+  p:[["GO: SDT",GO("syntax-directed-translation")],["Intermediate code",GO("intermediate-code")]] },
+
+{ id:"cs-sync", t:"Processes, threads, synchronization, deadlock", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 10 questions (2024: 5, 2025: 1, 2026: 4) · 10 marks in 2024–25", subj:"Operating Systems",
+  f:["fork(): how many times a printf runs","Semaphores: which output orders are possible","Deadlock: minimum resources to avoid it; safe states; resource-allocation graphs","Threads versus processes; context switches"],
+  r:[["Book","OSTEP Ch. 5: Process API",OS3("cpu-api"),"fork, wait, exec"],
+     ["Book","OSTEP Ch. 31: Semaphores",OS3("threads-sema"),"Whole chapter"],
+     ["Book","OSTEP Ch. 32: Concurrency Bugs",OS3("threads-bugs"),"Deadlock section"],
+     ["Book","OSTEP Ch. 28: Locks",OS3("threads-locks"),"Skim"]],
+  p:[["GO: synchronization",GO("process-synchronization")],["fork",GO("fork-system-call")],["Resource-allocation graph",GO("resource-allocation-graph")],["Threads",GO("threads")]] },
+
+{ id:"cs-sort", t:"Sorting and searching", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 6 questions (2024: 2, 2025: 3, 2026: 1) · 7 marks in 2024–25", subj:"Algorithms",
+  f:["Swaps in bubble sort; merges in merge sort","Searching a bitonic array; binary search","Heap sort steps"],
+  r:[["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 3 Lectures 4, 6, 7: binary search, selection sort, insertion sort"],
+     ["Video","NPTEL: PDSA using Python (Mukund)",N("106106145"),"Week 4 Lectures 1–4: mergesort and quicksort with analysis"],
+     ["Book","Miller & Ranum, 5.7 The Bubble Sort",PDS("SortSearch/TheBubbleSort"),"Whole section"]],
+  p:[["GO: sorting",GO("sorting")],["Searching",GO("searching")]] },
+
+{ id:"cs-file", t:"Disks and file allocation", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 5 questions (2024: 2, 2025: 1, 2026: 2) · 6 marks in 2024–25", subj:"Operating Systems",
+  f:["Disk access time: seek, rotation, transfer","Linked and indexed allocation; free-block lists","Internal fragmentation with linked allocation"],
+  r:[["Book","OSTEP Ch. 37: Hard Disk Drives",OS3("file-disks"),"Whole chapter"],
+     ["Book","OSTEP Ch. 40: File System Implementation",OS3("file-implementation"),"Whole chapter"]],
+  p:[["GO: disk",GO("disk")],["Linked allocation",GO("linked-allocation")]] },
+
+{ id:"cs-circ", t:"Combinational and sequential circuits", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 7 questions (2024: 2, 2025: 3, 2026: 2) · 7 marks in 2024–25", subj:"Digital Logic",
+  f:["Output of a decoder and multiplexer circuit","Flip-flop inputs for a counter; states before a circuit repeats","Ripple counter behaviour"],
+  r:[["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 23–27: Decoders, Multiplexers, PLA"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 28–34: Sequential Circuits","7 lectures"],
+     ["Video","NPTEL: Digital Circuits (Chattopadhyay)",N("108105113"),"Lectures 35–36: Finite State Machine"]],
+  p:[["GO: multiplexer",GO("multiplexer")],["Flip-flops",GO("flip-flop")],["Sequential circuits",GO("sequential-circuit")],["Combinational circuits",GO("combinational-circuit")]] },
+
+{ id:"cs-opt", t:"Lexical analysis, basic blocks, liveness, optimization", paper:"CS", tier:"High-yield", ev:"In 4 of 6 papers · 7 questions (2024: 1, 2025: 3, 2026: 3) · 5 marks in 2024–25", subj:"Compiler Design",
+  f:["Number of tokens in a string","Basic blocks in three-address code","Live variables at block exits; common subexpressions","Compiler phases and the symbol table"],
+  r:[["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Weeks 2–3: lexing"],
+     ["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Week 11: basic blocks and CFG; Week 12: code optimizer"],
+     ["Video","NPTEL: Compiler Design (IIT Madras)",N("106106237"),"Week 13: data-flow analysis, reaching definitions, live variables"]],
+  p:[["GO: code optimization",GO("code-optimization")],["Basic blocks",GO("basic-blocks")],["Compiler phases",GO("compilation-phases")]] },
+
+{ id:"cs-app", t:"Routing and application protocols", paper:"CS", tier:"High-yield", ev:"In 5 of 6 papers · 8 questions (2024: 3, 2025: 3, 2026: 2) · 8 marks in 2024–25", subj:"Computer Networks",
+  f:["Distance vector and link state routing","Match protocols to layers; which protocols broadcast (ARP, DHCP)","HTTP/1.1 behaviour; OSI layer functions"],
+  r:[["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Week 3: HTTP, FTP, email, DNS"],
+     ["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Lectures 51–52: ARP, RARP, BOOTP, DHCP"],
+     ["Video","NPTEL: Computer Networks and Internet Protocol",N("106105183"),"Week 8, from Lecture 36: IP routing and intra-domain routing"]],
+  p:[["GO: routing",GO("routing")],["Network protocols",GO("network-protocols")],["OSI model",GO("osi-model")]] },
+
+{ id:"cs-logic", t:"Propositional and first-order logic", paper:"CS", tier:"Skim", ev:"In 4 of 6 papers · 4 questions (2024: 1, 2025: 2, 2026: 1) · 4 marks in 2024–25", subj:"Discrete Mathematics",
+  f:["English to predicate logic, e.g. \"everyone has exactly one mother\"","Validity and equivalence of propositional formulas"],
+  r:[["Book","Mathematics for Computer Science, Ch. 3: Logical Formulas",MCS,"3.3 Equivalence and Validity, 3.4 The Algebra of Propositions, 3.6 Predicate Formulas"]],
+  p:[["GO: first-order logic",GO("first-order-logic")],["Propositional logic",GO("propositional-logic")]] },
+
+{ id:"cs-io", t:"Interrupts and DMA", paper:"CS", tier:"Skim", ev:"In 4 of 6 papers · 4 questions (2024: 2, 2025: 1, 2026: 1) · 3 marks in 2024–25", subj:"Computer Organization",
+  f:["Order of interrupt-handling steps; vectored versus daisy-chain","DMA transfer time and cycle stealing"],
+  r:[["Video","NPTEL: Computer Architecture and Organization (IIT Kharagpur)",N("106105163"),"Lectures 45–48: Data Transfer Techniques, Interrupt Handling, Direct Memory Access"]],
+  p:[["GO: interrupts",GO("interrupts")],["DMA",GO("dma")]] },
+
+{ id:"cs-dec", t:"Decidability and closure properties", paper:"CS", tier:"Skim", ev:"In 2 of 6 papers · 3 questions (2024: 0, 2025: 2, 2026: 1) · 2 marks in 2024–25", subj:"Theory of Computation",
+  f:["Decidable or not for DFA, CFG and TM problems","Closure of language classes (match-the-following)","What \"a TM decides L\" means"],
+  r:[["Video","MIT 18.404J Lecture 7: Decision Problems for Automata and Grammars",SIP("decision-problems-for-automata-and-grammars"),"Whole lecture"],
+     ["Notes","Erickson, Models of Computation: Undecidability",JEM("07-undecidable"),"Whole note"]],
+  p:[["GO: decidability",GO("decidability")],["Closure properties",GO("closure-property")]] },
+
+{ id:"cs-er", t:"ER model and schema levels", paper:"CS", tier:"Skim", ev:"In 3 of 6 papers · 3 questions (2024: 2, 2025: 0, 2026: 1) · 2 marks in 2024–25", subj:"DBMS",
+  f:["Minimum tables for an ER diagram","Physical, logical and view levels"],
+  r:[["Video","NPTEL: Data Base Management System",N("106105175"),"Week 3 Lectures 13–15: Entity-Relationship Model"]],
+  p:[["GO: ER diagram",GO("er-diagram")]] },
+
+{ id:"cs-dp", t:"Counting, dynamic programming, greedy", paper:"CS", tier:"Skim", ev:"In 4 of 6 papers · 4 questions (2024: 1, 2025: 1, 2026: 2) · 3 marks in 2024–25", subj:"Algorithms",
+  f:["Count strings or matrices with a property","Is a DP table-filling order correct?"],
+  r:[["Book","Mathematics for Computer Science, Ch. 14: Cardinality Rules",MCS,"14.1–14.6 and 14.9 Inclusion-Exclusion"],
+     ["Book","Erickson, Algorithms, Ch. 3: Dynamic Programming",JE("03-dynprog"),"First half"],
+     ["Book","Erickson, Algorithms, Ch. 4: Greedy Algorithms",JE("04-greedy"),"Skim"]],
+  p:[["GO: combinatorics",GO("combinatory")],["Algorithm design",GO("algorithm-design")]] }
 ];
 
 const TIERS = [
@@ -541,7 +811,17 @@ const TIERS = [
 const KEY = "gate27-done-v1";
 let done = {};
 try { done = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { done = {}; }
-const st = { paper:"all", tier:"all", q:"", hide:false };
+const BR = [
+  ["EC","Electronics & Communication",[2027,2,13],"Sat 13 Feb"],
+  ["DA","Data Science & AI",[2027,2,14],"Sun 14 Feb"],
+  ["CS","Computer Science",[2027,2,6],"Sat 6 Feb"]
+];
+const BKEY = "gate27-branch";
+let b0 = (location.hash || "").slice(1).toUpperCase();
+if (!BR.some(b => b[0] === b0)) { try { b0 = localStorage.getItem(BKEY) || ""; } catch (e) { b0 = ""; } }
+if (!BR.some(b => b[0] === b0)) b0 = "EC";
+const st = { br:b0, tier:"all", q:"", hide:false };
+const inBr = x => x.paper === st.br || x.paper === "All" || (x.paper === "Both" && (st.br === "EC" || st.br === "DA"));
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $ = id => document.getElementById(id);
 
@@ -556,7 +836,7 @@ function card(x) {
   const res = x.r.map(r => `<li><span class="kind">${esc(r[0])}</span><div><a href="${esc(r[2])}" target="_blank" rel="noopener">${esc(r[1])}</a><span class="part">${esc(r[3])}</span>${r[4] ? `<span class="dur">${esc(r[4])}</span>` : ""}</div></li>`).join("");
   const pr = x.p.map(p => `<a href="${esc(p[1])}" target="_blank" rel="noopener">${esc(p[0])}</a>`).join("");
   return `<article class="card ${x.tier}${done[x.id] ? " done" : ""}" id="${x.id}">
-    <div class="top"><div><h3>${esc(x.t)}</h3><p class="meta"><span class="tag">${x.paper === "Both" ? "EC + DA" : x.paper}</span>${esc(x.ev)}</p></div>
+    <div class="top"><div><h3>${esc(x.t)}</h3><p class="meta"><span class="tag">${x.paper === "Both" ? "EC + DA" : x.paper === "All" ? "All papers" : x.paper}</span>${esc(x.ev)}</p></div>
     <label class="tick"><input type="checkbox" data-id="${x.id}" ${done[x.id] ? "checked" : ""}> Done</label></div>
     <div class="body"><h4>What to focus on</h4><ul class="focus">${x.f.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
     <h4>Study only this</h4><ul class="res">${res}</ul>${x.note ? `<p class="dur">${esc(x.note)}</p>` : ""}</div>
@@ -565,15 +845,19 @@ function card(x) {
 
 function render() {
   const q = st.q.trim().toLowerCase();
-  const vis = T.filter(x => (st.paper === "all" || x.paper === st.paper) && (st.tier === "all" || x.tier === st.tier) && (!q || hay(x).includes(q)) && !(st.hide && done[x.id]));
+  const mine = T.filter(inBr);
+  const vis = mine.filter(x => (st.tier === "all" || x.tier === st.tier) && (!q || hay(x).includes(q)) && !(st.hide && done[x.id]));
   const html = TIERS.map(([tn, td]) => {
     const xs = vis.filter(x => x.tier === tn);
     if (!xs.length) return "";
     return `<section><div class="tierhead"><h2>${tn}</h2><p>${td} ${xs.length} topic${xs.length > 1 ? "s" : ""} shown.</p></div><div class="grid">${xs.map(card).join("")}</div></section>`;
   }).join("");
   $("list").innerHTML = html || `<p class="empty">No topics match. Clear the search or pick another filter.</p>`;
-  $("count").textContent = `${vis.length} of ${T.length} topics`;
-  $("prog").textContent = `${T.filter(x => done[x.id]).length}/${T.length}`;
+  $("count").textContent = `${vis.length} of ${mine.length} ${st.br} topics`;
+  $("prog").textContent = `${mine.filter(x => done[x.id]).length}/${mine.length}`;
+  const b = BR.find(b => b[0] === st.br);
+  $("dX").textContent = days(...b[2]);
+  $("dXl").innerHTML = `days to ${b[0]}<br>${b[3]}`;
 }
 
 function seg(id, key) {
@@ -584,7 +868,21 @@ function seg(id, key) {
     render();
   });
 }
-seg("paper", "paper"); seg("tier", "tier");
+$("branch").innerHTML = BR.map(b => `<button type="button" data-v="${b[0]}" title="${b[1]}" aria-pressed="${b[0] === st.br}">${b[0]}</button>`).join("");
+$("branch").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  st.br = b.dataset.v;
+  for (const o of $("branch").querySelectorAll("button")) o.setAttribute("aria-pressed", String(o === b));
+  try { localStorage.setItem(BKEY, st.br); } catch (e) {}
+  try { history.replaceState(null, "", "#" + st.br.toLowerCase()); } catch (e) {}
+  render();
+});
+addEventListener("hashchange", () => {
+  const h = location.hash.slice(1).toUpperCase();
+  const b = $("branch").querySelector(`button[data-v="${h}"]`);
+  if (b && h !== st.br) b.click();
+});
+seg("tier", "tier");
 $("q").addEventListener("input", e => { st.q = e.target.value; render(); });
 $("hide").addEventListener("change", e => { st.hide = e.target.checked; render(); });
 $("list").addEventListener("change", e => {
@@ -597,8 +895,6 @@ addEventListener("claude:export", e => e.detail.setRows("#list", T.map(x => ({
   Resources: x.r.map(r => `${r[1]} (${r[3]}) ${r[2]}`).join(" | "),
   Practice: x.p.map(p => `${p[0]} ${p[1]}`).join(" | "), Done: done[x.id] ? "yes" : "no" }))));
 
-$("dEC").textContent = days(2027, 2, 13);
-$("dDA").textContent = days(2027, 2, 14);
 render();
 }
 </script>
