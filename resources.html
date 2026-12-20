@@ -34,6 +34,9 @@ header p{margin:0;max-width:62ch;font-size:17px}
 .clock b{display:block;font-size:clamp(28px,4vw,44px);line-height:1;font-weight:800}
 .clock span{font-size:14px}
 .clock .pk{background:#ffd6e0}
+header .thx{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:15px;font-weight:700;color:#04140d;background:#ffd6e0;border:2px solid #04140d;padding:4px 10px;text-decoration:none}
+header .thx:hover{background:#ffffff}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media(max-width:760px){header .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <header class="band">
@@ -41,6 +44,7 @@ header p{margin:0;max-width:62ch;font-size:17px}
     <div>
       <h1>GATE 2027 high-yield resources</h1>
       <p>Every topic from the past-paper analysis, with only the part of each free course, book or video you need. Tick a topic when you finish it; your ticks stay in this browser.</p>
+      <a class="thx" href="#support">Found it useful? Thank the author &darr;</a>
     </div>
     <div class="clock" aria-label="Countdown and progress">
       <div><b id="dEC">–</b><span>days to EC<br>Sat 13 Feb</span></div>
