@@ -21,8 +21,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-  <script data-goatcounter="https://resources.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
 <body>
 
 <style>
@@ -122,6 +120,53 @@ main .wrap{display:grid;gap:40px}
     <p class="empty">Loading topics…</p>
   </div>
 </main>
+
+<style>
+.tip{background:var(--bg)}
+.tip .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) auto;gap:24px 40px;align-items:center;border:2px solid var(--ink);padding:clamp(20px,3vw,36px);background:var(--card)}
+.tip h2{font-size:clamp(26px,3.4vw,36px);line-height:1.05;font-weight:800;margin:0 0 10px}
+.tip p{margin:0 0 12px;max-width:60ch}
+.tip .small{font-size:14px;color:var(--mute)}
+.tip .acts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 12px}
+.tip .btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:2px solid var(--ink);font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border-radius:0}
+.tip .pay{background:var(--em);color:#04140d}
+.tip .copy{background:var(--pink);color:var(--ink)}
+.tip .id{font-weight:700;word-break:break-all}
+.tip figure{margin:0;text-align:center}
+.tip figure svg{display:block;width:180px;height:180px;border:2px solid var(--ink);background:#fff}
+.tip figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+@media(max-width:700px){.tip .wrap{grid-template-columns:minmax(0,1fr)}.tip figure{justify-self:start}}
+</style>
+<section class="tip band" id="support" aria-labelledby="tipH">
+  <div class="wrap">
+    <div>
+      <h2 id="tipH">Found this useful? Pay what you think it's worth</h2>
+      <p>This page is free and stays free for everyone. If it saved you hours of hunting for the right lecture, you can send any amount you think it deserves. It's completely optional, and nothing gets unlocked by paying.</p>
+      <div class="acts">
+        <a class="btn pay" id="upiPay" href="upi://pay?pa=8477875284@ptsbi&amp;pn=gatecoach&amp;cu=INR&amp;tn=GATE%202027%20resources">Pay with UPI</a>
+        <button type="button" class="btn copy" id="upiCopy">Copy UPI ID</button>
+      </div>
+      <p class="small">UPI ID: <span class="id" id="upiId">8477875284@ptsbi</span> · goes to gatecoach. "Pay with UPI" opens GPay, PhonePe or Paytm on your phone; on a laptop, scan the code with your phone instead.</p>
+    </div>
+    <figure>
+      <svg role="img" aria-label="UPI QR code" viewBox="0 0 164 164" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h41v41h-41z"/><path class="qrline" stroke="#000" d="M2 2.5h7m1 0h4m1 0h1m2 0h1m1 0h1m2 0h3m2 0h1m3 0h7m-37 1h1m5 0h1m1 0h2m1 0h3m1 0h1m2 0h1m4 0h1m1 0h1m2 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m4 0h1m1 0h2m1 0h1m1 0h1m3 0h1m2 0h2m3 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m1 0h1m4 0h1m2 0h1m1 0h2m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m3 0h1m2 0h2m1 0h2m1 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m3 0h1m4 0h2m2 0h4m5 0h1m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h2m3 0h1m1 0h3m5 0h1m2 0h1m1 0h1m-29 1h1m1 0h2m1 0h3m3 0h1m1 0h1m2 0h1m3 0h2m2 0h1m3 0h1m1 0h1m2 0h1m1 0h2m-37 1h1m1 0h1m1 0h2m2 0h2m1 0h1m2 0h3m1 0h4m1 0h2m1 0h1m4 0h1m-30 1h1m1 0h3m3 0h1m1 0h1m1 0h2m1 0h1m4 0h2m1 0h1m2 0h3m1 0h2m-34 1h2m2 0h1m2 0h1m1 0h2m1 0h2m1 0h1m2 0h3m1 0h2m1 0h2m2 0h1m4 0h1m-35 1h5m1 0h2m1 0h2m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h2m1 0h3m1 0h1m1 0h1m-37 1h2m6 0h3m4 0h2m1 0h3m1 0h3m2 0h1m2 0h3m1 0h1m1 0h1m-36 1h2m2 0h3m2 0h1m2 0h1m3 0h3m5 0h1m2 0h3m2 0h3m-35 1h1m2 0h1m2 0h1m1 0h2m1 0h1m1 0h1m2 0h6m4 0h1m5 0h1m1 0h1m-36 1h1m1 0h2m2 0h4m1 0h4m1 0h12m1 0h1m1 0h1m1 0h3m-36 1h5m2 0h1m3 0h2m1 0h1m1 0h1m3 0h1m2 0h1m2 0h1m2 0h2m2 0h1m1 0h2m-35 1h1m1 0h1m1 0h1m4 0h1m3 0h2m3 0h1m6 0h1m1 0h1m2 0h1m2 0h2m-37 1h3m1 0h1m3 0h1m1 0h1m2 0h1m3 0h1m1 0h2m1 0h3m1 0h1m1 0h1m1 0h4m-34 1h3m1 0h1m1 0h5m3 0h1m1 0h4m1 0h1m2 0h1m4 0h1m1 0h2m1 0h2m-36 1h1m2 0h3m2 0h4m4 0h1m1 0h4m1 0h2m1 0h1m2 0h1m1 0h1m1 0h2m-33 1h1m3 0h1m2 0h1m4 0h1m1 0h2m2 0h2m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m-35 1h1m1 0h1m2 0h1m1 0h4m2 0h1m2 0h1m1 0h2m5 0h1m3 0h1m1 0h1m2 0h1m1 0h1m-37 1h1m1 0h2m1 0h5m1 0h1m3 0h1m2 0h1m3 0h4m2 0h3m1 0h5m-36 1h1m2 0h1m2 0h1m1 0h1m1 0h3m2 0h4m8 0h2m2 0h1m1 0h1m1 0h1m-36 1h4m1 0h2m1 0h4m2 0h2m1 0h2m1 0h2m1 0h1m1 0h1m4 0h5m-36 1h1m1 0h3m2 0h1m1 0h2m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m2 0h2m2 0h1m5 0h1m-35 1h1m1 0h4m2 0h1m1 0h4m2 0h1m2 0h6m1 0h5m3 0h1m-29 1h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h4m1 0h4m3 0h2m2 0h1m-37 1h7m1 0h1m2 0h1m2 0h4m4 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m-37 1h1m5 0h1m1 0h4m2 0h3m2 0h1m2 0h1m3 0h1m1 0h1m3 0h1m2 0h1m-36 1h1m1 0h3m1 0h1m2 0h1m2 0h1m1 0h2m2 0h4m2 0h1m3 0h5m3 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m2 0h4m2 0h3m1 0h3m1 0h1m2 0h4m1 0h1m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h3m3 0h1m6 0h1m5 0h4m1 0h1m-35 1h1m5 0h1m2 0h2m1 0h3m1 0h1m1 0h3m2 0h1m1 0h2m1 0h2m2 0h3m-35 1h7m1 0h6m1 0h1m1 0h1m7 0h1m3 0h1m1 0h2m2 0h2"/></g></svg>
+      <figcaption>Scan with any UPI app</figcaption>
+    </figure>
+  </div>
+</section>
+<script>
+{
+const gc = p => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({path: p, title: p, event: true}); } catch (_) {} };
+document.getElementById("upiPay").addEventListener("click", () => gc("upi-pay-click"));
+document.getElementById("upiCopy").addEventListener("click", async e => {
+  const b = e.currentTarget, id = document.getElementById("upiId").textContent;
+  try { await navigator.clipboard.writeText(id); b.textContent = "Copied"; }
+  catch (_) { const r = document.createRange(); r.selectNodeContents(document.getElementById("upiId")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Selected, press Ctrl+C"; }
+  gc("upi-copy-click");
+  setTimeout(() => b.textContent = "Copy UPI ID", 2000);
+});
+}
+</script>
 
 <style>
 footer{background:var(--pink);color:var(--ink)}
@@ -553,5 +598,6 @@ $("dDA").textContent = days(2027, 2, 14);
 render();
 }
 </script>
+<script data-goatcounter="https://resources.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
