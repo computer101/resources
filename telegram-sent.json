@@ -42,6 +42,20 @@
    "ok": true,
    "message_id": 25,
    "error": null
+  },
+  "day1-ec": {
+   "at": "2026-12-21 21:55 IST",
+   "topic": "EC",
+   "ok": true,
+   "message_id": 26,
+   "error": null
+  },
+  "day1-da": {
+   "at": "2026-12-21 21:55 IST",
+   "topic": "DA",
+   "ok": true,
+   "message_id": 27,
+   "error": null
   }
  }
 }
