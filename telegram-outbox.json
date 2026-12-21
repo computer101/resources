@@ -1,46 +1,46 @@
 [
- {
-  "id": "starter-ec",
-  "topic": "EC",
-  "text": "EC 2027 📡 Post your doubts and PYQs here.\n\nMust-do right now: random processes and PSD, LTI systems and convolution, circuit analysis, carrier transport.\n\nEvery EC daily topic will also land in this topic at 8 pm.",
-  "buttons": [
-   [
-    "EC ranked topic list",
-    "https://computer101.github.io/resources/?ref=tg#ec"
-   ]
-  ]
- },
- {
-  "id": "starter-cs",
-  "topic": "CS",
-  "text": "CS 2027 💻 Post your doubts and PYQs here.\n\nMust-do right now: C output, regular languages, graph algorithms, probability, linear algebra.\n\nEvery CS daily topic will also land in this topic at 8 pm.",
-  "buttons": [
-   [
-    "CS ranked topic list",
-    "https://computer101.github.io/resources/?ref=tg#cs"
-   ]
-  ]
- },
- {
-  "id": "starter-da",
-  "topic": "DA",
-  "text": "DA 2027 📊 Post your doubts and PYQs here.\n\nMust-do right now: probability, SQL and normal forms, Python output tracing, sorting and BFS/DFS, neural-net parameter counts.\n\nEvery DA daily topic will also land in this topic at 8 pm.",
-  "buttons": [
-   [
-    "DA ranked topic list",
-    "https://computer101.github.io/resources/?ref=tg#da"
-   ]
-  ]
- },
- {
-  "id": "starter-ee",
-  "topic": "EE",
-  "text": "EE 2027 ⚡ Post your doubts and PYQs here.\n\nMust-do right now: linear algebra, network theorems, analog electronics, AC and three-phase power.\n\nEvery EE daily topic will also land in this topic at 8 pm.",
-  "buttons": [
-   [
-    "EE ranked topic list",
-    "https://computer101.github.io/resources/?ref=tg#ee"
-   ]
-  ]
- }
+  {
+    "id": "starter-ec",
+    "topic": "EC",
+    "text": "EC 2027 📡 Post your doubts and PYQs here.\n\nMust-do right now: random processes and PSD, LTI systems and convolution, circuit analysis, carrier transport.\n\nEvery EC daily topic will also land in this topic at 8 pm.",
+    "buttons": [
+      [
+        "EC ranked topic list",
+        "https://computer101.github.io/resources/?ref=tg#ec"
+      ]
+    ]
+  },
+  {
+    "id": "starter-cs",
+    "topic": "CS",
+    "text": "CS 2027 💻 Post your doubts and PYQs here.\n\nMust-do right now: C output, regular languages, graph algorithms, probability, linear algebra.\n\nEvery CS daily topic will also land in this topic at 8 pm.",
+    "buttons": [
+      [
+        "CS ranked topic list",
+        "https://computer101.github.io/resources/?ref=tg#cs"
+      ]
+    ]
+  },
+  {
+    "id": "starter-da",
+    "topic": "DA",
+    "text": "DA 2027 📊 Post your doubts and PYQs here.\n\nMust-do right now: probability, SQL and normal forms, Python output tracing, sorting and BFS/DFS, neural-net parameter counts.\n\nEvery DA daily topic will also land in this topic at 8 pm.",
+    "buttons": [
+      [
+        "DA ranked topic list",
+        "https://computer101.github.io/resources/?ref=tg#da"
+      ]
+    ]
+  },
+  {
+    "id": "starter-ee",
+    "topic": "EE",
+    "text": "EE 2027 ⚡ Post your doubts and PYQs here.\n\nMust-do right now: linear algebra, network theorems, analog electronics, AC and three-phase power.\n\nEvery EE daily topic will also land in this topic at 8 pm.",
+    "buttons": [
+      [
+        "EE ranked topic list",
+        "https://computer101.github.io/resources/?ref=tg#ee"
+      ]
+    ]
+  }
 ]
