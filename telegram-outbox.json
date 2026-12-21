@@ -42,5 +42,81 @@
     "https://computer101.github.io/resources/?ref=tg#ee"
    ]
   ]
+ },
+ {
+  "id": "day1-cs",
+  "topic": "CS",
+  "text": "CS · Day 1 · C programming: pointers, recursion, output tracing\n\nWhy: In 6 of 6 papers · 20 questions (2024: 6, 2025: 7, 2026: 7) · 19 marks in 2024–25\n\nHow it's asked:\n• Trace the output of programs with pointers, pointer arithmetic and pointers to pointers\n• Recursive functions: return values, number of calls, smallest n that gives a result\n• Strings and char arrays; string literals versus arrays\n\nStudy only this:\n• NPTEL: Introduction to Programming in C (IIT Kanpur) — Lectures 32–39: pointers, pointer arithmetic, pointer arguments, sizeof, returning pointers\n• NPTEL: Introduction to Programming in C (IIT Kanpur) — Lectures 40–42: linear and two-way recursion\n• NPTEL: Introduction to Programming in C (IIT Kanpur) — Lectures 43–46: multidimensional arrays and pointers\n\nPractice: past GATE questions (button below)\n\n⏳ 47 days to GATE CS. Doubts? Reply here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/programming-in-c"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106104128"
+   ]
+  ]
+ },
+ {
+  "id": "day1-ee",
+  "topic": "EE",
+  "text": "EE · Day 1 · Linear algebra: eigenvalues, rank, special matrices\n\nWhy: In 3 of 3 papers · 11 questions (2024: 2, 2025: 4, 2026: 5)\n\nHow it's asked:\n• Solvability of Ax = b; unique, none or infinitely many solutions\n• Eigenvalues of A² and of matrices that share eigenvectors\n• Symmetric, skew-symmetric and orthogonal matrix properties (MSQ)\n\nStudy only this:\n• MIT 18.06SC: Solving Ax = b, row reduced form R — Whole session\n• MIT 18.06SC: Eigenvalues and Eigenvectors — Whole session\n• MIT 18.06SC: Diagonalization and Powers of A — Whole session\n\nPractice: past GATE questions (button below)\n\n⏳ 48 days to GATE EE. Doubts? Reply here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/engineering-mathematics/linear-algebra"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-b-row-reduced-form-r/"
+   ]
+  ]
+ },
+ {
+  "id": "day1-ec",
+  "topic": "EC",
+  "text": "EC · Day 1 · Random processes, PSD, noise through LTI systems\n\nWhy: 13 marks, every paper\n\nHow it's asked:\n• WSS processes, autocorrelation and its Fourier pair, the PSD\n• Output PSD = |H(f)|² × input PSD\n• White Gaussian noise through an RC low-pass filter: output noise power\n\nStudy only this:\n• NPTEL: Principles of Communication Systems I (Jagannatham) — Weeks 11–12 only: Random Processes and WSS (20:18); PSD for WSS Random Process (19:44); Transmission of WSS Random Process Through LTI System…\n• NPTEL: Analog Communication (Goutam Das) — Lecture 13 Power Spectral Density, Lecture 14 PSD of Random Signal\n\nPractice: past GATE questions (button below)\n\n⏳ 54 days to GATE EC. Doubts? Reply here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/communications/random-signals-and-noise"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108104091"
+   ]
+  ]
+ },
+ {
+  "id": "day1-da",
+  "topic": "DA",
+  "text": "DA · Day 1 · Probability: random variables, exponential, Bayes, CDFs, covariance, CLT\n\nWhy: EC maths 9 marks over 3 papers; DA's largest subject (15 → 19 → 21 marks)\n\nHow it's asked:\n• Bayes posterior from a two-stage experiment\n• PMF, PDF and CDF, including reading probabilities off a mixed or piecewise CDF\n• Exponential distribution and the memoryless property\n\nStudy only this:\n• MIT 6.041SC Lecture 2: Conditioning and Bayes' Rule — Whole lecture\n• MIT 6.041SC Lecture 5: Discrete RVs, PMFs, Expectations — Whole lecture\n• MIT 6.041SC Lecture 8: Continuous Random Variables — Whole lecture: PDFs, CDFs, exponential\n\nPractice: past GATE questions (button below)\n\n⏳ 55 days to GATE DA. Doubts? Reply here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/probability-and-statistics/conditional-joint-marginal-probability-bayes-theorem"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-2/"
+   ]
+  ]
  }
 ]

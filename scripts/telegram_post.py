@@ -1,6 +1,6 @@
 """Posts to the GATE 2027 High-Yield Telegram group.
 
-MODE=daily  : sends today's post (IST) from telegram-posts.json to its paper's topic.
+MODE=daily  : sends today's posts (IST) from telegram-posts.json, one per paper topic.
 MODE=outbox : sends every message in telegram-outbox.json that hasn't been sent yet.
 Results go to telegram-sent.json so nothing is sent twice.
 """
@@ -69,8 +69,7 @@ def main():
         elif not post:
             print("no post for", date)
         else:
-            papers = post["text"].split(" · ")[1].split(" + ")  # e.g. "CS" or "EC + DA"
-            results = [send(post["text"], p if p in TOPICS else "General", post["buttons"]) for p in papers]
+            results = [send(x["text"], x.get("topic", "General"), x.get("buttons")) for x in post]
             log["daily"][date] = {"at": stamp, "results": results}
             failed |= not all(r["ok"] for r in results)
     with open(LOG, "w", encoding="utf-8") as f:

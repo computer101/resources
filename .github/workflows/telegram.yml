@@ -2,7 +2,7 @@ name: Telegram posts
 
 on:
   schedule:
-    - cron: "20 14 * * *"   # 7:50 pm IST; GitHub usually starts a few minutes late
+    - cron: "20 2 * * *"    # 7:50 am IST; GitHub usually starts a few minutes late
   push:
     branches: [main]
     paths: [telegram-outbox.json]
