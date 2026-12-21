@@ -1,5 +1,34 @@
 {
  "daily": {},
- "outbox": {},
+ "outbox": {
+  "starter-ec": {
+   "at": "2026-12-21 21:39 IST",
+   "topic": "EC",
+   "ok": true,
+   "message_id": 20,
+   "error": null
+  },
+  "starter-cs": {
+   "at": "2026-12-21 21:39 IST",
+   "topic": "CS",
+   "ok": true,
+   "message_id": 21,
+   "error": null
+  },
+  "starter-da": {
+   "at": "2026-12-21 21:39 IST",
+   "topic": "DA",
+   "ok": true,
+   "message_id": 22,
+   "error": null
+  },
+  "starter-ee": {
+   "at": "2026-12-21 21:39 IST",
+   "topic": "EE",
+   "ok": true,
+   "message_id": 23,
+   "error": null
+  }
+ },
  "last_error": "2026-12-21 21:37 IST: TELEGRAM_BOT_TOKEN secret is missing"
 }
