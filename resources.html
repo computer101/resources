@@ -157,6 +157,8 @@ footer p{margin:0 0 8px;font-size:15px;color:var(--mute);max-width:65ch}
 /* community */
 .join{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--acc);color:var(--accink);font-weight:600;font-size:15px;cursor:pointer}
 .join.big{min-height:48px;padding:0 20px;font-size:16px}
+a.join{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+a.join:hover{filter:brightness(1.08)}
 .herocta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:22px 0 0}
 .herocta span{font-size:14px;color:var(--mute)}
 dialog.cm{border:1px solid var(--line);border-radius:16px;padding:0;width:min(460px,calc(100vw - 32px));background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
@@ -250,7 +252,7 @@ dialog.cm{max-height:calc(100dvh - 32px);overflow:auto}
       <a href="#method">Method</a>
       <a href="#support">Thank the author</a>
       <button type="button" class="linkbtn" id="msgLink">Message me</button>
-      <button type="button" class="join" id="joinBtn">Join on Telegram</button>
+      <a class="join" id="joinBtn" href="https://t.me/+jnMdaUganZ4xZDg1" target="_blank" rel="noopener">Join on Telegram</a>
 
     </nav>
     <button type="button" class="theme" id="theme" aria-pressed="false" aria-label="Switch to dark mode">
@@ -266,7 +268,7 @@ dialog.cm{max-height:calc(100dvh - 32px);overflow:auto}
       <p class="eyebrow" id="eyebrow">GATE 2027</p>
       <h1 id="headline">Study only what GATE keeps asking.</h1>
       <p class="sub">Topics in the order to study them: Must-do first, then High-yield, then Skim. Open a topic for how it is asked and the exact lecture or section to study. Your ticks stay in this browser.</p>
-      <p class="herocta"><button type="button" class="join big" id="joinBtn2">Join the GATE 2027 community</button><span>Free Telegram group · daily high-yield topic · PYQ discussions</span></p>
+      <p class="herocta"><a class="join big" id="joinBtn2" href="https://t.me/+jnMdaUganZ4xZDg1" target="_blank" rel="noopener">Join the GATE 2027 community</a><span>Free Telegram group · daily high-yield topic · PYQ discussions</span></p>
     </div>
     <div class="stats" aria-label="Countdown and progress">
       <div><b id="dX">–</b><span id="dXl">days to EC<br>Sat 13 Feb</span></div>
@@ -1299,7 +1301,7 @@ render();
 </div>
 <script>
 {
-const TO = "saraswatarpan1@gmail.com";
+const TO = "6d5de778ac073dacf50a50b309566463"; // FormSubmit alias for the owner's inbox
 const btn = document.getElementById("fbBtn"), panel = document.getElementById("fbPanel"),
       form = document.getElementById("fbForm"), msg = document.getElementById("fbMsg"),
       mail = document.getElementById("fbMail"), send = document.getElementById("fbSend"),
@@ -1349,14 +1351,15 @@ form.addEventListener("submit", async ev => {
 {
 /* Paste the invite link here once the group exists; the buttons then open it directly. */
 const COMMUNITY_URL = "https://t.me/+jnMdaUganZ4xZDg1";
-const TO = "saraswatarpan1@gmail.com";
+const TO = "6d5de778ac073dacf50a50b309566463"; // FormSubmit alias for the owner's inbox
 const dlg = document.getElementById("cmDlg"), form = document.getElementById("cmForm"),
       contact = document.getElementById("cmContact"), paper = document.getElementById("cmPaper"),
       send = document.getElementById("cmSend"), status = document.getElementById("cmStatus");
 const gc = p => { try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({path: p, title: p, event: true}); } catch (_) {} };
-function openJoin() {
+function openJoin(e) {
   gc("community-click");
-  if (COMMUNITY_URL) { window.open(COMMUNITY_URL, "_blank", "noopener"); return; }
+  if (COMMUNITY_URL) return; // the link itself opens the Telegram group
+  if (e) e.preventDefault();
   const cur = (document.querySelector('#branch button[aria-pressed="true"]') || {}).dataset;
   if (cur && cur.v) paper.value = cur.v;
   status.textContent = "";
