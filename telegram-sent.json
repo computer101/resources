@@ -28,7 +28,20 @@
    "ok": true,
    "message_id": 23,
    "error": null
+  },
+  "day1-cs": {
+   "at": "2026-12-21 21:43 IST",
+   "topic": "CS",
+   "ok": true,
+   "message_id": 24,
+   "error": null
+  },
+  "day1-ee": {
+   "at": "2026-12-21 21:43 IST",
+   "topic": "EE",
+   "ok": true,
+   "message_id": 25,
+   "error": null
   }
- },
- "last_error": "2026-12-21 21:37 IST: TELEGRAM_BOT_TOKEN secret is missing"
+ }
 }

@@ -4,7 +4,7 @@ MODE=daily  : sends today's posts (IST) from telegram-posts.json, one per paper 
 MODE=outbox : sends every message in telegram-outbox.json that hasn't been sent yet.
 Results go to telegram-sent.json so nothing is sent twice.
 """
-import datetime, json, os, sys, urllib.error, urllib.request
+import datetime, json, os, sys, time, urllib.error, urllib.request
 
 CHAT = "-1006096751537"
 TOPICS = {"General": None, "EC": 15, "CS": 16, "DA": 17, "EE": 18}
@@ -26,11 +26,21 @@ def api(method, payload):
         data=json.dumps(payload).encode(),
         headers={"Content-Type": "application/json"},
     )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)
-    except urllib.error.HTTPError as e:
-        return json.load(e)
+    for attempt in range(4):  # retry dropped connections
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            r = json.load(e)
+            wait = (r.get("parameters") or {}).get("retry_after")
+            if e.code == 429 and wait and attempt < 3:
+                time.sleep(wait + 1)
+                continue
+            return r
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            if attempt == 3:
+                return {"ok": False, "description": f"network error: {type(e).__name__}"}
+            time.sleep(3 * (attempt + 1))
 
 
 def send(text, topic="General", buttons=None):
@@ -46,9 +56,14 @@ def send(text, topic="General", buttons=None):
     return res
 
 
+def save(log):
+    with open(LOG, "w", encoding="utf-8") as f:
+        json.dump(log, f, ensure_ascii=False, indent=1)
+
+
 def main():
     log = load(LOG, {"daily": {}, "outbox": {}})
-    now = datetime.datetime.utcnow() + datetime.timedelta(hours=5, minutes=30)
+    now = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None) + datetime.timedelta(hours=5, minutes=30)
     stamp = now.strftime("%Y-%m-%d %H:%M IST")
     failed = False
     if not TOKEN:
@@ -59,8 +74,13 @@ def main():
             if m["id"] in log["outbox"]:
                 continue
             res = send(m["text"], m.get("topic", "General"), m.get("buttons"))
-            log["outbox"][m["id"]] = {"at": stamp, **res}
+            if res["ok"]:  # failed ones stay unsent and are retried next run
+                log["outbox"][m["id"]] = {"at": stamp, **res}
+            else:
+                log["last_error"] = f"{stamp}: {m['id']}: {res['error']}"
+            save(log)
             failed |= not res["ok"]
+            time.sleep(1)
     else:
         date = (os.environ.get("POST_DATE") or "").strip() or now.strftime("%Y-%m-%d")
         post = load("telegram-posts.json", {}).get(date)
@@ -72,8 +92,7 @@ def main():
             results = [send(x["text"], x.get("topic", "General"), x.get("buttons")) for x in post]
             log["daily"][date] = {"at": stamp, "results": results}
             failed |= not all(r["ok"] for r in results)
-    with open(LOG, "w", encoding="utf-8") as f:
-        json.dump(log, f, ensure_ascii=False, indent=1)
+    save(log)
     sys.exit(1 if failed else 0)
 
 
