@@ -1,0 +1,937 @@
+{
+ "launch": {
+  "text": "Day 2 · CS · Regular languages: DFA, NFA, regex, minimum states\n\nWhy: In 6 of 6 papers · 15 questions (2024: 6, 2025: 6, 2026: 3) · 21 marks in 2024–25\n\nHow it's asked:\n• Which language a DFA accepts; build a DFA for a described language\n• Minimum number of states; NFA-to-DFA state bounds\n• Regular expression to language and back\n\nStudy only this:\n• MIT 18.404J Lecture 1: Finite Automata, Regular Expressions — Whole lecture\n• MIT 18.404J Lecture 2: Nondeterminism, Closure Properties, Regex → FA — Whole lecture\n• MIT 18.404J Lecture 3: Regular Pumping Lemma, FA → Regex, CFGs — First half: pumping lemma and FA to regex\n\nPractice: past GATE questions (button below)\n\n⏳ 47 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/finite-automata"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/18-404j-theory-of-computation-fall-2020/resources/introduction-finite-automata-regular-expressions/"
+   ]
+  ]
+ },
+ "2026-12-21": {
+  "text": "Day 3 · EE · Linear algebra: eigenvalues, rank, special matrices\n\nWhy: In 3 of 3 papers · 11 questions (2024: 2, 2025: 4, 2026: 5)\n\nHow it's asked:\n• Solvability of Ax = b; unique, none or infinitely many solutions\n• Eigenvalues of A² and of matrices that share eigenvectors\n• Symmetric, skew-symmetric and orthogonal matrix properties (MSQ)\n\nStudy only this:\n• MIT 18.06SC: Solving Ax = b, row reduced form R — Whole session\n• MIT 18.06SC: Eigenvalues and Eigenvectors — Whole session\n• MIT 18.06SC: Diagonalization and Powers of A — Whole session\n\nPractice: past GATE questions (button below)\n\n⏳ 48 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/engineering-mathematics/linear-algebra"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-b-row-reduced-form-r/"
+   ]
+  ]
+ },
+ "2026-12-22": {
+  "text": "Day 4 · EC + DA · Probability: random variables, exponential, Bayes, CDFs, covariance, CLT\n\nWhy: EC maths 9 marks over 3 papers; DA's largest subject (15 → 19 → 21 marks)\n\nHow it's asked:\n• Bayes posterior from a two-stage experiment\n• PMF, PDF and CDF, including reading probabilities off a mixed or piecewise CDF\n• Exponential distribution and the memoryless property\n\nStudy only this:\n• MIT 6.041SC Lecture 2: Conditioning and Bayes' Rule — Whole lecture\n• MIT 6.041SC Lecture 5: Discrete RVs, PMFs, Expectations — Whole lecture\n• MIT 6.041SC Lecture 8: Continuous Random Variables — Whole lecture: PDFs, CDFs, exponential\n\nPractice: past GATE questions (button below)\n\n⏳ 53 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/probability-and-statistics/conditional-joint-marginal-probability-bayes-theorem"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-2/"
+   ]
+  ]
+ },
+ "2026-12-23": {
+  "text": "Day 5 · DA · Python output tracing\n\nWhy: 14 marks, every paper\n\nHow it's asked:\n• List mutation, aliasing and slicing\n• Dictionaries and tuples\n• Global and nested scope\n\nStudy only this:\n• NPTEL: PDSA using Python (Mukund) — Week 2 Lectures 2–5: strings, lists, control flow, functions\n• NPTEL: PDSA using Python (Mukund) — Week 3 Lecture 2 Manipulating lists; Lecture 8 Recursion\n• NPTEL: PDSA using Python (Mukund) — Week 4 Lecture 5 Tuples and dictionaries; Lecture 7 List comprehension\n\nPractice: past GATE questions (button below)\n\n⏳ 53 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/python-programming/python-programming"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106106145"
+   ]
+  ]
+ },
+ "2026-12-24": {
+  "text": "Day 6 · CS · Graph algorithms: BFS, DFS, shortest paths, MST\n\nWhy: In 6 of 6 papers · 13 questions (2024: 3, 2025: 6, 2026: 4) · 16 marks in 2024–25\n\nHow it's asked:\n• MST with distinct weights: which edges must be, or can never be, in every MST; largest weight that keeps an edge in every MST\n• Kruskal and Prim edge order\n• Dijkstra, Bellman-Ford and shortest paths in a DAG\n\nStudy only this:\n• Erickson, Algorithms, Ch. 5: Basic Graph Algorithms — Whole chapter: representations, BFS\n• Erickson, Algorithms, Ch. 6: Depth-First Search — Whole chapter: DFS, edge types, topological sort\n• Erickson, Algorithms, Ch. 7: Minimum Spanning Trees — Whole chapter: Borůvka, Jarník (Prim), Kruskal\n\nPractice: past GATE questions (button below)\n\n⏳ 44 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/minimum-spanning-tree"
+   ],
+   [
+    "Open the first lecture",
+    "https://jeffe.cs.illinois.edu/teaching/algorithms/book/05-graphs.pdf"
+   ]
+  ]
+ },
+ "2026-12-25": {
+  "text": "Day 7 · EE · Network theorems, elements, two-ports\n\nWhy: In 3 of 3 papers · 10 questions (2024: 3, 2025: 2, 2026: 5)\n\nHow it's asked:\n• Thevenin and Norton equivalents, including from terminal V-I data\n• Maximum power transfer\n• Which elements are linear; realizable circuits; nullators\n\nStudy only this:\n• NPTEL: Basic Electrical Circuits — Week 6: Thevenin's and Norton's theorems, maximum power transfer, two-port parameters\n• NPTEL: Basic Electrical Circuits — Weeks 4–5: nodal analysis, mesh analysis, superposition\n• NPTEL: Basic Electrical Circuits — Week 7: z, h and g parameters and the relationships between them\n\nPractice: past GATE questions (button below)\n\n⏳ 44 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/electric-circuits/network-theorems"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117106108"
+   ]
+  ]
+ },
+ "2026-12-26": {
+  "text": "Day 8 · EC + DA · Linear algebra: rank, eigenvalues, projections, SVD\n\nWhy: EC 8 marks; DA 10 · 12 · 8 marks, projections every year\n\nHow it's asked:\n• Rank and the number of solutions of Ax = b; dimension of the null space\n• Projection matrix P = A(AᵀA)⁻¹Aᵀ: P² = P, symmetric, eigenvalues 0 and 1\n• Eigenvalues from trace and determinant; triangular and structured matrices\n\nStudy only this:\n• MIT 18.06SC: Solving Ax = 0, pivot variables — Whole session\n• MIT 18.06SC: Solving Ax = b, row reduced form R — Whole session: the rank cases\n• MIT 18.06SC: The Four Fundamental Subspaces — Whole session\n\nPractice: past GATE questions (button below)\n\n⏳ 49 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/linear-algebra/eigenvalues-eigenvectors-lu-qr-decomposition"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-0-pivot-variables-special-solutions/"
+   ]
+  ]
+ },
+ "2026-12-27": {
+  "text": "Day 9 · DA · Sorting, binary search, BFS/DFS\n\nWhy: 16 marks, every paper\n\nHow it's asked:\n• Passes, swaps and comparisons in bubble, selection and insertion sort\n• Merge and quick sort steps and complexity\n• Binary search comparisons and off-by-one bugs\n\nStudy only this:\n• NPTEL: PDSA using Python (Mukund) — Week 3 Lectures 4, 6, 7: binary search, selection sort, insertion sort\n• NPTEL: PDSA using Python (Mukund) — Week 4 Lectures 1–4: mergesort and quicksort with analysis\n• NPTEL: Design and Analysis of Algorithms (Mukund) — Week 3: BFS, DFS, Applications of BFS and DFS, topological sort\n\nPractice: past GATE questions (button below)\n\n⏳ 49 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/algorithms/searching-and-sorting"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106106145"
+   ]
+  ]
+ },
+ "2026-12-28": {
+  "text": "Day 10 · CS · Probability: conditional probability, random variables, expectation\n\nWhy: In 6 of 6 papers · 13 questions (2024: 5, 2025: 4, 2026: 4) · 14 marks in 2024–25\n\nHow it's asked:\n• Bayes: which coin or urn, given what was observed\n• Expectation and variance of a discrete random variable; linearity of expectation\n• Uniform and given densities: P(a < X < b)\n\nStudy only this:\n• MIT 6.041SC Lecture 2: Conditioning and Bayes' Rule — Whole lecture\n• MIT 6.041SC Lecture 5: Discrete RVs, PMFs, Expectations — Whole lecture\n• MIT 6.041SC Lecture 8: Continuous Random Variables — Whole lecture: PDFs, CDFs, uniform\n\nPractice: past GATE questions (button below)\n\n⏳ 40 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/probability"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/6-041sc-probabilistic-systems-analysis-and-applied-probability-fall-2013/pages/unit-i/lecture-2/"
+   ]
+  ]
+ },
+ "2026-12-29": {
+  "text": "Day 11 · EE · Analog electronics: op-amps, diodes, transistor amplifiers\n\nWhy: In 3 of 3 papers · 10 questions (2024: 3, 2025: 5, 2026: 2)\n\nHow it's asked:\n• Gain of op-amp circuits, including finite open-loop gain; CMRR of a difference amplifier\n• What an op-amp circuit realizes; output for a square-wave input\n• Diode and Zener circuits; linear regulator efficiency\n\nStudy only this:\n• Fiore, Op Amps: Chapter 4, Basic Op Amp Circuits — Whole chapter\n• Fiore, Op Amps: Chapter 10, Integrators and Differentiators — Whole chapter\n• NPTEL: Analog Electronic Circuits (Mandal) — Lectures 05–06: diode circuits; Lectures 14–21: BJT and MOSFET bias\n\nPractice: past GATE questions (button below)\n\n⏳ 40 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/analog-electronics/operational-amplifier"
+   ],
+   [
+    "Open the first lecture",
+    "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Operational_Amplifiers_and_Linear_Integrated_Circuits_-_Theory_and_Application_(Fiore)/04%3A_Basic_Op_Amp_Circuits"
+   ]
+  ]
+ },
+ "2026-12-30": {
+  "text": "Day 12 · EC + DA · Calculus: extrema, limits, series\n\nWhy: EC 9 marks, every paper; DA extrema every year\n\nHow it's asked:\n• Local and global extrema on an interval; first and second derivative tests\n• Limits, continuity and differentiability at a point\n• Series convergence tests (EC)\n\nStudy only this:\n• Paul's Notes: Minimum and Maximum Values — Whole page\n• Paul's Notes: Finding Absolute Extrema — Whole page\n• Paul's Notes: The Shape of a Graph, Part II — Second derivative test only\n\nPractice: past GATE questions (button below)\n\n⏳ 45 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/calculus-and-optimization/maxima-and-minima-optimization-involving-a-single-variable"
+   ],
+   [
+    "Open the first lecture",
+    "https://tutorial.math.lamar.edu/Classes/CalcI/MinMaxValues.aspx"
+   ]
+  ]
+ },
+ "2026-12-31": {
+  "text": "Day 13 · DA · SQL output, relational algebra, FDs and normal forms\n\nWhy: 18 marks, every paper\n\nHow it's asked:\n• Rows returned by nested, GROUP BY and HAVING queries; NULL handling; joins\n• Result size and meaning of relational algebra expressions\n• Attribute closure, candidate keys, highest normal form\n\nStudy only this:\n• NPTEL: Data Base Management System — Week 2 Lectures 6–10: Introduction to SQL and Intermediate SQL\n• NPTEL: Data Base Management System — Week 3 Lecture 11 Advanced SQL, Lecture 12 Formal Relational Query Languages\n• NPTEL: Data Base Management System — Week 4 Lectures 16–20: Relational Database Design\n\nPractice: past GATE questions (button below)\n\n⏳ 45 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/database-management-system-and-warehousing/structured-query-language"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106105175"
+   ]
+  ]
+ },
+ "2027-01-01": {
+  "text": "Day 14 · CS · Linear algebra: systems, rank, eigenvalues, determinants\n\nWhy: In 6 of 6 papers · 12 questions (2024: 3, 2025: 5, 2026: 4) · 12 marks in 2024–25\n\nHow it's asked:\n• Number of solutions of Ax = b in terms of a parameter k\n• Null space and rank facts: a non-zero null vector means det = 0\n• Eigenvalues of Aⁿ; eigenvalue multiplicity\n\nStudy only this:\n• MIT 18.06SC: Solving Ax = b, row reduced form R — Whole session: the rank cases\n• MIT 18.06SC: Solving Ax = 0, pivot variables — Whole session: null space\n• MIT 18.06SC: Eigenvalues and Eigenvectors — Whole session\n\nPractice: past GATE questions (button below)\n\n⏳ 36 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/linear-algebra"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/solving-ax-b-row-reduced-form-r/"
+   ]
+  ]
+ },
+ "2027-01-02": {
+  "text": "Day 15 · EE · AC power, coupled circuits, three-phase circuits\n\nWhy: In 3 of 3 papers · 8 questions (2024: 2, 2025: 4, 2026: 2)\n\nHow it's asked:\n• Power factor with harmonics in voltage or current\n• Two-wattmeter and three-voltmeter methods\n• Line and phase currents through transformer connections\n\nStudy only this:\n• NPTEL: Basic Electrical Circuits — Week 12: steady-state response and phasors\n• NPTEL: Basic Electrical Circuits — Week 12: maximum power transfer and conjugate matching\n\nPractice: past GATE questions (button below)\n\n⏳ 36 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/electric-circuits/three-phase-circuits"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117106108"
+   ]
+  ]
+ },
+ "2027-01-03": {
+  "text": "Day 16 · EC · Random processes, PSD, noise through LTI systems\n\nWhy: 13 marks, every paper\n\nHow it's asked:\n• WSS processes, autocorrelation and its Fourier pair, the PSD\n• Output PSD = |H(f)|² × input PSD\n• White Gaussian noise through an RC low-pass filter: output noise power\n\nStudy only this:\n• NPTEL: Principles of Communication Systems I (Jagannatham) — Weeks 11–12 only: Random Processes and WSS (20:18); PSD for WSS Random Process (19:44); Transmission of WSS Random Process Through LTI System…\n• NPTEL: Analog Communication (Goutam Das) — Lecture 13 Power Spectral Density, Lecture 14 PSD of Random Signal\n\nPractice: past GATE questions (button below)\n\n⏳ 41 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/communications/random-signals-and-noise"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108104091"
+   ]
+  ]
+ },
+ "2027-01-04": {
+  "text": "Day 17 · DA · Neural-net parameter counts, hierarchical clustering, Naive Bayes, PCA\n\nWhy: About 18 marks, every paper\n\nHow it's asked:\n• Count weights and biases layer by layer; ReLU outputs\n• Merge order under single, complete and average linkage\n• Naive Bayes class prediction from a small count table\n\nStudy only this:\n• StatQuest: Neural Networks Part 1 — Whole video\n• StatQuest: ReLU in Action — Whole video\n• StatQuest: Hierarchical Clustering — Whole video\n\nPractice: past GATE questions (button below)\n\n⏳ 41 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/machine-learning/neural-networks"
+   ],
+   [
+    "Open the first lecture",
+    "https://youtu.be/CqOfi41LfDw"
+   ]
+  ]
+ },
+ "2027-01-05": {
+  "text": "Day 18 · CS · Boolean algebra and K-maps\n\nWhy: In 6 of 6 papers · 11 questions (2024: 3, 2025: 4, 2026: 4) · 12 marks in 2024–25\n\nHow it's asked:\n• Minimal SOP from minterms and don't-cares; how many minimal forms exist\n• Equivalent expressions with XOR and XNOR (MSQ)\n• Majority and self-dual functions; which law is not a Boolean algebra property\n\nStudy only this:\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 08–13: Boolean Algebra (Week 3 covers K-maps)\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 14–15: Logic Gates\n\nPractice: past GATE questions (button below)\n\n⏳ 32 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/boolean-algebra"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105113"
+   ]
+  ]
+ },
+ "2027-01-06": {
+  "text": "Day 19 · EE · Fourier series, Laplace, Z-transform, sampling\n\nWhy: In 3 of 3 papers · 8 questions (2024: 3, 2025: 2, 2026: 3)\n\nHow it's asked:\n• Region of convergence of Laplace and Z-transforms, including two-sided signals\n• Fourier series coefficients and average power\n• Derivative of a Fourier transform at zero; Z-transform of x[2n]\n\nStudy only this:\n• MIT RES.6-007 Lecture 8: Continuous-Time Fourier Transform — Whole lecture\n• MIT RES.6-007 Lecture 9: Fourier Transform Properties — Whole lecture\n• MIT RES.6-007 Lecture 16: Sampling — Whole lecture\n\nPractice: past GATE questions (button below)\n\n⏳ 32 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/signals-and-systems"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/resources/lecture-8-continuous-time-fourier-transform/"
+   ]
+  ]
+ },
+ "2027-01-07": {
+  "text": "Day 20 · EC · LTI systems, convolution, DTFT, difference equations\n\nWhy: 13 marks, every paper\n\nHow it's asked:\n• CT and DT convolution\n• Impulse response of cascaded and parallel systems\n• Causality and stability from h(t) or h[n]\n\nStudy only this:\n• MIT RES.6-007 Lecture 4: Convolution — Whole lecture\n• MIT RES.6-007 Lecture 5: Properties of LTI Systems — Whole lecture\n• MIT RES.6-007 Lecture 6: Systems Represented by Differential Equations — Whole lecture, including difference equations\n\nPractice: past GATE questions (button below)\n\n⏳ 37 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/signals-and-systems/discrete-time-linear-time-invariant-systems"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/resources/lecture-4-convolution/"
+   ]
+  ]
+ },
+ "2027-01-08": {
+  "text": "Day 21 · DA · Propositional logic, minimax, A*\n\nWhy: 13 marks, every paper\n\nHow it's asked:\n• Validity, satisfiability, entailment; CNF and resolution\n• Minimax root value; branches cut by alpha-beta\n• A*: f = g + h; admissible heuristics; expansion order\n\nStudy only this:\n• NPTEL: AI Foundations and Algorithms (Mausam) — Week 3: Greedy Best First Search and A* (Part 2), Analysis of A* (Part 3), Admissible Heuristics (Part 6)\n• NPTEL: AI Foundations and Algorithms (Mausam) — Week 5 Lessons 1–4: Minimax, example, Alpha-Beta Pruning, its analysis\n• NPTEL: AI Foundations and Algorithms (Mausam) — Week 7: Syntax (Part 2), Semantics (Part 3), Resolution (Part 5)\n\nPractice: past GATE questions (button below)\n\n⏳ 37 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/artificial-intelligence/search-algorithms-informed-uninformed-adversarial"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106102220"
+   ]
+  ]
+ },
+ "2027-01-09": {
+  "text": "Day 22 · CS · IPv4: subnetting, CIDR, longest-prefix match, fragmentation\n\nWhy: In 6 of 6 papers · 11 questions (2024: 5, 2025: 4, 2026: 2) · 13 marks in 2024–25\n\nHow it's asked:\n• Longest-prefix match: which interface a packet goes out on\n• Valid CIDR blocks; addresses in a block; hosts per subnet mask\n• Fragmentation across links with different MTUs: number of fragments, offsets, MF flag\n\nStudy only this:\n• NPTEL: Computer Networks and Internet Protocol — Lectures 27–28: IPv4 addressing, classful and CIDR\n• NPTEL: Computer Networks and Internet Protocol — Lecture 36: IP Routing Table\n• Dordal, An Introduction to Computer Networks, Ch. 9: IP version 4 — The header, addressing and fragmentation sections\n\nPractice: past GATE questions (button below)\n\n⏳ 28 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/ip-addressing"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106105183"
+   ]
+  ]
+ },
+ "2027-01-10": {
+  "text": "Day 23 · EE · Control: Bode, Nyquist, root locus, compensators\n\nWhy: In 3 of 3 papers · 8 questions (2024: 3, 2025: 4, 2026: 1)\n\nHow it's asked:\n• Gain for a target phase margin; transfer function from an asymptotic Bode plot\n• Nyquist encirclements and closed-loop stability\n• Real-axis root locus; angle of departure\n\nStudy only this:\n• NPTEL: Control Engineering (Pasumarthy) — Week 6 Lectures 2–4: polar plot and Nyquist, special cases, Bode plot analysis\n• Zywno 11.2: Definition of Phase Margin — Whole section; then 11.1 Gain Margin\n• Zywno 2.3: The Routh-Hurwitz Criterion — Whole section\n\nPractice: past GATE questions (button below)\n\n⏳ 28 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/control-systems/polar-nyquist-and-bode-plot"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108106098"
+   ]
+  ]
+ },
+ "2027-01-11": {
+  "text": "Day 24 · EC · Circuit analysis: node, mesh, theorems, RLC\n\nWhy: 12 marks, every paper\n\nHow it's asked:\n• Nodal analysis with a supernode\n• Mesh analysis with a supermesh\n• Superposition, Thevenin and Norton (including dependent sources)\n\nStudy only this:\n• NPTEL: Basic Electrical Circuits — Week 4: all nodal-analysis lessons, ending with Nodal analysis summary\n• NPTEL: Basic Electrical Circuits — Week 5: Mesh analysis, Supermesh, Nodal versus mesh, Superposition theorem\n• NPTEL: Basic Electrical Circuits — Week 6: Thevenin's theorem and Norton's theorem, with their worked examples\n\nPractice: past GATE questions (button below)\n\n⏳ 33 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/network-theory/network-theorems"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117106108"
+   ]
+  ]
+ },
+ "2027-01-12": {
+  "text": "Day 25 · DA · OLAP cubes and B+ trees\n\nWhy: 10 marks; rising in 2026\n\nHow it's asked:\n• Roll-up, drill-down, slice, dice, pivot\n• Number of cuboids; star and snowflake schemas\n• B+ tree order, key limits per node, height\n\nStudy only this:\n• Han, Kamber & Pei slides, Chapter 4: Data Warehousing and OLAP — Whole deck (PowerPoint download); the course has no warehousing lectures\n• Silberschatz slides, Chapter 14: Indexing — Ordered indexes and B+ trees\n• NPTEL: Data Base Management System — Week 6 Lectures 26–28: Indexing\n\nPractice: past GATE questions (button below)\n\n⏳ 33 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/database-management-system-and-warehousing/data-warehousing"
+   ],
+   [
+    "Open the first lecture",
+    "https://hanj.cs.illinois.edu/bk3/bk3_slides/04OLAP.ppt"
+   ]
+  ]
+ },
+ "2027-01-13": {
+  "text": "Day 26 · CS · Stacks, queues, linked lists, heaps, hashing\n\nWhy: In 6 of 6 papers · 11 questions (2024: 2, 2025: 4, 2026: 5) · 11 marks in 2024–25\n\nHow it's asked:\n• Stack and queue simulations; which permutation an operation sequence produces\n• Linked-list code: what a fragment does to the list\n• Heaps: height for n keys, which indices are leaves\n\nStudy only this:\n• Miller & Ranum 3.3: Stacks — Then 3.10 Queues\n• Miller & Ranum 5.5: Hashing — Whole section\n• NPTEL: PDSA using Python (Mukund) — Week 6 Lecture 4 Sets, stacks, queues; Lecture 5 Heaps\n\nPractice: past GATE questions (button below)\n\n⏳ 24 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/stack"
+   ],
+   [
+    "Open the first lecture",
+    "https://runestone.academy/ns/books/published/pythonds3/BasicDS/WhatisaStack.html"
+   ]
+  ]
+ },
+ "2027-01-14": {
+  "text": "Day 27 · EE · Electromagnetic fields: electrostatics, forces, induction\n\nWhy: In 3 of 3 papers · 8 questions (2024: 2, 2025: 2, 2026: 4)\n\nHow it's asked:\n• Field and force from charge distributions (rings, spheres, clouds)\n• Work done moving a charge; capacitance with a dielectric\n• Force on a charge in crossed E and B fields\n\nStudy only this:\n• Ellingson, Electromagnetics (open textbook) — Volume 1: the electrostatics, magnetostatics and time-varying-fields chapters\n\nPractice: past GATE questions (button below)\n\n⏳ 24 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/electromagnetic-fields/electrostatics"
+   ],
+   [
+    "Open the first lecture",
+    "https://www.faculty.ece.vt.edu/swe/oem/"
+   ]
+  ]
+ },
+ "2027-01-15": {
+  "text": "Day 28 · EC · Carrier transport\n\nWhy: 12 marks, every paper\n\nHow it's asked:\n• Drift current, mobility and conductivity\n• Diffusion current and the Einstein relation\n• Continuity equation; excess carriers and diffusion length\n\nStudy only this:\n• NPTEL: Fundamentals of Semiconductor Devices (Nath) — Lessons 10–14 (Week 3): scattering and mobility, diffusion, drift-diffusion, continuity equation\n\nPractice: past GATE questions (button below)\n\n⏳ 29 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/electronic-devices-and-vlsi/semiconductor-physics"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108108122"
+   ]
+  ]
+ },
+ "2027-01-16": {
+  "text": "Day 29 · DA · Linear and ridge regression, model evaluation\n\nWhy: Regression 0 → 1 → 4 marks; evaluation new in 2026\n\nHow it's asked:\n• Least-squares fit in closed form\n• Ridge penalty λ: shrinkage; contrast with lasso\n• Confusion matrix, precision, recall, ROC\n\nStudy only this:\n• StatQuest: Linear Regression — Whole video\n• StatQuest: Ridge Regression — Whole video\n• StatQuest: Confusion Matrix — Then Sensitivity and Specificity (next item)\n\nPractice: past GATE questions (button below)\n\n⏳ 29 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/machine-learning/regression-methods"
+   ],
+   [
+    "Open the first lecture",
+    "https://youtu.be/7ArmBVF2dCs"
+   ]
+  ]
+ },
+ "2027-01-17": {
+  "text": "Day 30 · CS · Paging, virtual memory, TLB, page replacement\n\nWhy: In 6 of 6 papers · 10 questions (2024: 3, 2025: 4, 2026: 3) · 12 marks in 2024–25\n\nHow it's asked:\n• Page-table size and entries; bit splits in multi-level paging\n• TLB reach and size; effective access time\n• Page faults under FIFO, LRU and optimal\n\nStudy only this:\n• OSTEP Ch. 18: Introduction to Paging — Whole chapter\n• OSTEP Ch. 19: Translation Lookaside Buffers — Whole chapter\n• OSTEP Ch. 20: Advanced Page Tables — Multi-level page tables\n\nPractice: past GATE questions (button below)\n\n⏳ 20 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/paging"
+   ],
+   [
+    "Open the first lecture",
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf"
+   ]
+  ]
+ },
+ "2027-01-18": {
+  "text": "Day 31 · EE · Calculus and vector calculus\n\nWhy: In 3 of 3 papers · 8 questions (2024: 3, 2025: 3, 2026: 2)\n\nHow it's asked:\n• Directional derivatives and gradients\n• Divergence; flux through a sphere\n• Convex functions and minimizers (MSQ)\n\nStudy only this:\n• Paul's Notes: Directional Derivatives — Whole page\n• Paul's Notes: Curl and Divergence — Whole page\n• Paul's Notes: Minimum and Maximum Values — Whole page\n\nPractice: past GATE questions (button below)\n\n⏳ 20 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/engineering-mathematics/calculus"
+   ],
+   [
+    "Open the first lecture",
+    "https://tutorial.math.lamar.edu/Classes/CalcIII/DirectionalDeriv.aspx"
+   ]
+  ]
+ },
+ "2027-01-19": {
+  "text": "Day 32 · EC · Sequential circuits\n\nWhy: 11 marks, every paper\n\nHow it's asked:\n• SR, JK, D and T flip-flop tables and conversions\n• Ripple and synchronous counters: mod-N, flip-flop count\n• Shift registers\n\nStudy only this:\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 28–34: Sequential Circuits (latches, flip-flops; Week 8 adds counters and shift registers)\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 35–36: Finite State Machine\n\nPractice: past GATE questions (button below)\n\n⏳ 25 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/digital-circuits/sequential-circuits"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105113"
+   ]
+  ]
+ },
+ "2027-01-20": {
+  "text": "Day 33 · DA · First-order logic and Bayesian networks\n\nWhy: 9 marks\n\nHow it's asked:\n• English to predicate logic: ∀, ∃ and their scope\n• Bayes-net factorization; conditional independence and d-separation\n• Variable elimination\n\nStudy only this:\n• CS188 textbook 10.7: First Order Logic — Then 10.8 First Order Logical Inference\n• CS188 textbook 6.3: Bayesian Network Representation — Whole section\n• CS188 textbook 6.5: D-Separation — Whole section\n\nPractice: past GATE questions (button below)\n\n⏳ 25 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/artificial-intelligence/logic-propositional-predicate"
+   ],
+   [
+    "Open the first lecture",
+    "https://inst.eecs.berkeley.edu/~cs188/textbook/logic/first-order-logic.html"
+   ]
+  ]
+ },
+ "2027-01-21": {
+  "text": "Day 34 · CS · Number representation: 2's complement, overflow, IEEE 754, Booth\n\nWhy: In 6 of 6 papers · 10 questions (2024: 3, 2025: 3, 2026: 4) · 8 marks in 2024–25\n\nHow it's asked:\n• 2's complement and sign-magnitude ranges; which operations overflow\n• IEEE 754 single precision: hex to decimal; adding two floats\n• Booth recoding of a multiplier\n\nStudy only this:\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 03–07: Number System\n• NPTEL: Computer Architecture and Organization (IIT Kharagpur) — Lecture 6: Number Representation\n• NPTEL: Computer Architecture and Organization (IIT Kharagpur) — Lectures 38–39: Floating-Point Numbers, Floating-Point Arithmetic\n\nPractice: past GATE questions (button below)\n\n⏳ 16 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/number-representation"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105113"
+   ]
+  ]
+ },
+ "2027-01-22": {
+  "text": "Day 35 · EE · Rectifiers and AC voltage controllers\n\nWhy: In 3 of 3 papers · 6 questions (2024: 2, 2025: 2, 2026: 2)\n\nHow it's asked:\n• Average output and diode current of rectifiers with R-L or battery loads\n• Firing angle for a given power; minimum triac angle\n• Input power factor and fundamental-to-rms current ratio\n\nStudy only this:\n• NPTEL: Power Electronics (Bhuvaneshwari) — Single-phase Uncontrolled Rectifiers and Single-phase Controlled Rectifiers lectures\n• NPTEL: Power Electronics (Bhuvaneshwari) — The three-phase rectifier and AC voltage controller lectures that follow\n\nPractice: past GATE questions (button below)\n\n⏳ 16 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/power-electronics/single-and-three-phase-rectifier"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108102145"
+   ]
+  ]
+ },
+ "2027-01-23": {
+  "text": "Day 36 · EC · Transmission lines and Smith chart\n\nWhy: 11 marks, every paper\n\nHow it's asked:\n• Z₀, propagation constant, reflection coefficient\n• Input impedance of a terminated line; quarter-wave and half-wave cases\n• VSWR\n\nStudy only this:\n• NPTEL: Transmission Lines and EM Waves (Shevgaonkar) — Lectures 2–5: line equations, Z₀ and reflection coefficient, impedance transformation, lossless lines and VSWR\n• NPTEL: Transmission Lines and EM Waves (Shevgaonkar) — Lecture 7 Smith Chart, Lecture 12 Impedance Matching\n\nPractice: past GATE questions (button below)\n\n⏳ 21 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/electromagnetics/transmission-lines"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117101056"
+   ]
+  ]
+ },
+ "2027-01-24": {
+  "text": "Day 37 · DA · Stacks, queues, trees, hashing\n\nWhy: 8 marks\n\nHow it's asked:\n• Stack and queue simulations\n• Inorder, preorder and postorder traversals\n• BST insertion and deletion\n\nStudy only this:\n• Miller & Ranum 3.3: Stacks — Then 3.10 Queues and 3.15 Deques\n• Miller & Ranum 6.8: Tree Traversals — Whole section\n• Miller & Ranum 6.12: Binary Search Trees — Whole section\n\nPractice: past GATE questions (button below)\n\n⏳ 21 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/data-structures/stacks-and-queues"
+   ],
+   [
+    "Open the first lecture",
+    "https://runestone.academy/ns/books/published/pythonds3/BasicDS/WhatisaStack.html"
+   ]
+  ]
+ },
+ "2027-01-25": {
+  "text": "Day 38 · CS · Asymptotics and recurrences\n\nWhy: In 6 of 6 papers · 9 questions (2024: 3, 2025: 2, 2026: 4) · 7 marks in 2024–25\n\nHow it's asked:\n• Order functions by growth: n^(1/3), log n!, 2^(log n)\n• Solve recurrences: master theorem, recursion trees, T(n) = 2T(n−1) + …\n• Which recurrences give Θ(n)\n\nStudy only this:\n• Erickson, Algorithms, Appendix II: Solving Recurrences — Whole appendix\n• Mathematics for Computer Science, Ch. 21: Recurrences — 21.3 Linear Recurrences, 21.4 Divide-and-Conquer Recurrences\n\nPractice: past GATE questions (button below)\n\n⏳ 12 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/recurrence-relation"
+   ],
+   [
+    "Open the first lecture",
+    "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/99-recurrences.pdf"
+   ]
+  ]
+ },
+ "2027-01-26": {
+  "text": "Day 39 · EE · Induction machines\n\nWhy: In 3 of 3 papers · 6 questions (2024: 2, 2025: 2, 2026: 2)\n\nHow it's asked:\n• Rotor resistance for maximum starting torque; slip and efficiency\n• V/f drives; torque-speed operating regions\n• Double-cage rotors; speed-drop tests\n\nStudy only this:\n• NPTEL: Electrical Machines II (Bhattacharya) — The 3-phase induction motor weeks: slip, equivalent circuit, torque-slip characteristic, effect of rotor resistance, voltage and frequency\n\nPractice: past GATE questions (button below)\n\n⏳ 12 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/electrical-machines/induction-machines"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105131"
+   ]
+  ]
+ },
+ "2027-01-27": {
+  "text": "Day 40 · EC · Continuous-time Fourier transform\n\nWhy: 10 marks, every paper\n\nHow it's asked:\n• Standard pairs: rect ↔ sinc, exponentials\n• Shift, scaling, duality and modulation properties\n• Signal energy by Parseval\n\nStudy only this:\n• MIT RES.6-007 Lecture 8: Continuous-Time Fourier Transform — Whole lecture\n• MIT RES.6-007 Lecture 9: Fourier Transform Properties — Whole lecture\n\nPractice: past GATE questions (button below)\n\n⏳ 17 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/signals-and-systems/fourier-transform"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/resources/lecture-8-continuous-time-fourier-transform/"
+   ]
+  ]
+ },
+ "2027-01-28": {
+  "text": "Day 41 · DA · SVM margins\n\nWhy: 3 marks in 2 of 3 papers\n\nHow it's asked:\n• Margin width 2/‖w‖ and support vectors\n• Soft margin and the C parameter\n• What a kernel does\n\nStudy only this:\n• StatQuest: Support Vector Machines — Whole video\n• NPTEL: Introduction to Machine Learning (Ravindran) — Lessons 22–24: SVM formulation, interpretation, non-separable data\n\nPractice: past GATE questions (button below)\n\n⏳ 17 days to GATE DA. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#da"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-da/machine-learning/classification-algorithms"
+   ],
+   [
+    "Open the first lecture",
+    "https://youtu.be/efR1C6CvhmE"
+   ]
+  ]
+ },
+ "2027-01-29": {
+  "text": "Day 42 · CS · Functional dependencies, keys, normal forms\n\nWhy: In 6 of 6 papers · 9 questions (2024: 3, 2025: 2, 2026: 4) · 9 marks in 2024–25\n\nHow it's asked:\n• Attribute closure; candidate keys; number of superkeys\n• Armstrong's axioms: which FDs always hold\n• Highest normal form; lossless and dependency-preserving decomposition\n\nStudy only this:\n• NPTEL: Data Base Management System — Week 4 Lectures 16–20: Relational Database Design\n• Silberschatz slides, Chapter 7: Relational Database Design — FDs, closure, BCNF and 3NF\n\nPractice: past GATE questions (button below)\n\n⏳ 8 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/database-normalization"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/106105175"
+   ]
+  ]
+ },
+ "2027-01-30": {
+  "text": "Day 43 · EE · Synchronous and DC machines\n\nWhy: In 3 of 3 papers · 6 questions (2024: 1, 2025: 3, 2026: 2)\n\nHow it's asked:\n• Synchronizing an alternator; effect of excitation on current, power factor and load angle\n• Armature current from torque angle\n• DC series and shunt motor speed control; best-efficiency current\n\nStudy only this:\n• NPTEL: Electrical Machines II (Bhattacharya) — The synchronous machine weeks: synchronizing to the bus, phasor diagrams, excitation\n• NPTEL: Electrical Machines I (Bhattacharya) — The DC machine lectures: EMF and torque equations, shunt, series and compound characteristics\n\nPractice: past GATE questions (button below)\n\n⏳ 8 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/electrical-machines/synchronous-machines"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105131"
+   ]
+  ]
+ },
+ "2027-01-31": {
+  "text": "Day 44 · EC · Diode circuits\n\nWhy: 10 marks, every paper\n\nHow it's asked:\n• Clipper and clamper output waveforms\n• Half- and full-wave rectifiers: peak and ripple\n• Zener regulator and its load range\n\nStudy only this:\n• NPTEL: Analog Electronic Circuits (Mandal) — Lectures 05–06: Analysis of Simple Non-Linear Circuit (the diode circuits)\n• Fiore, Semiconductor Devices: Chapter 3, Diode Applications — Whole chapter\n\nPractice: past GATE questions (button below)\n\n⏳ 13 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/analog-circuits/diodes"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105158"
+   ]
+  ]
+ },
+ "2027-02-01": {
+  "text": "Day 45 · CS · Calculus: continuity, differentiability, extrema\n\nWhy: In 6 of 6 papers · 8 questions (2024: 2, 2025: 2, 2026: 4) · 4 marks in 2024–25\n\nHow it's asked:\n• Constants that make a piecewise function continuous or differentiable\n• Local maxima and minima of functions with |x|\n• Definite integrals; counting discontinuities\n\nStudy only this:\n• Paul's Notes: One-Sided Limits — Whole page\n• Paul's Notes: Continuity — Whole page\n• Paul's Notes: Minimum and Maximum Values — Whole page\n\nPractice: past GATE questions (button below)\n\n⏳ 5 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/calculus"
+   ],
+   [
+    "Open the first lecture",
+    "https://tutorial.math.lamar.edu/Classes/CalcI/OneSidedLimits.aspx"
+   ]
+  ]
+ },
+ "2027-02-02": {
+  "text": "Day 46 · EE · Digital electronics: Boolean algebra, circuits, logic families\n\nWhy: In 3 of 3 papers · 6 questions (2024: 3, 2025: 1, 2026: 2)\n\nHow it's asked:\n• Simplify Boolean functions\n• Output of combinational circuits; flip-flop states after a clock edge\n• MOSFET switch logic\n\nStudy only this:\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 08–13: Boolean Algebra and K-maps\n• NPTEL: Digital Circuits (Chattopadhyay) — Lectures 23–27: Decoders, Multiplexers; Lectures 28–34: Sequential Circuits\n\nPractice: past GATE questions (button below)\n\n⏳ 5 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/digital-electronics/boolean-algebra"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105113"
+   ]
+  ]
+ },
+ "2027-02-03": {
+  "text": "Day 47 · EC · Op-amp circuits\n\nWhy: 9 marks, every paper\n\nHow it's asked:\n• Virtual short; inverting, non-inverting, summing and difference gains\n• Integrator and differentiator outputs\n• Comparators and Schmitt-trigger thresholds\n\nStudy only this:\n• Fiore, Op Amps: Chapter 4, Basic Op Amp Circuits — Whole chapter\n• Fiore, Op Amps: Chapter 7, Nonlinear Circuits — Comparator sections\n• Fiore, Op Amps: Chapter 10, Integrators and Differentiators — Whole chapter\n\nPractice: past GATE questions (button below)\n\n⏳ 10 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/analog-circuits/operational-amplifier"
+   ],
+   [
+    "Open the first lecture",
+    "https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Electronics/Operational_Amplifiers_and_Linear_Integrated_Circuits_-_Theory_and_Application_(Fiore)/04%3A_Basic_Op_Amp_Circuits"
+   ]
+  ]
+ },
+ "2027-02-04": {
+  "text": "Day 48 · CS · CPU scheduling\n\nWhy: In 6 of 6 papers · 7 questions (2024: 2, 2025: 3, 2026: 2) · 7 marks in 2024–25\n\nHow it's asked:\n• Average waiting and turnaround time under FCFS, SJF, SRTF, round robin, priority\n• Gantt charts with I/O bursts; how often a process re-enters the ready queue\n• Which algorithms cannot be preemptive; two-processor scheduling\n\nStudy only this:\n• OSTEP Ch. 7: CPU Scheduling — Whole chapter: FIFO, SJF, STCF (SRTF), round robin\n• OSTEP Ch. 8: Multi-level Feedback — Skim\n\nPractice: past GATE questions (button below)\n\n⏳ 2 days to GATE CS. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#cs"
+   ],
+   [
+    "Practice questions",
+    "https://gateoverflow.in/tag/process-scheduling"
+   ],
+   [
+    "Open the first lecture",
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf"
+   ]
+  ]
+ },
+ "2027-02-05": {
+  "text": "Day 49 · EE · LTI systems and convolution\n\nWhy: In 2 of 3 papers · 8 questions (2024: 4, 2025: 4, 2026: 0)\n\nHow it's asked:\n• System properties: linear, causal, stable, time-invariant\n• Convolution, including a signal with its time reversal\n• Discrete-time output from an impulse response\n\nStudy only this:\n• MIT RES.6-007 Lecture 4: Convolution — Whole lecture\n• MIT RES.6-007 Lecture 5: Properties of LTI Systems — Whole lecture\n• MIT RES.6-007 Lecture 3: Signals and Systems, Part II — System properties\n\nPractice: past GATE questions (button below)\n\n⏳ 2 days to GATE EE. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ee"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ee/signals-and-systems"
+   ],
+   [
+    "Open the first lecture",
+    "https://ocw.mit.edu/courses/res-6-007-signals-and-systems-spring-2011/resources/lecture-4-convolution/"
+   ]
+  ]
+ },
+ "2027-02-06": {
+  "text": "Day 50 · EC · Information theory and coding\n\nWhy: 8 marks, every paper\n\nHow it's asked:\n• Entropy of a source; mutual information\n• Channel capacity; Shannon C = B log₂(1 + SNR)\n• Huffman average length\n\nStudy only this:\n• NPTEL: An Introduction to Information Theory (Banerjee) — Lessons 1.2 Measure of Information, 2.3 Huffman Coding, 5.2 Channel Capacity, 7.1 Gaussian Channel\n• MIT 6.02 notes, Chapter 5: Error Correction Codes — Whole chapter\n• MIT 6.02 notes, Chapter 6: Linear Block Codes and Syndrome Decoding — Whole chapter\n\nPractice: past GATE questions (button below)\n\n⏳ 7 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/communications/fundamentals-of-information-theory"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117104129"
+   ]
+  ]
+ },
+ "2027-02-07": {
+  "text": "Day 51 · EC · Two-port parameters, maximum power transfer\n\nWhy: 6 marks, every paper\n\nHow it's asked:\n• y, z, h and g parameters of small networks\n• Converting between parameter sets; reciprocity\n• Maximum power transfer and conjugate matching\n\nStudy only this:\n• NPTEL: Basic Electrical Circuits — Week 6: Maximum power transfer theorem, Two port parameters, y parameters and examples\n• NPTEL: Basic Electrical Circuits — Week 7: z, h and g parameters with examples, relationships between parameters, reciprocity\n• NPTEL: Basic Electrical Circuits — Week 12: Maximum power transfer and conjugate matching\n\nPractice: past GATE questions (button below)\n\n⏳ 6 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/network-theory/two-port-networks"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117106108"
+   ]
+  ]
+ },
+ "2027-02-08": {
+  "text": "Day 52 · EC · Control: frequency response, transfer functions, state space\n\nWhy: 6 marks each, every paper\n\nHow it's asked:\n• Closed-loop transfer function and block-diagram reduction\n• Bode asymptotes; gain and phase margins; Nyquist\n• Transfer function from state equations: C(sI − A)⁻¹B + D\n\nStudy only this:\n• NPTEL: Control Engineering (Pasumarthy) — Week 2 Lecture 3 Transfer function and block diagram; Week 3 Lecture 1 Block diagram and SFG reduction\n• NPTEL: Control Engineering (Pasumarthy) — Week 6 Lectures 2–4: Polar plot and Nyquist, special cases, Bode plot analysis\n• NPTEL: Control Engineering (Pasumarthy) — Week 11 Lectures 1, 4 and 5: state-space basics, canonical forms, solution and matrix exponential\n\nPractice: past GATE questions (button below)\n\n⏳ 5 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/control-systems/frequency-response-analysis"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108106098"
+   ]
+  ]
+ },
+ "2027-02-09": {
+  "text": "Day 53 · EC · BJT and MOSFET amplifiers\n\nWhy: 8 marks in 2 of 3 papers\n\nHow it's asked:\n• DC operating point\n• Small-signal gm, rπ and ro\n• CE/CS gain −gm(R_C ∥ r_o); CC/CD gain near 1\n\nStudy only this:\n• NPTEL: Analog Electronic Circuits (Mandal) — Lectures 14–21: BJT/MOSFET bias circuits and their linearization\n• NPTEL: Analog Electronic Circuits (Mandal) — Lectures 24–34: Common Emitter and Common Source amplifiers\n• NPTEL: Analog Electronic Circuits (Mandal) — Lectures 44–48: Common Collector and Common Drain\n\nPractice: past GATE questions (button below)\n\n⏳ 4 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/analog-circuits/bipolar-junction-transistor"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108105158"
+   ]
+  ]
+ },
+ "2027-02-10": {
+  "text": "Day 54 · EC · Device physics: p-n junction, BJT, MOSFET\n\nWhy: 7 marks; 5 of them in 2026\n\nHow it's asked:\n• Built-in potential, depletion width, junction capacitance, breakdown\n• BJT operation; Early voltage\n• MOS capacitor and threshold voltage\n\nStudy only this:\n• NPTEL: Fundamentals of Semiconductor Devices (Nath) — Lessons 15–19 and 21: p-n junction in equilibrium and bias, breakdown\n• NPTEL: Fundamentals of Semiconductor Devices (Nath) — Lessons 25–28: BJT\n• NPTEL: Fundamentals of Semiconductor Devices (Nath) — Lessons 30–37: MOS capacitor, threshold voltage, MOSFET, short-channel effects\n\nPractice: past GATE questions (button below)\n\n⏳ 3 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/electronic-devices-and-vlsi/pn-junction"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/108108122"
+   ]
+  ]
+ },
+ "2027-02-11": {
+  "text": "Day 55 · EC · Plane waves: polarization, reflection\n\nWhy: 7 marks in 2 of 3 papers\n\nHow it's asked:\n• Propagation constant, intrinsic impedance, loss tangent, skin depth\n• Polarization type and handedness\n• Reflection and transmission at normal incidence\n\nStudy only this:\n• NPTEL: Transmission Lines and EM Waves (Shevgaonkar) — Lectures 21–23: uniform plane wave, propagation, wave polarization\n• NPTEL: Transmission Lines and EM Waves (Shevgaonkar) — Lectures 30–34: dielectric interface, reflection and refraction, total internal reflection, polarization at interface, conducting boundary\n\nPractice: past GATE questions (button below)\n\n⏳ 2 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/electromagnetics/uniform-plane-waves"
+   ],
+   [
+    "Open the first lecture",
+    "https://nptel.ac.in/courses/117101056"
+   ]
+  ]
+ },
+ "2027-02-12": {
+  "text": "Day 56 · EC · Routh stability, steady-state error, signal-flow graphs\n\nWhy: 8 marks in 2 of 3 papers\n\nHow it's asked:\n• Routh array and the range of K for stability\n• Error constants Kp, Kv, Ka by system type\n• Mason's gain formula\n\nStudy only this:\n• Zywno 2.3: The Routh-Hurwitz Criterion — Whole section\n• Zywno 2.4: Stable Range for a Proportional Controller — The range-of-K method\n• Zywno 5.2: Steady-State Error Analysis — Whole section\n\nPractice: past GATE questions (button below)\n\n⏳ 1 days to GATE EC. Doubts? Post them here.",
+  "buttons": [
+   [
+    "Full topic on the site",
+    "https://computer101.github.io/resources/?ref=tg#ec"
+   ],
+   [
+    "Practice questions",
+    "https://questions.examside.com/past-years/gate/gate-ece/control-systems/stability"
+   ],
+   [
+    "Open the first lecture",
+    "https://pressbooks.library.torontomu.ca/controlsystems/chapter/2-3stability-in-s-domain-the-routh-hurwitz-criterion-of-stability/"
+   ]
+  ]
+ }
+}
