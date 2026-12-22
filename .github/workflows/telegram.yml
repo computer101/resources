@@ -2,7 +2,12 @@ name: Telegram posts
 
 on:
   schedule:
-    - cron: "20 2 * * *"    # 7:50 am IST; GitHub usually starts a few minutes late
+    # GitHub sometimes skips or delays scheduled runs, so try several times.
+    # The script sends each day's posts only once, so later runs do nothing.
+    - cron: "20 2 * * *"    # 7:50 am IST
+    - cron: "50 2 * * *"    # 8:20 am IST (backup)
+    - cron: "35 3 * * *"    # 9:05 am IST (backup)
+    - cron: "30 5 * * *"    # 11:00 am IST (backup)
   push:
     branches: [main]
     paths: [telegram-outbox.json]
@@ -24,6 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Get the latest sent log
+        run: git pull --ff-only
       - name: Send to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
